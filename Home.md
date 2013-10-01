@@ -1,4 +1,4 @@
 Welcome to the gluon wiki!
 
-[[Build process]]
-[[Known Bugs]]
+- [[Build process]]
+- [[Known Bugs]]
