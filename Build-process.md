@@ -3,8 +3,7 @@
     git clone https://github.com/freifunk-gluon/gluon.git
     
     cd gluon
-    git submodules init
-    git submodules update
+    git submodule update --init
 
 # Community specific settings
 
