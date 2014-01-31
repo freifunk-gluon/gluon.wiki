@@ -27,3 +27,4 @@ Comments from jplitza (all contra ;) ):
 * How is the announcement of keys via alfred going to work/help without VPN if no other node is in reach of wifi?
 * How can you guarantee that the owner of a node is connected to his own node/the node he wants to configure when there are multiple nodes nearby? Wifi handoff is a bitch and you're almost never associated to the AP you think you are or want to be (YMMV).
 * All in all, I like the idea of having a read-only status page and everything writeable being accessable only via cable very, very much.
+* Maybe it would be an option to let the user set a password in "Advanced mode" during Config mode and then make such a webinterface available (along with an SSH server). I don't see why the regular user needs such an interface (see first bullet point)
