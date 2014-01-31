@@ -19,11 +19,11 @@ Things to change:
 Comments from jplitza (all contra ;) ):
 * None of the current options requires changing after initial setup IMO, thus no need to make changing them simpler
 * Setting a password is a bad, baaad idea:
-** There are too many passwords one has to keep track of out there anyway
-** So either people choose a weak password or a valuable password
-** Where do we get a certificate for the nextnode address? Without one, access to it will be insecure and the password (whether weak or valuable) can be sniffed easily (okay, HTTP Digest Auth would mitigate that issue partially: at least the password cannot be sniffed, but it's still MITM vulnerable)
+ * There are too many passwords one has to keep track of out there anyway
+ * So either people choose a weak password or a valuable password
+ * Where do we get a certificate for the nextnode address? Without one, access to it will be insecure and the password (whether weak or valuable) can be sniffed easily (okay, HTTP Digest Auth would mitigate that issue partially: at least the password cannot be sniffed, but it's still MITM vulnerable)
 * What will be the initial password? Or will the default be an open configuration page?
-** Bit of personal reason: I strongly advocated gluon in Bremen in favor of the Oldenburg-based firmware because it was "secure by default" whereas the Oldenburg one was "working by default" and got great support. Please don't break that!
+ * Bit of personal reason: I strongly advocated gluon in Bremen in favor of the Oldenburg-based firmware because it was "secure by default" whereas the Oldenburg one was "working by default" and got great support. Please don't break that!
 * How is the announcement of keys via alfred going to work/help without VPN if no other node is in reach of wifi?
 * How can you guarantee that the owner of a node is connected to his own node/the node he wants to configure when there are multiple nodes nearby? Wifi handoff is a bitch and you're almost never associated to the AP you think you are or want to be (YMMV).
 * All in all, I like the idea of having a read-only status page and everything writeable being accessable only via cable very, very much.
