@@ -3,18 +3,18 @@ Solving various problems on the commandline.
 Setting location
 ----------------
 
-    # uci set gluon-location.@location[0].latitude=53.834470
-    # uci set gluon-location.@location[0].longitude=10.702518
-    # uci set gluon-location.@location[0].share_location=1
-    # uci commit gluon-location
+    # uci set gluon-node-info.@location[0].latitude=53.834470
+    # uci set gluon-node-info.@location[0].longitude=10.702518
+    # uci set gluon-node-info.@location[0].share_location=1
+    # uci commit gluon-node-info
 
 Check settings:
 
-    # uci show gluon-location
-    gluon-location.@location[0]=location
-    gluon-location.@location[0].share_location=1
-    gluon-location.@location[0].latitude=53.834470
-    gluon-location.@location[0].longitude=10.702518
+    # uci show gluon-node-info
+    gluon-node-info.@location[0]=location
+    gluon-node-info.@location[0].share_location=1
+    gluon-node-info.@location[0].latitude=53.834470
+    gluon-node-info.@location[0].longitude=10.702518
 
 Enabling fastd
 --------------
