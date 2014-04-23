@@ -24,4 +24,11 @@ Enabling fastd
     # /etc/init.d/fastd generate_key mesh_vpn
     18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 
-     
+Enable mesh on WAN-Port
+-----------------------
+
+    # uci set network.mesh_wan=interface
+    # uci set network.mesh_wan.ifname=br-wan
+    # uci set network.mesh_wan.proto=batadv
+    # uci set network.mesh_wan.mesh=bat0
+    # uci commit network
