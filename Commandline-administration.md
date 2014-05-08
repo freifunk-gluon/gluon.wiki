@@ -32,3 +32,10 @@ Enable mesh on WAN-Port
     # uci set network.mesh_wan.proto=batadv
     # uci set network.mesh_wan.mesh=bat0
     # uci commit network
+
+Reboot to configmode
+--------------------
+
+    # uci set gluon-config-mode.@wizard[0].enabled=1
+    # uci commit
+    # reboot
