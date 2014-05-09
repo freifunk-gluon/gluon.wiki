@@ -39,3 +39,10 @@ Reboot to configmode
     # uci set gluon-config-mode.@wizard[0].enabled=1
     # uci commit
     # reboot
+
+PoE passthrough on Nanostation M
+--------------------------------
+
+    echo 8 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio8/direction
+    echo 1 > /sys/class/gpio/gpio8/value
