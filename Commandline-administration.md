@@ -24,6 +24,12 @@ Enabling fastd
     # /etc/init.d/fastd generate_key mesh_vpn
     18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 
+Show fastd public key
+---------------------
+
+    # /etc/init.d/fastd show_key mesh_vpn
+    18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648    
+
 Enable mesh on WAN-Port
 -----------------------
 
