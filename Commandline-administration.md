@@ -16,6 +16,20 @@ Check settings:
     gluon-node-info.@location[0].latitude=53.834470
     gluon-node-info.@location[0].longitude=10.702518
 
+Setting contact
+---------------
+
+    # uci set gluon-node-info.@owner[0]=owner
+    # uci set gluon-node-info.@owner[0].contact=example@example.com
+    # uci commit gluon-node-info
+
+Check settings:
+
+    # uci show gluon-node-info
+    ....
+    gluon-node-info.@owner[0]=owner
+    gluon-node-info.@owner[0].contact=Luftloch
+
 Enabling fastd
 --------------
 
@@ -23,6 +37,13 @@ Enabling fastd
     # uci commit fastd
     # /etc/init.d/fastd generate_key mesh_vpn
     18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+
+Set existing fastd private key
+------------------------------
+
+    # uci set fastd.mesh_vpn.enabled=1
+    # uci set fastd.mesh_vpn.secret=18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+    # uci commit fastd
 
 Show fastd public key
 ---------------------
