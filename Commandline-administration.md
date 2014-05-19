@@ -60,6 +60,14 @@ Enable mesh on WAN-Port
     # uci set network.mesh_wan.mesh=bat0
     # uci commit network
 
+Change AutoUpdater Branch
+-------------------------
+
+    # uci set autoupdater.settings.enabled=1
+    # uci set autoupdater.settings.branch=stable
+    # uci commit autoupdater
+    # autoupdater -f 
+
 Reboot to configmode
 --------------------
 
