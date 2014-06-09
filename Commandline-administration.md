@@ -81,3 +81,12 @@ PoE passthrough on Nanostation M
     echo 8 > /sys/class/gpio/export
     echo out > /sys/class/gpio/gpio8/direction
     echo 1 > /sys/class/gpio/gpio8/value
+
+Set a static IPv4 for the WAN-Port
+----------------------------------
+    # uci set network.wan.proto=static
+    # uci set network.wan.ipaddr=XXX.XXX.XXX.XXX
+    # uci set network.wan.netmask=XXX.XXX.XXX.XXX
+    # uci set network.wan.gateway=XXX.XXX.XXX.XXX
+    # uci commit network
+    # reboot
