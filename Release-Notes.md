@@ -1,3 +1,5 @@
+# Gluon 2014.2
+
 Moin,
 es gibt ein neues Release unseres Firmware-Frameworks Gluon. Viele (für
 User sichtbare) neue Features gibt es nicht, aber dafür einige wichtige
