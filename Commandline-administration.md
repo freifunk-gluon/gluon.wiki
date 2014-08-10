@@ -90,33 +90,14 @@ Set a static IPv4 for the WAN-Port
 
 Mesh on LAN
 -----------
-LAN-Schnittstelle identifizieren:
 
-    cat /lib/gluon/core/sysconfig/lan_ifname
+    # uci set network.client.ifname='bat0'
+    # uci set network.mesh_lan=interface
+    # uci set network.mesh_lan.ifname="$(cat /lib/gluon/core/sysconfig/lan_ifname)"
+    # uci set network.mesh_lan.mesh=bat0
+    # uci set network.mesh_lan.proto=batadv
+    # uci commit network
 
-In diesem Beispiel _eth1_. _mesh_lan_-Schnittstelle Anlegen:
-
-    vi /etc/config/network
-
-Hinzufügen:
-
-    config interface 'mesh_lan'
-        option ifname 'eth1'
-        option mesh 'bat0'
-        option proto 'batadv'
-        option auto '1'
-
-Aus der _client_-Schnittstelle den Schnittstellennamen _eth1_ entfernen:
-
-    config interface 'client'
-        option reqprefix 'no'
-        option ifname 'bat0'
-        option proto 'dhcpv6'
-        option type 'bridge'
-        option macaddr 'ca:fe:ba:be:13:37'
-        option peerdns '1'
-
-(statt _option ifname 'eth1 bat0'_). Netzwerk neu starten:
 
     /etc/init.d/network restart
 
