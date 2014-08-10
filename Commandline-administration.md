@@ -54,10 +54,7 @@ Show fastd public key
 Enable mesh on WAN-Port
 -----------------------
 
-    # uci set network.mesh_wan=interface
-    # uci set network.mesh_wan.ifname=br-wan
-    # uci set network.mesh_wan.proto=batadv
-    # uci set network.mesh_wan.mesh=bat0
+    # uci set network.mesh_wan.auto=1
     # uci commit network
 
 Change AutoUpdater Branch
