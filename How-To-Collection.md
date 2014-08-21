@@ -1,5 +1,3 @@
-# How-To Collection
-
 ## English
 
 Here you could add your gluon-related How-Tos.
