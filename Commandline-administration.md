@@ -41,10 +41,10 @@ Enabling fastd
 Limit Bandwidth
 ---------------
 
-    # uci set gluon-simple-tc.mesh_vpn.limit_egress='800'    # << upload 0,8Mbit
-    # uci set gluon-simple-tc.mesh_vpn.limit_ingress='5000'  # << download 5,0Mbit
+    # uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0,8Mbit
+    # uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5,0Mbit
+    # uci set gluon-simple-tc.mesh_vpn.enabled=1
     # uci commit gluon-simple-tc
-
 
 Set existing fastd private key
 ------------------------------
