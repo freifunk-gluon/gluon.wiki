@@ -76,7 +76,7 @@ Change AutoUpdater Branch
 Reboot to configmode
 --------------------
 
-    # uci set gluon-setup-mode.@wizard[0].enabled=1
+    # uci set "gluon-setup-mode.@setup_mode[0].enabled=1"
     # uci commit
     # reboot
 
