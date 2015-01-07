@@ -133,3 +133,17 @@ sollte nun u.A. _eth1: active_ anzeigen
     ubus call network.interface.mesh_lan status
 
 Sollte _"up": true_ anzeigen
+
+
+Nanostation Webinterface im Freifunk Netz 
+-----------
+Die Nanostation und andere PtP Accesspoints besitzen meist nur ein Netzwerkinterface. Nutzt man diese PtP Links für batman-adv Traffic, verliert man meißt die Möglichkeit auf das Webinterface zuzugreifen. 
+
+ACHTUNG: Zwei Gluon Router die per WAN Interface zusammengeschaltet werden, wo das Vlan 10 jeweils auf der br-client Bridge verbunden ist, können so eine wunderbare Loop bauen.
+
+Einstellungen für eine Nanostation: [Hier](http://i.imgur.com/wfamB7C.png)
+
+
+    uci set network.client.ifname="$(cat /lib/gluon/core/sysconfig/lan_ifname) bat0 $(cat /lib/gluon/core/sysconfig/wan_ifname).10"
+    uci commit network
+    /etc/init.d/network restart
