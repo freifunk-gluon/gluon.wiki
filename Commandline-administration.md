@@ -137,7 +137,7 @@ Sollte _"up": true_ anzeigen
 
 Nanostation Webinterface im Freifunk Netz 
 -----------
-Die Nanostation und andere PtP Accesspoints besitzen meist nur ein Netzwerkinterface. Nutzt man diese PtP Links für batman-adv Traffic, verliert man meißt die Möglichkeit auf das Webinterface zuzugreifen. 
+Die Nanostation und andere PtP Accesspoints besitzen meistens nur ein Netzwerkinterface. Nutzt man diese PtP Links für batman-adv Traffic, verliert man die Möglichkeit auf das Webinterface zuzugreifen. 
 
 ACHTUNG: Zwei Gluon Router die per WAN Interface zusammengeschaltet werden, wo das Vlan 10 jeweils auf der br-client Bridge verbunden ist, können so eine wunderbare Loop bauen.
 
