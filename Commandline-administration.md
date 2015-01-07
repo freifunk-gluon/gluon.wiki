@@ -141,6 +141,14 @@ Die Nanostation und andere PtP Accesspoints besitzen meistens nur ein Netzwerkin
 
 ACHTUNG: Zwei Gluon Router die per WAN Interface zusammengeschaltet werden, wo das Vlan 10 jeweils auf der br-client Bridge verbunden ist, können so eine wunderbare Loop bauen.
 
+Das Wan Interface darf hierfür nicht hinter einem vswitch liegen.
+Wenn also:
+
+    cat /lib/gluon/core/sysconfig/wan_ifname
+
+sowas wie eth1.4 ergibt, funktioniert das Vlan Tagging auf dem Gerät nicht!
+
+
 Einstellungen für eine Nanostation: [Hier](http://i.imgur.com/wfamB7C.png)
 
 
