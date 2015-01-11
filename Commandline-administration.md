@@ -90,13 +90,17 @@ PoE passthrough on Nanostation M
 Sendeleistung auf Nanostation M2
 --------------------------------
 
-OpenWRT Barrier Breaker z.Z. (Jan. 2015) noch den Fehler, dass der Antennengewinn der NSM2 nicht berücksichtigt wird. Sie strahlt also "zu viel". Das führt zwar zu phantastischen Reichweiten, was die Sendeleistung angeht, allerdings kann das Endgerät meist über die Distanz (oder die Hindernisse wie Mauern und der Gleichen) nicht antworten. Man hat also scheinbar freifunk, es geht aber nicht. Da das 1. ärgerlich und 2. verboten ist, setzen wir die Sendeleistung von Hand runter auf 100mW:
+OpenWRT Barrier Breaker hat z.Z. (Jan. 2015) noch den Fehler, dass der Antennengewinn der NSM2 nicht berücksichtigt wird. Sie strahlt also "zu viel". Das führt zwar zu phantastischen Reichweiten, was die Sendeleistung angeht, allerdings kann das Endgerät meist über die Distanz (oder die Hindernisse wie Mauern und der Gleichen) nicht antworten. Man hat also scheinbar freifunk, es geht aber nicht. Da das 1. ärgerlich und 2. verboten ist, setzen wir die Sendeleistung von Hand runter auf 100mW:
 
     iw dev wlan0 set txpower fixed 800
 
-Damit es boot-fest bleibt, bitte in die /etc/rc.local eintragen. Eigentlich gibt es den Befehl
+Damit es boot-fest bleibt, bitte in die /etc/rc.local eintragen. Zusätzlich sollte vorher 15s gewartet werden, da 
+es sonst passieren kann, dass die WLAN-Karte noch nicht initialisiert ist, wenn die Zeile in der rc.local ausgeführt wird und der Befehl damit unwirksam ist. Ein Beispiel (welches zusätzlich noch PoE aktiviert) gibt es [hier](https://github.com/freifunkhamburg/Richtfunk/blob/master/NSM2/etc/rc.local).
+
+Eigentlich sollte das ganze auch funktionieren über:
 
     uci set wireless.radio0.txpower=20
+    uci commit
 
 Der tut aber leider nicht. Überprüfen kann man die gesetzte Sendeleistung mit:
 
