@@ -80,6 +80,14 @@ Reboot to configmode
     # uci commit
     # reboot
 
+
+PoE passthrough on CPE210/510
+--------------------------------
+
+    echo 20 > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio20/direction
+    echo 1 > /sys/class/gpio/gpio20/value
+
 PoE passthrough on Nanostation M
 --------------------------------
 
