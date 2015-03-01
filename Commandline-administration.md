@@ -117,6 +117,43 @@ Set a static IPv4 for the WAN-Port
     # uci commit network
     # reboot
 
+Mesh on WAN and private WiFi simultaneously
+-------------------------------------------
+_(tested & valid for Gluon 2014.4)_
+
+Simultaneous configuration of Mesh-on-WAN and a private WiFi network (bridged to your local network on the WAN port) is not usually possible - in Mesh-on-WAN mode B.A.T.M.A.N. consumes the WAN interface completely, no other traffic should use that interface anymore. A private WiFi would not have access to your LAN in this case.
+
+While making only minimal changes to the network configuration of the node, you can achieve both by using a VLAN on your local network (or a second port & cable if you're so inclined and have more than one port available, which isn't covered in this example). Let the node do Mesh-on-WAN directly on the WAN interface, while seperating your private network with a VLAN tag from that interface (mixed untagged/tagged mode). Tagging the mesh traffic is possible too, but needs additional configuration (`REORDER_HDR`) and isn't covered in this example.
+
+This example is designed to keep as much of the upper level network layout consistent with the default state, in particular the interface `br-wan` still is the interface which handles local network traffic (Ethernet & WiFi), which is used e.g. by the firewall.  
+This example uses VLAN id 42. The necessary VLAN configuration of your local network will not be explained.
+
+This example was used on a TP-Link TL-WR841Nv9, which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
+
+    # uci set network.mesh_wan.auto=1
+    # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/lan_ifname)
+    # uci set network.wan_vlan=device
+    # uci set network.wan_vlan.type=8021q
+    # uci set network.wan_clan.vid=42
+    # uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/lan_ifname)
+    # uci set network.wan_vlan.name=vlan-wan
+    # uci set network.wan.ifname=vlan-wan
+Then configure your private WiFi like you usually would:
+
+    # uci set wireless.wan_radio0=wifi-iface
+    # uci set wireless.wan_radio0.device=radio0
+    # uci set wireless.wan_radio0.network=wan
+    # uci set wireless.wan_radio0.mode=ap
+    # uci set wireless.wan_radio0.encryption=psk2
+    # uci set wireless.wan_radio0.ssid="privates WLAN"
+    # uci set wireless.wan_radio0.key="geheime Passphrase für mein WLAN"
+    # uci set wireless.wan_radio0.disabled=0
+And finish it all up:
+
+    # uci commit
+    # reboot
+If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
+
 Mesh on LAN
 -----------
 
