@@ -131,11 +131,11 @@ This example uses VLAN id 42. The necessary VLAN configuration of your local net
 This example was used on a TP-Link TL-WR841Nv9, which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
 
     # uci set network.mesh_wan.auto=1
-    # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/lan_ifname)
+    # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
     # uci set network.wan_vlan=device
     # uci set network.wan_vlan.type=8021q
     # uci set network.wan_clan.vid=42
-    # uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/lan_ifname)
+    # uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
     # uci set network.wan_vlan.name=vlan-wan
     # uci set network.wan.ifname=vlan-wan
 Then configure your private WiFi like you usually would:
