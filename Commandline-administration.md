@@ -134,7 +134,7 @@ This example was used on a TP-Link TL-WR841Nv9, which features an additional int
     # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
     # uci set network.wan_vlan=device
     # uci set network.wan_vlan.type=8021q
-    # uci set network.wan_clan.vid=42
+    # uci set network.wan_vlan.vid=42
     # uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
     # uci set network.wan_vlan.name=vlan-wan
     # uci set network.wan.ifname=vlan-wan
