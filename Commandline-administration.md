@@ -157,13 +157,12 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 Mesh on LAN
 -----------
 
-    # uci set network.client.ifname='bat0'
-    # uci set network.mesh_lan=interface
-    # uci set network.mesh_lan.ifname="$(cat /lib/gluon/core/sysconfig/lan_ifname)"
-    # uci set network.mesh_lan.mesh=bat0
-    # uci set network.mesh_lan.proto=batadv
-    # uci commit network
-
+    uci set network.client.ifname='bat0'
+    uci set network.mesh_lan=interface
+    uci set network.mesh_lan.ifname="$(cat /lib/gluon/core/sysconfig/lan_ifname)"
+    uci set network.mesh_lan.mesh=bat0
+    uci set network.mesh_lan.proto=batadv
+    uci commit network
 
     /etc/init.d/network restart
 
