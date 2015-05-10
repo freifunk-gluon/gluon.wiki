@@ -117,10 +117,12 @@ Set a static IPv4 for the WAN-Port
     # uci commit network
 
 DNS server:
+
     # uci add_list gluon-wan-dnsmasq.static.server=XXX.XXX.XXX.XXX
     # uci commit gluon-wan-dnsmasq
 
 Reboot to apply:
+
     # reboot
 
 Mesh on WAN and private WiFi simultaneously
