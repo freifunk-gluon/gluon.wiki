@@ -1,20 +1,12 @@
 Network Architecture Roadmap
 ============================
 
-### DHCP on nodes
-
-Nodes should respond to DHCP requests. See https://gist.github.com/tcatm/2dd0e6699f2a153505d0#file-ddhcpd-md
-
-### DNS on nodes
-
-### radvd on nodes, with default routes
-
-Nodes should announce themself as default gateways so they can better decice where traffic should be routed.
-
-### Layer3 Mesh
-
-In order to
-- layer3 routing between nodes
+1. [ ] nodes do DHCP on their own
+1. [ ] nodes become default gateway for v4
+1. [ ] nodes become default gateway for v6
+1. [ ] route IPv4 traffic in IPv6
+1. [ ] anycast DNS, optionally terminated on node
+1. [ ] transition to layer3 mesh
 
 IPv6 Anycast Gateway
 --------------------
