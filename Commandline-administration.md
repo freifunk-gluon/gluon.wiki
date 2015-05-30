@@ -119,6 +119,16 @@ OpenWRT Barrier Breaker hat z.Z. (Jan. 2015) noch den Fehler, dass der Antenneng
 
     iwinfo client0 txpower
 
+### Für die Nanostation M2 **loco** gilt:
+   
+    uci set wireless.radio0.txpower=12
+    uci commit
+    wifi
+
+Überprüfen kann man die gesetzte Sendeleistung mit:
+
+    iwinfo client0 txpower
+
 
 Set a static IPv4 for the WAN-Port
 ----------------------------------
