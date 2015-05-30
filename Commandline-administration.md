@@ -108,6 +108,18 @@ OpenWRT Barrier Breaker hat z.Z. (Jan. 2015) noch den Fehler, dass der Antenneng
 
     iwinfo wlan0 txpower
 
+
+**Achtung**: Ab Gluon 2015.1 haben sich Schnittstellen-Namen & txpower geändert. Dementsprechend heisst es dann:
+   
+    uci set wireless.radio0.txpower=9
+    uci commit
+    wifi
+
+Überprüfen kann man die gesetzte Sendeleistung mit:
+
+    iwinfo client0 txpower
+
+
 Set a static IPv4 for the WAN-Port
 ----------------------------------
     # uci set network.wan.proto=static
