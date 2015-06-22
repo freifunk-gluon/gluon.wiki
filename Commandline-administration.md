@@ -187,16 +187,13 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 Mesh on LAN
 -----------
 
-aktivieren
-~~~~~~~~~~
-
+    # aktivieren
     uci set network.client.ifname="bat0"
     uci set network.mesh_lan.auto=1
     uci commit network
 
-deaktivieren
-~~~~~~~~~~~~
 
+    # deaktivieren
     uci set network.client.ifname="bat0 $(cat /lib/gluon/core/sysconfig/lan_ifname)"
     uci set network.mesh_lan.auto=0
     uci commit network
