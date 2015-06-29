@@ -80,6 +80,14 @@ Reboot to configmode
     # uci commit
     # reboot
 
+WAN-LAN Bridge on CPE210/510
+-----------------------------
+
+    uci set network.client.ifname='bat0'              // remove eth0.2 from client net
+    uci delete network.@switch_vlan[1]                // delete VLAN 2 
+    uci set network.@switch_vlan[0].ports='0t 4 5'    // set VLAN 1 to Port 4 (LAN)
+    uci commit network
+    /etc/init.d/network restart
 
 PoE passthrough on CPE210/510
 --------------------------------
@@ -197,6 +205,7 @@ Mesh on LAN
     uci set network.client.ifname="bat0 $(cat /lib/gluon/core/sysconfig/lan_ifname)"
     uci set network.mesh_lan.auto=0
     uci commit network
+
 
 Nanostation Webinterface im Freifunk Netz 
 -----------
