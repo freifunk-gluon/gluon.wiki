@@ -114,7 +114,7 @@ OpenWRT Barrier Breaker hat z.Z. (Jan. 2015) noch den Fehler, dass der Antenneng
 
 Überprüfen kann man die gesetzte Sendeleistung mit:
 
-    iwinfo wlan0 txpower
+    iwinfo radio0 txpower
 
 
 **Achtung**: Ab Gluon 2015.1 haben sich Schnittstellen-Namen & txpower geändert. Dementsprechend heisst es dann:
