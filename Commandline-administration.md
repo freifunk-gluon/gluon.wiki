@@ -1,5 +1,11 @@
 Solving various problems on the commandline.
 
+(Re-)entering config mode
+-------------------------
+    # uci set gluon-setup-mode.@setup_mode[0].enabled='1'
+    # uci commit gluon-setup-mode
+    # reboot
+
 Setting location
 ----------------
 
