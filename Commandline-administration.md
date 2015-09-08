@@ -201,6 +201,8 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 Mesh on LAN
 -----------
 
+This will activate mesh on all LAN ports (yellow on most devices)
+
     # aktivieren
     uci set network.client.ifname="bat0"
     uci set network.mesh_lan.auto=1
