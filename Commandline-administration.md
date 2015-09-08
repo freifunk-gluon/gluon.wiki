@@ -247,3 +247,8 @@ Einstellungen für eine Nanostation: [Hier](http://i.imgur.com/wfamB7C.png)
     uci set network.client.ifname="$(cat /lib/gluon/core/sysconfig/lan_ifname) bat0 $(cat /lib/gluon/core/sysconfig/wan_ifname).10"
     uci commit network
     /etc/init.d/network restart
+
+Deutsche Anleitung
+------------------
+
+Im Wiki auf freifunk.net gibt es [diese Anleitung](https://wiki.freifunk.net/Konsole)
