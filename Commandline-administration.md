@@ -44,13 +44,23 @@ Enabling fastd
     # /etc/init.d/fastd generate_key mesh_vpn
     18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 
+
+Disable fastd
+--------------
+
+    # uci set fastd.mesh_vpn.enabled=0
+    # uci commit fastd
+
+
 Limit Bandwidth
 ---------------
 
-    # uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0,8Mbit
-    # uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5,0Mbit
+    # uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
+    # uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
     # uci set gluon-simple-tc.mesh_vpn.enabled=1
     # uci commit gluon-simple-tc
+
+*Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
 Set existing fastd private key
 ------------------------------
