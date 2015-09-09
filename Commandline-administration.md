@@ -50,7 +50,7 @@ Disable fastd
 
     # uci set fastd.mesh_vpn.enabled=0
     # uci commit fastd
-
+    # /etc/init.d/fastd stop
 
 Limit Bandwidth
 ---------------
