@@ -90,6 +90,11 @@ Change AutoUpdater Branch
     # uci commit autoupdater
     # autoupdater -f 
 
+Number of connected clients
+---------------------------
+
+    # grep -Eo "\[.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local|grep W|wc -l
+
 Reboot to configmode
 --------------------
 
