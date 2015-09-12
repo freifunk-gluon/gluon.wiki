@@ -2,9 +2,9 @@ Solving various problems on the commandline.
 
 (Re-)entering config mode
 -------------------------
-    # uci set gluon-setup-mode.@setup_mode[0].enabled='1'
-    # uci commit gluon-setup-mode
-    # reboot
+    uci set gluon-setup-mode.@setup_mode[0].enabled='1'
+    uci commit gluon-setup-mode
+    reboot
 
 Setting location
 ----------------
@@ -55,10 +55,10 @@ Disable fastd
 Limit Bandwidth
 ---------------
 
-    # uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
-    # uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
-    # uci set gluon-simple-tc.mesh_vpn.enabled=1
-    # uci commit gluon-simple-tc
+    uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
+    uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
+    uci set gluon-simple-tc.mesh_vpn.enabled=1
+    uci commit gluon-simple-tc
 
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
@@ -79,30 +79,31 @@ Enable mesh on WAN-Port
 -----------------------
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
 
-    # uci set network.mesh_wan.auto=1
-    # uci commit network
+    uci set network.mesh_wan.auto=1
+    uci commit network
+    /etc/init.d/network restart
 
-*Note:* If you don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
+*Note:* If you now connect your WAN port to your Home Router too and don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
 
 Change AutoUpdater Branch
 -------------------------
 
-    # uci set autoupdater.settings.enabled=1
-    # uci set autoupdater.settings.branch=stable
-    # uci commit autoupdater
-    # autoupdater -f 
+    uci set autoupdater.settings.enabled=1
+    uci set autoupdater.settings.branch=stable
+    uci commit autoupdater
+    autoupdater -f 
 
 Number of connected clients
 ---------------------------
 
-    # grep -Eo "\[.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local|grep W|wc -l
+    grep -Eo "\[.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local|grep W|wc -l
 
 Reboot to configmode
 --------------------
 
-    # uci set "gluon-setup-mode.@setup_mode[0].enabled=1"
-    # uci commit
-    # reboot
+    uci set "gluon-setup-mode.@setup_mode[0].enabled=1"
+    uci commit
+    reboot
 
 WAN-LAN Bridge on CPE210/510
 -----------------------------
