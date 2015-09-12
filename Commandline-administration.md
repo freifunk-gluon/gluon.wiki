@@ -77,10 +77,12 @@ Show fastd public key
 
 Enable mesh on WAN-Port
 -----------------------
-*Note:* This will change the behaviour of the WAN port (on most devices the blue port) so you will not be able to connect on it to the Internet any more, but instead you can connect other nodes on the WAN port directly that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
+This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
 
     # uci set network.mesh_wan.auto=1
     # uci commit network
+
+*Note:* If you don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
 
 Change AutoUpdater Branch
 -------------------------
