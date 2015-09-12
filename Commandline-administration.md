@@ -219,16 +219,17 @@ Mesh on LAN
 
 This will activate mesh on all LAN ports (yellow on most devices)
 
-    # aktivate
+    # activate
     uci set network.client.ifname="bat0"
     uci set network.mesh_lan.auto=1
     uci commit network
+    /etc/init.d/network restart
 
-
-    # deaktivate
+    # deactivate
     uci set network.client.ifname="bat0 $(cat /lib/gluon/core/sysconfig/lan_ifname)"
     uci set network.mesh_lan.auto=0
     uci commit network
+    /etc/init.d/network restart
 
 
 Nanostation webinterface in Freifunk net 
