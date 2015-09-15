@@ -36,6 +36,12 @@ Check settings:
     gluon-node-info.@owner[0]=owner
     gluon-node-info.@owner[0].contact=Luftloch
 
+Changing hostname
+-----------------
+
+    # uci set system.@system[0].hostname='newname'
+    # uci commit system
+
 Enabling fastd
 --------------
 
