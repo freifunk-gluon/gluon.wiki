@@ -74,7 +74,7 @@ This will disable the client netzwork while the mesh network stays active:
 
     uci set wireless.client_radio0.disabled=1
     uci commit wireless
-    wifi
+    /etc/init.d/network restart
 (set to 0 to enable it)
 
 Set existing fastd private key
