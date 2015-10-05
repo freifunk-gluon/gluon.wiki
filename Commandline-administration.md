@@ -68,6 +68,15 @@ Limit Bandwidth
 
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
+Disable Client Network
+----------------------
+This will disable the client netzwork while the mesh network stays active:
+
+    uci set wireless.client_radio0.disabled=1
+    uci commit wireless
+    wifi
+(set to 0 to enable it)
+
 Set existing fastd private key
 ------------------------------
 
