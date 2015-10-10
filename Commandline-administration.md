@@ -143,7 +143,7 @@ PoE passthrough on Nanostation M
     echo out > /sys/class/gpio/gpio8/direction
     echo 1 > /sys/class/gpio/gpio8/value
 
-Transmit Power on Nanostation M2
+Sendeleistung auf Nanostation M2
 --------------------------------
 
 OpenWRT Barrier Breaker hat z.Z. (Jan. 2015) noch den Fehler, dass der Antennengewinn der NSM2 nicht berücksichtigt wird. Sie strahlt also "zu viel". Das führt zwar zu phantastischen Reichweiten, was die Sendeleistung angeht, allerdings kann das Endgerät meist über die Distanz (oder die Hindernisse wie Mauern und der Gleichen) nicht antworten. Man hat also scheinbar freifunk, es geht aber nicht. Da das 1. ärgerlich und 2. verboten ist, setzen wir die Sendeleistung von Hand runter auf 100mW:
