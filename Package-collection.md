@@ -1,0 +1,14 @@
+There are various packages for Gluon that have been developed in the communities and never made it into the core of Gluon, because they were too special, lacked code quality requirements or didn't conform to the maintainers' understanding of what Gluon is and should be.
+
+Here, we want to compile a list of some packages that may be of use to others but their developers:
+
+* **[Channel survey](https://github.com/FreifunkBremen/ffhb-packages/tree/master/ffhb/gluon-channel-survey)**:
+  Scan for neighbouring WiFi cells and report a histogram of channels via Alfred. ([Example data](https://gist.github.com/jplitza/f29d9151c94f520fc4bc#file-channelsurvey-json))
+    * Tested on: 2015.1
+    * Community: Bremen
+* **[WiFi aliases](https://github.com/freifunk-fulda/fffd-packages/tree/testing/gluon-fffd-wifi-aliases)**:
+  Define more than one ESSID for the client network.
+    * Tested on: ????
+    * Community: Fulda
+
+Please expand this list with your own package developments if you think they might be useful to others! But please only include packages that can be built with "vanilla" Gluon, no patched Gluon trees and no dependencies on those.
