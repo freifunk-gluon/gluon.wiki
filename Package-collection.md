@@ -1,6 +1,6 @@
 There are various packages for Gluon that have been developed in the communities and never made it into the core of Gluon, because they were too special, lacked code quality requirements or didn't conform to the maintainers' understanding of what Gluon is and should be.
 
-Here, we want to compile a list of some packages that may be of use to others but their developers:
+Here, we want to compile a list of some packages that may be of use to others but their developers. **Please note** that these packages may have security issues, missing internationalization and references to their community of origin.
 
 * **[Channel survey](https://github.com/FreifunkBremen/ffhb-packages/tree/master/ffhb/gluon-channel-survey)**:
   Scan for neighbouring WiFi cells and report a histogram of channels via Alfred. ([Example data](https://gist.github.com/jplitza/f29d9151c94f520fc4bc#file-channelsurvey-json))
