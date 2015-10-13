@@ -111,7 +111,7 @@ Change AutoUpdater Branch
 Number of connected clients
 ---------------------------
 
-    grep -Eo "\[.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local|grep W|wc -l
+    grep -cEo "\[.*W.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local
 
 Reboot to configmode
 --------------------
