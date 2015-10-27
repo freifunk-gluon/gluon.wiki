@@ -178,6 +178,16 @@ you can check the currently set transmit power with:
     iwinfo client0 txpower
 
 
+Change wireless channel
+----------------------------------
+    # uci set wireless.radio0.channel=X
+    # uci commit wireless
+
+to restart wireless radio without reboot use:
+
+    # wifi 
+
+
 Set a static IPv4 for the WAN-Port
 ----------------------------------
     # uci set network.wan.proto=static
