@@ -6,6 +6,15 @@ Solving various problems on the commandline.
     uci commit gluon-setup-mode
     reboot
 
+
+Install new Firmware via commandline
+-------------------------
+
+    cd /tmp/
+    wget [FIRMWAREURL]
+    echo 3 > /proc/sys/vm/drop_caches
+    sysupgrade [NAMEOFFIRMWAREFILE]
+
 Setting location
 ----------------
 
