@@ -79,7 +79,7 @@ Limit Bandwidth
 
 Disable Client Network
 ----------------------
-This will disable the client netzwork while the mesh network stays active:
+This will disable the client network while the mesh network stays active:
 
     uci set wireless.client_radio0.disabled=1
     uci commit wireless
