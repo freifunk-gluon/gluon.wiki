@@ -268,6 +268,12 @@ This will activate mesh on all LAN ports (yellow on most devices)
     uci commit network
     /etc/init.d/network restart
 
+Add SSH key
+-----------
+
+    SSH_KEY="ssh-rsa ..."
+    touch /etc/dropbear/authorized_keys
+    sed -i "1i$SSH_KEY" /etc/dropbear/authorized_keys
 
 Nanostation webinterface in Freifunk net 
 -----------
