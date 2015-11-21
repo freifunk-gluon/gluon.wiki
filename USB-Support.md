@@ -29,11 +29,28 @@ If you want to be able to mount Fat32-USB-devices, you need these additional pac
     kmod-nls-utf8
 ```
 #Example by Model
-To enable simple USB support for only the **TL-WR1043ND** add this line in your `site.mk`:
+Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the model you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2015.1.x/targets/ar71xx-generic/profiles.mk)
 
-    GLUON_TLWR1043_SITE_PACKAGES := mod-usb-core kmod-usb2
+To enable simple USB support for only some models with at least 8MB RAM add these lines in your `site.mk`:
 
-Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the type you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2015.1.x/targets/ar71xx-generic/profiles.mk)
+```
+#ar71xx-generic
+GLUON_TLWR1043_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_TLWR842_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_TLWDR4300_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_TLWR2543_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_WRT160NL_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_DIR825B1_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_TLWR710_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_GLINET_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_WNDR3700_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_WZRHPG450H_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_WZRHPAG300H_SITE_PACKAGES := mod-usb-core kmod-usb2
+GLUON_ARCHERC7_SITE_PACKAGES := mod-usb-core kmod-usb2
+
+#mpc85xx-generic
+GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
+```
 
 #Example by Target:
 ```
