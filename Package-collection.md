@@ -19,5 +19,6 @@ While not every community has its own package repository and not every package i
 * [Bremen](https://github.com/FreifunkBremen/ffhb-packages/)
 * [Fulda](https://github.com/freifunk-fulda/fffd-packages/)
 * [Hamburg](https://github.com/freifunkhamburg/ffhh-packages)
+* [Gluon Community Packages (GCP)](https://github.com/freifunk-gcp)
 
 Again, please add your own community package repository, no matter if it currently contains packages that you consider useful for anybody else.
