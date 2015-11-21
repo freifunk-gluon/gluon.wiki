@@ -28,9 +28,24 @@ If you want to be able to mount Fat32-USB-devices, you need these additional pac
     kmod-nls-koi8r  \
     kmod-nls-utf8
 ```
-#Example
+#Example my model
 To enable simple USB support for only the **TL-WR1043ND** add this line in your `site.mk`:
 
     GLUON_TLWR1043_SITE_PACKAGES := mod-usb-core kmod-usb2
 
 Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the type you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2015.1.x/targets/ar71xx-generic/profiles.mk)
+
+#Example by target:
+```
+ifeq ($(GLUON_TARGET),x86-generic)
+# support the usb stack on x86 devices
+# and add a few common USB NICs
+GLUON_SITE_PACKAGES += \
+	kmod-usb-core \
+	kmod-usb2 \
+	kmod-usb-hid \
+	kmod-usb-net \
+	kmod-usb-net-asix \
+	kmod-usb-net-dm9601-ether
+endif
+```
