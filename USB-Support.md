@@ -66,3 +66,12 @@ GLUON_SITE_PACKAGES += \
 	kmod-usb-net-dm9601-ether
 endif
 ```
+
+#Example site.mk
+
+
+
+This is a non-exhaustive list of site-repos from communities with a site.mk with USB support:
+
+* [Kiel](https://git.freifunk.in-kiel.de/ffki-site/tree/site.mk)
+* [Darmstadt](https://github.com/freifunk-darmstadt/site-ffda/blob/master/site.mk)
