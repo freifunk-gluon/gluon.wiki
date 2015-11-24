@@ -37,7 +37,6 @@ To enable simple USB support for only some models with at least 8MB RAM add thes
 
 ```
 #ar71xx-generic
-GLUON_TLWR710_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWR842_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWR1043_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWR2543_SITE_PACKAGES := kmod-usb-core kmod-usb2
@@ -49,6 +48,7 @@ GLUON_GLINET_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WZRHPG450H_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WZRHPAG300H_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_ARCHERC7_SITE_PACKAGES := kmod-usb-core kmod-usb2
+#GLUON_TLWR710_SITE_PACKAGES := kmod-usb-core kmod-usb2 # better not, there are some models with only 4MB
 
 #mpc85xx-generic
 GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
