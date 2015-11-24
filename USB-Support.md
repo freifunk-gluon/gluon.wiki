@@ -28,6 +28,8 @@ If you want to be able to mount Fat32-USB-devices, you need these additional pac
     kmod-nls-koi8r  \
     kmod-nls-utf8
 ```
+( maybe also add `usbutils` - untested)
+
 #Example by Model
 Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the model you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2015.1.x/targets/ar71xx-generic/profiles.mk)
 
