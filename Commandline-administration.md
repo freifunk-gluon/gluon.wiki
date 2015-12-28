@@ -254,7 +254,7 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 Mesh on LAN
 -----------
 
-This will activate mesh on all LAN ports (yellow on most devices)
+This will activate mesh on all LAN ports (yellow on most devices). These commands work on Gluon 2015.1.x only, don't use in the master! (You will break your config subtly)
 
     # activate
     uci set network.client.ifname="bat0"
