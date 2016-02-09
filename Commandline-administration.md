@@ -18,14 +18,15 @@ Install new Firmware via commandline
 Setting location
 ----------------
 
-    # uci set gluon-node-info.@location[0].latitude=53.834470
-    # uci set gluon-node-info.@location[0].longitude=10.702518
-    # uci set gluon-node-info.@location[0].share_location=1
-    # uci commit gluon-node-info
+    uci set gluon-node-info.@location[0].latitude=53.834470
+    uci set gluon-node-info.@location[0].longitude=10.702518
+    uci set gluon-node-info.@location[0].share_location=1
+    uci commit gluon-node-info
 
 Check settings:
 
-    # uci show gluon-node-info
+    uci show gluon-node-info
+
     gluon-node-info.@location[0]=location
     gluon-node-info.@location[0].share_location=1
     gluon-node-info.@location[0].latitude=53.834470
@@ -34,9 +35,9 @@ Check settings:
 Setting contact
 ---------------
 
-    # uci get gluon-node-info.@owner[0] || uci add gluon-node-info owner
-    # uci set gluon-node-info.@owner[0].contact=example@example.com
-    # uci commit gluon-node-info
+    uci get gluon-node-info.@owner[0] || uci add gluon-node-info owner
+    uci set gluon-node-info.@owner[0].contact=example@example.com
+    uci commit gluon-node-info
 
 Check settings:
 
@@ -89,9 +90,9 @@ This will disable the client network while the mesh network stays active:
 Set existing fastd private key
 ------------------------------
 
-    # uci set fastd.mesh_vpn.enabled=1
-    # uci set fastd.mesh_vpn.secret=18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
-    # uci commit fastd
+    uci set fastd.mesh_vpn.enabled=1
+    uci set fastd.mesh_vpn.secret=18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+    uci commit fastd
 
 Show fastd public key
 ---------------------
