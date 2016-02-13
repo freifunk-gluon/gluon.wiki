@@ -32,6 +32,7 @@ While not every community has its own package repository and not every package i
 * [Gütersloh](https://github.com/search?utf8=%E2%9C%93&q=ffgt_packages&type=Repositories&ref=searchresults)
 * [Mainz, Wiesbaden](https://github.com/freifunk-mwu/packages-ffmwu/tree/wi)
 * [Aachen](https://github.com/ffac/gluon-ssid-changer)
+* [Frankfurt am Main](https://github.com/freifunk-ffm/packages)
 
 
 Again, please add your own community package repository, no matter if it currently contains packages that you consider useful for anybody else.
