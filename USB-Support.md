@@ -44,6 +44,7 @@ GLUON_TLWDR4300_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WNDR3700_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WRT160NL_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_DIR825B1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_DIR505A1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_GLINET_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WZRHPG450H_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_WZRHPAG300H_SITE_PACKAGES := kmod-usb-core kmod-usb2
