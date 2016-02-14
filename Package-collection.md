@@ -16,23 +16,23 @@ Please expand this list with your own package developments if you think they mig
 ## Community repositories
 While not every community has its own package repository and not every package in it is useful for other communities, if you are looking for a functionality that is not provided by Gluon core or the packages above, maybe you will find something in those repositories:
 
-* [Bremen](https://github.com/FreifunkBremen/ffhb-packages/)
-* [Fulda](https://github.com/freifunk-fulda/fffd-packages/)
-* [Hamburg](https://github.com/freifunkhamburg/ffhh-packages)
 * [Gluon Community Packages (GCP)](https://github.com/freifunk-gcp)
+* [Aachen](https://github.com/ffac/gluon-ssid-changer)
+* [Braunschweig](https://github.com/permanentmedia/ffbs-packages)
+* [Bremen](https://github.com/FreifunkBremen/ffhb-packages/)
+* [Darmstadt](https://github.com/freifunk-darmstadt/ffda-packages)
+* [Dresden](https://github.com/c3d2/gluon-packages/tree/patched/gluon)
+* [Frankfurt am Main](https://github.com/freifunk-ffm/packages)
+* [Fulda](https://github.com/freifunk-fulda/fffd-packages/)
+* [Gütersloh](https://github.com/search?utf8=%E2%9C%93&q=ffgt_packages&type=Repositories&ref=searchresults)
+* [Hamburg](https://github.com/freifunkhamburg/ffhh-packages)
+* [Mayen-Koblenz](https://github.com/FreifunkMYK/gluon-packages-extra)
+* [Mainz, Wiesbaden](https://github.com/freifunk-mwu/packages-ffmwu/tree/wi)
+* [München](https://github.com/freifunkMUC/gluon-packages)
 * VfN-NRW [Offline SSID](https://github.com/VfN-NRW/offline-ssid), [legacy-stats](https://github.com/VfN-NRW/legacy-stats)
 * [Freifunk Rheinland e.V.](https://github.com/ffrl/ffrl-packages)
+* [Troisdorf](https://github.com/Freifunk-Troisdorf/packages)
 * [wifi-config](https://github.com/do9xe/wifi-config)
-* [München](https://github.com/freifunkMUC/gluon-packages)
-* [Dresden](https://github.com/c3d2/gluon-packages/tree/patched/gluon)
-* [Darmstadt](https://github.com/freifunk-darmstadt/ffda-packages)
-* [Braunschweig](https://github.com/permanentmedia/ffbs-packages)
-* [Mayen-Koblenz](https://github.com/FreifunkMYK/gluon-packages-extra)
 * [Westerwald](https://github.com/FreifunkWesterwald/gluon-extra-packages)
-* [Gütersloh](https://github.com/search?utf8=%E2%9C%93&q=ffgt_packages&type=Repositories&ref=searchresults)
-* [Mainz, Wiesbaden](https://github.com/freifunk-mwu/packages-ffmwu/tree/wi)
-* [Aachen](https://github.com/ffac/gluon-ssid-changer)
-* [Frankfurt am Main](https://github.com/freifunk-ffm/packages)
-
 
 Again, please add your own community package repository, no matter if it currently contains packages that you consider useful for anybody else.
