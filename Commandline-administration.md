@@ -20,6 +20,7 @@ Setting location
 
     uci set gluon-node-info.@location[0].latitude=53.834470
     uci set gluon-node-info.@location[0].longitude=10.702518
+    uci set gluon-node-info.@location[0].altitude=11.51
     uci set gluon-node-info.@location[0].share_location=1
     uci commit gluon-node-info
 
@@ -31,6 +32,7 @@ Check settings:
     gluon-node-info.@location[0].share_location=1
     gluon-node-info.@location[0].latitude=53.834470
     gluon-node-info.@location[0].longitude=10.702518
+    gluon-node-info.@location[0].altitude=11.51
 
 Setting contact
 ---------------
