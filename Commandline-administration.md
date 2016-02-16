@@ -220,7 +220,7 @@ This will disable the client network while the mesh network stays active:
     /etc/init.d/network restart
 
 ### activate
-    uci set wireless.client_radio0.disabled=1
+    uci set wireless.client_radio0.disabled=0
     uci commit wireless
     /etc/init.d/network restart
 
