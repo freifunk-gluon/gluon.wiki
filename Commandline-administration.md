@@ -19,7 +19,7 @@ On this page you can find various commands to manage your gluon based node using
 
 As an alternative to wget you can push the firmware file from your client using scp
 
-# Add SSH key
+## Add SSH key
 
     SSH_KEY="ssh-rsa ..."
     touch /etc/dropbear/authorized_keys
