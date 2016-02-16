@@ -260,10 +260,10 @@ Please keep in mind changing the channel can prevent nearby devices from meshing
 Execute the following commands to enable PoE passthrough, or add to `/etc/rc.local` to
 automatically enable on boot.
 
-    # One of these three:
-    GPIO=20 # TP-LINK CPE210/510
-    GPIO=8 # Ubiquiti Nanostation M2/M5 (XM)
-    GPIO=2 # Ubiquiti Nanostation M2/M5 (XW)
+    # Uncomment one of these three:
+    #GPIO=20 # TP-LINK CPE210/510
+    #GPIO=8 # Ubiquiti Nanostation M2/M5 (XM)
+    #GPIO=2 # Ubiquiti Nanostation M2/M5 (XW)
 
     echo $GPIO > /sys/class/gpio/export
     echo out > /sys/class/gpio/gpio$GPIO/direction
