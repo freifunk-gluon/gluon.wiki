@@ -255,6 +255,20 @@ This will disable the client network while the mesh network stays active:
 
 Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
+# PoE passthrough
+
+Execute the following commands to enable PoE passthrough, or add to `/etc/rc.local` to
+automatically enable on boot.
+
+    # One of these three:
+    GPIO=20 # TP-LINK CPE210/510
+    GPIO=8 # Ubiquiti Nanostation M2/M5 (XM)
+    GPIO=2 # Ubiquiti Nanostation M2/M5 (XW)
+
+    echo $GPIO > /sys/class/gpio/export
+    echo out > /sys/class/gpio/gpio$GPIO/direction
+    echo 1 > /sys/class/gpio/gpio$GPIO/value
+
 # Device specific
 
 ## TP-Link CPE 210/510/...
@@ -266,18 +280,7 @@ Please keep in mind changing the channel can prevent nearby devices from meshing
     uci commit network
     /etc/init.d/network restart
 
-### PoE passthrough
-    echo 20 > /sys/class/gpio/export
-    echo out > /sys/class/gpio/gpio20/direction
-    echo 1 > /sys/class/gpio/gpio20/value
-
 ## Ubiquiti
-
-### PoE passthrough on Nanostation M
-
-    echo 8 > /sys/class/gpio/export
-    echo out > /sys/class/gpio/gpio8/direction
-    echo 1 > /sys/class/gpio/gpio8/value
 
 ### Transmit power on Ubiquiti devices
 
