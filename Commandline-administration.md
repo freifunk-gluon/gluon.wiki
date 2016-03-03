@@ -74,6 +74,7 @@ As an alternative to wget you can push the firmware file from your client using 
 
     # uci set system.@system[0].hostname='newname'
     # uci commit system
+    # /etc/init.d/system reload
 
 ### Check settings
 
