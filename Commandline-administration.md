@@ -217,41 +217,41 @@ This will disable the client network while the mesh network stays active:
 ### deactivate
     uci set wireless.client_radio0.disabled=1
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ### activate
     uci set wireless.client_radio0.disabled=0
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ## Disable IBSS/Ad-Hoc Mesh Network
 
 ### deactivate
     uci set wireless.ibss_radio0.disabled=1
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ### activate
     uci set wireless.ibss_radio0.disabled=0
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ## Disable 802.11s Mesh Network
 
 ### deactivate
     uci set wireless.mesh_radio0.disabled=1
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ### activate
     uci set wireless.mesh_radio0.disabled=0
     uci commit wireless
-    /etc/init.d/network restart
+    wifi
 
 ## Change wireless channel
-    # uci set wireless.radio0.channel=X
-    # uci commit wireless
-    # wifi 
+    uci set wireless.radio0.channel=X
+    uci commit wireless
+    wifi 
 
 Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
