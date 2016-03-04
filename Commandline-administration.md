@@ -232,8 +232,15 @@ This will disable the client network while the mesh network stays active:
     uci commit wireless
     wifi
 
+since 2016.1:
+
+    uci set wireless.mesh_radio0.disabled=1
+    # uci set wireless.mesh_radio0.disabled=1 #On 5GHz nodes
+    uci commit wireless
+    wifi
+
 ### activate
-    uci set wireless.ibss_radio0.disabled=0
+    uci set wireless.mesh_radio0.disabled=0
     uci commit wireless
     wifi
 
