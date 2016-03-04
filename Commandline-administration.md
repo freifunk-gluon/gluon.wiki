@@ -141,18 +141,29 @@ Depending on the setup your community uses this can be helpful to avoid reregist
 
 ### Mesh on LAN
 
-This will activate mesh on all LAN ports (yellow on most devices).
+This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
 
-These commands work on Gluon 2015.1.x only, don't use in the master! (You will break your config subtly)
-
-#### activate
+#### activate (Gluon 2015.1.x)
     uci set network.client.ifname="bat0"
     uci set network.mesh_lan.auto=1
     uci commit network
     /etc/init.d/network restart
 
-#### deactivate
+#### deactivate (Gluon 2015.1.x)
     uci set network.client.ifname="bat0 $(cat /lib/gluon/core/sysconfig/lan_ifname)"
+    uci set network.mesh_lan.auto=0
+    uci commit network
+    /etc/init.d/network restart
+
+
+#### activate (Gluon 2016.1.x)
+    for iface in $(cat /lib/gluon/core/sysconfig/lan_ifname); do uci del_list network.client.ifname=$iface; done
+    uci set network.mesh_lan.auto=1
+    uci commit network
+    /etc/init.d/network restart
+
+#### deactivate (Gluon 2016.1.x)
+    for iface in $(cat /lib/gluon/core/sysconfig/lan_ifname); do uci add_list network.client.ifname=$iface; done
     uci set network.mesh_lan.auto=0
     uci commit network
     /etc/init.d/network restart
@@ -227,19 +238,23 @@ This will disable the client network while the mesh network stays active:
 
 ## Disable IBSS/Ad-Hoc Mesh Network
 
-### deactivate
+### deactivate (Gluon 2016.1.x)
     uci set wireless.ibss_radio0.disabled=1
     uci commit wireless
     wifi
 
-since 2016.1:
+### activate (Gluon 2016.1.x)
+    uci set wireless.ibss_radio0.disabled=0
+    uci commit wireless
+    wifi
 
+### deactivate (Gluon 2015.1.x)
     uci set wireless.mesh_radio0.disabled=1
     # uci set wireless.mesh_radio1.disabled=1 #On 5GHz nodes
     uci commit wireless
     wifi
 
-### activate
+### activate (Gluon 2015.1.x)
     uci set wireless.mesh_radio0.disabled=0
     uci commit wireless
     wifi
