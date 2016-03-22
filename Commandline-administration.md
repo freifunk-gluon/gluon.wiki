@@ -95,9 +95,11 @@ As an alternative to wget you can push the firmware file from your client using 
 
 ### Disable fastd
 
+    # /etc/init.d/fastd stop
     # uci set fastd.mesh_vpn.enabled=0
     # uci commit fastd
-    # /etc/init.d/fastd stop
+
+*Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
 
 ### Show fastd public key
 
