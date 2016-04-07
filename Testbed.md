@@ -13,3 +13,4 @@ http://hintshop.ludvig.co.nz/show/persistent-names-usb-serial-devices/
 - 10 f-f jumper cable
 - Raspberry Pi 2
 - SD Card
+- powerful 12V DC powersupply
