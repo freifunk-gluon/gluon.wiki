@@ -26,6 +26,7 @@ While not every community has its own package repository and not every package i
 * [Fulda](https://github.com/freifunk-fulda/fffd-packages/)
 * [Gütersloh](https://github.com/search?utf8=%E2%9C%93&q=ffgt_packages&type=Repositories&ref=searchresults)
 * [Hamburg](https://github.com/freifunkhamburg/ffhh-packages)
+* [Hochstift](https://git.c3pb.de/freifunk-pb/ffho-packages/tree/master/ffho)
 * [Mayen-Koblenz](https://github.com/FreifunkMYK/gluon-packages-extra)
 * [Mainz, Wiesbaden](https://github.com/freifunk-mwu/packages-ffmwu/tree/wi)
 * [München](https://github.com/freifunkMUC/gluon-packages)
