@@ -1,16 +1,22 @@
-Network Architecture Roadmap
-============================
+This roadmap is not set in stone - we may always decide to defer a problematic feature to a later release, or bring something forward if we are provided with patches. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
-1. [ ] nodes do DHCP on their own
-1. [ ] nodes become default gateway for v4
-1. [ ] nodes become default gateway for v6
-1. [ ] route IPv4 traffic in IPv6
-1. [ ] anycast DNS, optionally terminated on node
-1. [ ] transition to layer3 mesh
+## Gluon 2016.2
+- [x] Support Ralink/Mediatek-based WLAN adapters
+- [ ] Decreased use of UCI for protocol-specific configuration
+- [ ] Rewrite autoupdater in C
+- [ ] Add support for segmentation of MLD/IGMP domains and batman-adv's multicast optimization
+- See https://github.com/freifunk-gluon/gluon/milestones/2016.2 for issues to be solved for Gluon 2016.2
+- Scheduled for June 2016
 
-IPv6 Anycast Gateway
---------------------
+## Gluon 2016.3
+- Integration of a new configuration system more suitable for Gluon than UCI (NeoRaider's GSoC project)
+- Experimental support for the Babel routing protocol with l3roamd
+- New respondd protocol? (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
+- Support for [NetJSON](http://netjson.org/)?
+- Scheduled for September~November 2016
 
-- [ ] run gluon-radvd on local-node, announce off-link prefix, announce default gateway
-- [ ] prevent routes from gluon-radvd reaching the nodes routing table yet allow SLAAC
-- [ ] receive default routes using ripng
+## Gluon 2017.1
+- Mesh-independent autoupdater
+- New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)
+  - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
+- Scheduled for early 2017
