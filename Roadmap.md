@@ -13,6 +13,7 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 - Experimental support for the Babel routing protocol with l3roamd
 - New respondd protocol? (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
 - Support for [NetJSON](http://netjson.org/)?
+- Migration to [LEDE](https://www.lede-project.org/) project (depending on LEDE release schedule)
 - Scheduled for September~November 2016
 
 ## Gluon 2017.1
