@@ -40,7 +40,7 @@ As an alternative to wget you can push the firmware file from your client using 
 
 Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a german keyboard a tedious task. 
 
-For this to work you have to explicitely enable the busybox applet **loadkmap** during gluon build time. you can do that eg. in _GLUON_DIR/include/config_ or me target specific in _GLUON_DIR/target/<profile>/config_ . add
+For this to work you have to explicitely enable the busybox applet **loadkmap** during gluon build time. you can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/target/<profile>/config_ (if you don't want the applet in all profiles). add
 
     CONFIG_BUSYBOX_CONFIG_LOADKMAP=y
 
