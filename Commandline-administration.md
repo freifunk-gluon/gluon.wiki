@@ -36,6 +36,21 @@ As an alternative to wget you can push the firmware file from your client using 
     uci commit autoupdater
     autoupdater -f
 
+## Load a new keyboard layout
+
+Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface. Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a german keyboard a tedious task. 
+
+For this to work you have to explicitely enable the busybox applet **loadkmod** during gluon build time. you can do that eg. in include/config or me target specific in target/<profile>/config . add
+
+    CONFIG_BUSYBOX_CONFIG_LOADKMAP=y
+
+If the **loadkmod** executable is available in your Gluon build you can load keymaps like this
+
+    loadkmap < /usr/share/keymaps/i386/qwertz/de-latin1-nodeadkeys.bmap
+
+a readymade package of binary keymaps (the format expected by busybox, converted from the debian keymaps package) can be downloaded [here](https://github.com/edeso/busybox-keymaps/raw/master/busybox-keymaps.tgz) .
+The whole package is 1.1MB in size, so you might want to copy only selected maps to your box if you are constrained for space. Placing the maps into /usr/share/keymaps/ would be good style but is not necessarily needed.
+
 # Node Information
 
 ##Setting location
