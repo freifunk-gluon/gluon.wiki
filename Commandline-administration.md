@@ -38,7 +38,7 @@ As an alternative to wget you can push the firmware file from your client using 
 
 ## Load a new keyboard layout
 
-Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface. Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a german keyboard a tedious task. 
+Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a german keyboard a tedious task. 
 
 For this to work you have to explicitely enable the busybox applet **loadkmod** during gluon build time. you can do that eg. in include/config or me target specific in target/<profile>/config . add
 
