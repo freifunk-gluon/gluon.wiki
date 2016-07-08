@@ -193,7 +193,10 @@ This will change the behaviour of the WAN port (on most devices the blue port) s
     uci commit network
     /etc/init.d/network restart
 
-*Note:* If you now connect your WAN port to your Home Router too and don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
+*Note:*
+
+1. If you now connect your WAN port to your Home Router too and don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
+2. Be sure to have [VPN disabled](#disable-fastd), otherwise this connection would build up another fastd tunnel inside the Freifunk net.
 
 #### deactivate
     uci set network.mesh_wan.auto=0
