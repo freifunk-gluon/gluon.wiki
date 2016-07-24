@@ -312,6 +312,8 @@ automatically enable on boot.
     echo out > /sys/class/gpio/gpio$GPIO/direction
     echo 1 > /sys/class/gpio/gpio$GPIO/value
 
+To prevent the `/etc/rc.local` to be overwritten during a sysupgrade add the filename as one line into `/etc/sysupgrade.conf`
+
 # Device specific
 
 ## TP-Link CPE 210/510/...
