@@ -29,6 +29,20 @@ As an alternative to wget you can push the firmware file from your client using 
 
     grep -cEo "\[.*W.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local
 
+## Show router model
+    # With vendor and hardware version (example: "tp-link-tl-wdr4300-v1")
+    lua -e 'print(require("platform_info").get_image_name())'
+    # With vendor and hardware version (human readable, example: "TP-Link TL-WDR4300 v1")
+    lua -e 'print(require("platform_info").get_model())'
+    # Only type of router (example: "tl-wdr4300")
+    lua -e 'print(require("platform_info").get_board_name())'
+
+## Show installed gluon version
+    # Gluon version (example: "v2016.1.5")
+    cat /lib/gluon/gluon-version
+    # Build version (example: "2016.1.5-stable-2016-06.05")
+    cat /lib/gluon/release
+
 ## Change AutoUpdater Branch
 
     uci set autoupdater.settings.enabled=1
