@@ -47,6 +47,7 @@ As an alternative to wget you can push the firmware file from your client using 
 
     uci set autoupdater.settings.enabled=1
     uci set autoupdater.settings.branch=stable
+    uci set autoupdater.stable.good_signatures='1'  # new since August 2016?
     uci commit autoupdater
     autoupdater -f
 
