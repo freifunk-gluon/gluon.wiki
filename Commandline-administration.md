@@ -189,16 +189,19 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
 
 
 #### activate (Gluon 2016.1.x)
-    for iface in $(cat /lib/gluon/core/sysconfig/lan_ifname); do uci del_list network.client.ifname=$iface; done
     uci set network.mesh_lan.auto=1
-    uci commit network
-    /etc/init.d/network restart
+    for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
+      uci del_list network.client.ifname=$ifname
+    done
+    uci commit
 
 #### deactivate (Gluon 2016.1.x)
-    for iface in $(cat /lib/gluon/core/sysconfig/lan_ifname); do uci add_list network.client.ifname=$iface; done
     uci set network.mesh_lan.auto=0
-    uci commit network
-    /etc/init.d/network restart
+    for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
+      uci add_list network.client.ifname=$ifname
+    done
+    uci commit
+
 
 ### Mesh on WAN
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
