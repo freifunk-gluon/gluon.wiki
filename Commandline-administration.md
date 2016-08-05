@@ -194,6 +194,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
       uci del_list network.client.ifname=$ifname
     done
     uci commit
+    /etc/init.d/network restart
 
 #### deactivate (Gluon 2016.1.x)
     uci set network.mesh_lan.auto=0
@@ -201,6 +202,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
       uci add_list network.client.ifname=$ifname
     done
     uci commit
+    /etc/init.d/network restart
 
 
 ### Mesh on WAN
