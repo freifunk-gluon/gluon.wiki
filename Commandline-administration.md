@@ -150,6 +150,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
     uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
     uci set gluon-simple-tc.mesh_vpn.enabled=1
     uci commit gluon-simple-tc
+    /etc/init.d/fastd restart
 
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
@@ -159,6 +160,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
     uci set simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
     uci set simple-tc.mesh_vpn.enabled=1
     uci commit simple-tc
+    /etc/init.d/fastd restart
 
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
