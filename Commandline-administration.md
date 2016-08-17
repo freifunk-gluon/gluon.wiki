@@ -193,7 +193,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
     for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
       uci del_list network.client.ifname=$ifname
     done
-    uci commit
+    uci commit network
     /etc/init.d/network restart
 
 #### deactivate (Gluon 2016.1.x)
@@ -201,7 +201,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
     for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
       uci add_list network.client.ifname=$ifname
     done
-    uci commit
+    uci commit network
     /etc/init.d/network restart
 
 
