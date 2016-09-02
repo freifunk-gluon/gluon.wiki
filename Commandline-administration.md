@@ -131,6 +131,16 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
 
+### Disable fastd encryption
+
+    # uci del_list fastd.mesh_vpn.method=salsa2012+umac
+    # uci add_list fastd.mesh_vpn.method=null
+    # uci add_list fastd.mesh_vpn.method=salsa2012+umac
+    # uci commit fastd
+    # /etc/init.d/fastd restart
+
+*Note*: Your community's servers need to support unencrypted connections.
+
 ### Show fastd public key
 
     # /etc/init.d/fastd show_key mesh_vpn
