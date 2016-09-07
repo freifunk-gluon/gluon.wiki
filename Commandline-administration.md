@@ -280,6 +280,15 @@ And finish it all up:
     # reboot
 If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
 
+### switching WAN network to LAN ports 
+#### WAN at all LAN ports (switch mode)
+
+If you don't need Freifunk on LAN but do need more network ports of your local private network, you can user your router as switch.
+
+    uci set network.client.ifname=bat0
+    uci set network.wan.ifname='eth0 eth1'
+    uci commit network
+
 # Wireless configuration
 
 All Tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
