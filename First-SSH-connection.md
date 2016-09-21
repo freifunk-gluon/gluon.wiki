@@ -15,7 +15,7 @@ From this you'll get something like the following output:
 
 The 1st entry contains the ipv6 address of your machine. The 2nd entry is your router (that's what you're looking for). The rest are the other nodes connected to the same bridge.
 
-So after you got the address you'll ssh into your router linke this:
+So after you got the address you'll ssh into your router like this:
 
 ```ssh -6 root@fe80::aaaa:bbbb:cccc:fefe%eth0```
 
