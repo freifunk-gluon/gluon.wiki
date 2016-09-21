@@ -1,4 +1,4 @@
-On this page you can find various commands to manage your gluon based node using the command line. You can access the commandline remotely using SSH if you've added keys or defined a password in the configuration wizzard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6.
+On this page you can find various commands to manage your gluon based node using the command line. You can access the command line remotely using SSH if you've added keys or defined a password in the configuration wizzard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6.
 
 # Common Tasks
 
@@ -10,7 +10,7 @@ On this page you can find various commands to manage your gluon based node using
     uci commit gluon-setup-mode
     reboot
 
-## Install new Firmware via commandline
+## Install new firmware via commandline
 
     cd /tmp/
     wget [FIRMWAREURL]
@@ -53,9 +53,9 @@ As an alternative to wget you can push the firmware file from your client using 
 
 ## Load a new keyboard layout
 
-Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a german keyboard a tedious task. 
+Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a German keyboard a tedious task. 
 
-For this to work you have to explicitely enable the busybox applet **loadkmap** during gluon build time. you can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/target/&lt;profile&gt;/config_ (if you don't want the applet in all profiles). add
+For this to work you have to explicitely enable the busybox applet **loadkmap** during gluon build time. You can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/target/&lt;profile&gt;/config_ (if you don't want the applet in all profiles). add
 
     CONFIG_BUSYBOX_CONFIG_LOADKMAP=y
 
@@ -63,7 +63,7 @@ If the **loadkmap** executable is available in your Gluon build you can load key
 
     loadkmap < /usr/share/keymaps/i386/qwertz/de-latin1-nodeadkeys.bmap
 
-a readymade package of binary keymaps (the format expected by busybox, converted from the debian keymaps package) can be downloaded [here](https://github.com/edeso/busybox-keymaps/raw/master/busybox-keymaps.tgz) .
+A readymade package of binary keymaps (the format expected by busybox, converted from the Debian keymaps package) can be downloaded [here](https://github.com/edeso/busybox-keymaps/raw/master/busybox-keymaps.tgz) .
 The whole package is 1.1MB in size, so you might want to copy only selected maps to your box if you are constrained for space. Placing the maps into /usr/share/keymaps/ would be good style but is not necessarily needed.
 
 # Node Information
@@ -254,7 +254,7 @@ While making only minimal changes to the network configuration of the node, you 
 This example is designed to keep as much of the upper level network layout consistent with the default state, in particular the interface `br-wan` still is the interface which handles local network traffic (Ethernet & WiFi), which is used e.g. by the firewall.  
 This example uses VLAN id 42. The necessary VLAN configuration of your local network will not be explained.
 
-This example was used on a TP-Link TL-WR841Nv9, which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
+This example was used on a TP-Link TL-WR841Nv9 which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
 
     # uci set network.mesh_wan.auto=1
     # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
@@ -291,7 +291,7 @@ If you don't need Freifunk on LAN but do need more network ports of your local p
 
 # Wireless configuration
 
-All Tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
+All tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
 
 ## Disable Client Network
 This will disable the client network while the mesh network stays active:
@@ -379,7 +379,7 @@ To prevent the `/etc/rc.local` to be overwritten during a sysupgrade add the fil
 
 ### Transmit power on Ubiquiti devices
 
-There is a bug in the current (2015/01) OpenWRT Barrier Breaker which prevents to factor in the antenna gain for transmission power setting. This is still existant in Chaos Calmer (Gluon 2016.1). Therefor your device will actually transmit with higher power than advertised in the web-UI. This ist a) usually illegal and b) while clients may receive a great signal they will most likely be unable to answer. To prevent this we lower the power manually. 
+There is a bug in the current (2015/01) OpenWRT Barrier Breaker which prevents to factor in the antenna gain for transmission power setting. This is still existant in Chaos Calmer (Gluon 2016.1). Therefore your device will actually transmit with higher power than advertised in the web-UI. This is a) usually illegal and b) while clients may receive a great signal they will most likely be unable to answer. To prevent this we lower the power manually. 
 
 #### Nanostation
 
@@ -426,4 +426,4 @@ Settings for Nanostation: [here](http://i.imgur.com/wfamB7C.png)
     /etc/init.d/network restart
 
 # Additional links
- * A german reference can be found at [freifunk.net](https://wiki.freifunk.net/Konsole)
+ * A German reference can be found at [freifunk.net](https://wiki.freifunk.net/Konsole)
