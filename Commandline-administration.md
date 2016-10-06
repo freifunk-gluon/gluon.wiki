@@ -125,26 +125,26 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 
 ### Disable fastd
 
-    # /etc/init.d/fastd stop
-    # uci set fastd.mesh_vpn.enabled=0
-    # uci commit fastd
+    /etc/init.d/fastd stop
+    uci set fastd.mesh_vpn.enabled=0
+    uci commit fastd
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
 
 ### Disable fastd encryption
 
-    # uci del_list fastd.mesh_vpn.method=salsa2012+umac
-    # uci add_list fastd.mesh_vpn.method=null
-    # uci add_list fastd.mesh_vpn.method=salsa2012+umac
-    # uci commit fastd
-    # /etc/init.d/fastd restart
+    uci del_list fastd.mesh_vpn.method=salsa2012+umac
+    uci add_list fastd.mesh_vpn.method=null
+    uci add_list fastd.mesh_vpn.method=salsa2012+umac
+    uci commit fastd
+    /etc/init.d/fastd restart
 
 *Note*: Your community's servers need to support unencrypted connections.
 
 ### Show fastd public key
 
-    # /etc/init.d/fastd show_key mesh_vpn
-    18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648    
+    /etc/init.d/fastd show_key mesh_vpn
+    ~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648    
 
 ### Set existing fastd private key
 
@@ -175,22 +175,22 @@ Depending on the setup your community uses this can be helpful to avoid reregist
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
 ### Set a static IPv4 for the WAN-Port
-    # uci set network.wan.proto=static
-    # uci set network.wan.ipaddr=XXX.XXX.XXX.XXX
-    # uci set network.wan.netmask=XXX.XXX.XXX.XXX
-    # uci set network.wan.gateway=XXX.XXX.XXX.XXX
-    # uci commit network
-    # /etc/init.d/network restart
+    uci set network.wan.proto=static
+    uci set network.wan.ipaddr=XXX.XXX.XXX.XXX
+    uci set network.wan.netmask=XXX.XXX.XXX.XXX
+    uci set network.wan.gateway=XXX.XXX.XXX.XXX
+    uci commit network
+    /etc/init.d/network restart
 
 #### DNS server
 
-    # uci add_list gluon-wan-dnsmasq.@static[0].server=XXX.XXX.XXX.XXX
-    # uci commit gluon-wan-dnsmasq
-    # /etc/init.d/dnsmasq restart
+    uci add_list gluon-wan-dnsmasq.@static[0].server=XXX.XXX.XXX.XXX
+    uci commit gluon-wan-dnsmasq
+    /etc/init.d/dnsmasq restart
 
 ### Enable DHCP for the WAN-Port
-    # uci set network.wan.proto=dhcp
-    # uci commit network
+    uci set network.wan.proto=dhcp
+    uci commit network
 
 ### Mesh on LAN
 
@@ -256,28 +256,28 @@ This example uses VLAN id 42. The necessary VLAN configuration of your local net
 
 This example was used on a TP-Link TL-WR841Nv9 which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
 
-    # uci set network.mesh_wan.auto=1
-    # uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
-    # uci set network.wan_vlan=device
-    # uci set network.wan_vlan.type=8021q
-    # uci set network.wan_vlan.vid=42
-    # uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
-    # uci set network.wan_vlan.name=vlan-wan
-    # uci set network.wan.ifname=vlan-wan
+    uci set network.mesh_wan.auto=1
+    uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
+    uci set network.wan_vlan=device
+    uci set network.wan_vlan.type=8021q
+    uci set network.wan_vlan.vid=42
+    uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
+    uci set network.wan_vlan.name=vlan-wan
+    uci set network.wan.ifname=vlan-wan
 Then configure your private WiFi like you usually would:
 
-    # uci set wireless.wan_radio0=wifi-iface
-    # uci set wireless.wan_radio0.device=radio0
-    # uci set wireless.wan_radio0.network=wan
-    # uci set wireless.wan_radio0.mode=ap
-    # uci set wireless.wan_radio0.encryption=psk2
-    # uci set wireless.wan_radio0.ssid="privates WLAN"
-    # uci set wireless.wan_radio0.key="geheime Passphrase für mein WLAN"
-    # uci set wireless.wan_radio0.disabled=0
+    uci set wireless.wan_radio0=wifi-iface
+    uci set wireless.wan_radio0.device=radio0
+    uci set wireless.wan_radio0.network=wan
+    uci set wireless.wan_radio0.mode=ap
+    uci set wireless.wan_radio0.encryption=psk2
+    uci set wireless.wan_radio0.ssid="privates WLAN"
+    uci set wireless.wan_radio0.key="geheime Passphrase für mein WLAN"
+    uci set wireless.wan_radio0.disabled=0
 And finish it all up:
 
-    # uci commit
-    # reboot
+    uci commit
+    reboot
 If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
 
 ### switching WAN network to LAN ports 
