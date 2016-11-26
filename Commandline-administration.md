@@ -120,6 +120,8 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 
 ## Uplink-Related
 
+The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
+
 ### Enabling fastd
 
     # uci set fastd.mesh_vpn.enabled=1
@@ -134,6 +136,16 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
     uci commit fastd
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
+
+This will desable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
+
+### Disable fast for a limited time
+
+You can remotely stop fastd for a while with this script from your console
+
+    SECONDS=3600 # one hour
+    ssh root@your:ipv6::addr:ess '(/etc/init.d/fastd stop && sleep '$SECONDS' && /etc/init.d/fastd start)&'
+
 
 ### Disable fastd encryption
 
