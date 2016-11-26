@@ -99,7 +99,7 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 
 ### Check settings
 
-    # uci show gluon-node-info
+    $ uci show gluon-node-info
     ....
     gluon-node-info.@owner[0]=owner
     gluon-node-info.@owner[0].contact=example@example.com
@@ -112,7 +112,7 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 
 ### Check settings
 
-    # uci show system
+    $ uci show system
     ....
     system.@system[0].hostname='newname'
 
@@ -124,9 +124,9 @@ The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
 
 ### Enabling fastd
 
-    # uci set fastd.mesh_vpn.enabled=1
-    # uci commit fastd
-    # /etc/init.d/fastd generate_key mesh_vpn
+    $ uci set fastd.mesh_vpn.enabled=1
+    $ uci commit fastd
+    $ /etc/init.d/fastd generate_key mesh_vpn
     18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 
 ### Disable fastd
