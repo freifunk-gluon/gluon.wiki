@@ -27,7 +27,7 @@ or `del_list` to Remove the given string from an existing list option:
 
     del_list <config>.<section>.<option>="list element"
 
-[https://wiki.openwrt.org/doc/uci](UCI Documentation)
+See also the [UCI Documentation](https://wiki.openwrt.org/doc/uci)
 
 # Common Tasks
 
