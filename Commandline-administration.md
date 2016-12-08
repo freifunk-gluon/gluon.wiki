@@ -136,6 +136,7 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
 ## Changing hostname
 
     uci set system.@system[0].hostname='newname'
+    uci set system.@system[0].pretty_hostname='newname'
     uci commit system
     /etc/init.d/system reload
 
