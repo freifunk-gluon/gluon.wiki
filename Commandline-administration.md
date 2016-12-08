@@ -1,5 +1,28 @@
 On this page you can find various commands to manage your gluon based node using the command line. You can access the command line remotely using SSH if you've added keys or defined a password in the configuration wizzard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6.
 
+# Basics
+Most settings can be done with the UCI configuration tool. You read the current value with 
+
+    uci get <config>.<section>.<option>
+
+If you don't know where to find a certain value search for it with 
+
+    uci show | grep searchpattern
+
+for setting a value you use 
+
+    uci set <config>.<section>.<option>="new value"
+
+If the variable is a list, for example `fastd.mesh_vpn.method`, use `uci set` to set the first list array element and every further element add with
+
+    uci add_list <config>.<section>.<option>="new list element"
+
+or `del_list` to Remove the given string from an existing list option:
+
+    del_list <config>.<section>.<option>="list element"
+
+see https://wiki.openwrt.org/doc/uci
+
 # Common Tasks
 
 ## Reboot
