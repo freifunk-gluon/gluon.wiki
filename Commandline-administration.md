@@ -1,7 +1,13 @@
 On this page you can find various commands to manage your gluon based node using the command line. You can access the command line remotely using SSH if you've added keys or defined a password in the configuration wizzard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6.
 
 # Basics
-Most settings can be done with the UCI configuration tool. You read the current value with 
+Most settings can be done with the UCI configuration tool.
+
+## shell
+On the console you have a Linux `busybox` shell with a limited command set.
+
+## UCI
+You read the current value with 
 
     uci get <config>.<section>.<option>
 
@@ -21,7 +27,7 @@ or `del_list` to Remove the given string from an existing list option:
 
     del_list <config>.<section>.<option>="list element"
 
-see https://wiki.openwrt.org/doc/uci
+[https://wiki.openwrt.org/doc/uci](UCI Documentation)
 
 # Common Tasks
 
@@ -475,4 +481,4 @@ Settings for Nanostation: [here](http://i.imgur.com/wfamB7C.png)
     /etc/init.d/network restart
 
 # Additional links
- * A German reference can be found at [freifunk.net](https://wiki.freifunk.net/Konsole)
+ * A German reference can be found at [freifunk.net](https://wiki.freifunk.net/Konsole#Auf_der_Kommandozeile)
