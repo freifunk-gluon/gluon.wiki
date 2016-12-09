@@ -134,14 +134,25 @@ The whole package is 1.1MB in size, so you might want to copy only selected maps
     gluon-node-info.@owner[0].contact=example@example.com
 
 ## Changing hostname
+    $ pretty-hostname newhostname-with-utf8-support
+    ...
+    root@newhostname-with-utf8-support:~# 
+
+### Check settings
+    $ pretty-hostname
+    ....
+    hostname-with-utf8-support
+
+
+#### Setting Hostname without pretty-hostname
+*Note*: this paragraph is meant for routers with old firmware, that may not have 'pretty-hostname', yet.
+This way utf8-support is not given.
 
     uci set system.@system[0].hostname='newname'
-    uci set system.@system[0].pretty_hostname='newname'
     uci commit system
     /etc/init.d/system reload
 
-### Check settings
-
+#### Showing Hostname without pretty-hostname
     $ uci show system
     ....
     system.@system[0].hostname='newname'
