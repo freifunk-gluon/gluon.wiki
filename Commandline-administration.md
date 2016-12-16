@@ -243,7 +243,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
 
     uci add_list gluon-wan-dnsmasq.@static[0].server=XXX.XXX.XXX.XXX
     uci commit gluon-wan-dnsmasq
-    /etc/init.d/dnsmasq restart
+    /etc/init.d/gluon-wan-dnsmasq restart
 
 ### Enable DHCP for the WAN-Port
     uci set network.wan.proto=dhcp
