@@ -29,7 +29,7 @@ or `del_list` to Remove the given string from an existing list option:
 
 See also the [UCI Documentation](https://wiki.openwrt.org/doc/uci)
 
-Your Gluon Release may have some custom scripts, which use temporary UCI state do some of its magic. So it may be a good idea to check changes before commit:
+Your Gluon Release may have some custom scripts, which use temporary UCI state to do some of its magic. So it may be a good idea to check changes before commit:
 
     uci changes
 
