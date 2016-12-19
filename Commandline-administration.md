@@ -109,7 +109,7 @@ By default the physical console gets blanked after 10 minutes (600 secs). You ca
 
     cat /sys/module/kernel/parameters/consoleblank
 
-Gluon/OpenWrt is lacking the needed `setterm` binary to manipulate this timeout. Luckily the timeout is set via a control sequence "\033[<signal>;<value>]". Valid combinations are listed on the console_codes man page.
+Gluon/OpenWrt is lacking the needed `setterm` binary to manipulate this timeout. Luckily the timeout is set via a control sequence `"\033[<signal>;<value>]"`. Valid combinations are listed on the console_codes man page.
 
     Linux Console Private CSI Sequences
 
@@ -129,9 +129,9 @@ Gluon/OpenWrt is lacking the needed `setterm` binary to manipulate this timeout.
 
 Knowing that we can disable the timeouts for blanking and monitor switch off
 
-   printf '\033[9;0]\033[14;0]
+    printf '\033[9;0]\033[14;0]
 
-
+If you want to make the changes permanent, you can add the line to `~/.profile`, which is executed everytime a shell is started. If the file is missing simply create it.
 
 # Node Information
 
