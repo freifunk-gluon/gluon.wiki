@@ -88,7 +88,7 @@ To use a different branch than saved, on time only, use:
 
     autoupdater -b [NAMEOFBRANCH]
 
-## Changing/Load a new OpenWrt keyboard layout
+## Change the OpenWrt keyboard layout
 
 Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a German keyboard a tedious task. 
 
