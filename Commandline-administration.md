@@ -88,15 +88,15 @@ To use a different branch than saved, on time only, use:
 
     autoupdater -b [NAMEOFBRANCH]
 
-## Load a new keyboard layout
+## Changing/Load a new OpenWrt keyboard layout
 
 Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a German keyboard a tedious task. 
 
-For this to work you have to explicitely enable the busybox applet **loadkmap** during gluon build time. You can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/targets/&lt;profile&gt;/config_ (if you don't want the applet in all profiles). add
+For this to work you have to explicitely enable the busybox applet `loadkmap` during gluon build time. You can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/targets/&lt;profile&gt;/config_ (if you don't want the applet in all profiles). add
 
     CONFIG_BUSYBOX_CONFIG_LOADKMAP=y
 
-If the **loadkmap** executable is available in your Gluon build you can load keymaps like this
+When the `loadkmap` applet is available in your Gluon build you can load keymaps like this
 
     loadkmap < /usr/share/keymaps/i386/qwertz/de-latin1-nodeadkeys.bmap
 
