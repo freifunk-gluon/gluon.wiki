@@ -3,7 +3,7 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 ## Gluon 2017.1
 - [x] Decrease use of UCI for protocol-specific configuration
 - [ ] Rewrite autoupdater in C
-- [ ] Migrate to [LEDE](https://www.lede-project.org/) project (depending on LEDE release schedule)
+- [x] Migrate to [LEDE](https://www.lede-project.org/) project (depending on LEDE release schedule)
 - [ ] Experimental support for the Babel routing protocol with l3roamd
 - [ ] VXLANs for Mesh-on-WAN/LAN
 
