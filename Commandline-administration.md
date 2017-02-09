@@ -214,7 +214,7 @@ The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
 
 This will desable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
 
-### Disable fast for a limited time
+### Disable fastd for a limited time
 
 You can remotely stop fastd for a while with this script from your console
 
