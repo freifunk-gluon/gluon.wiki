@@ -6,7 +6,7 @@ Scenarios:
 Possible goals, under which the config system may need redesigning (numbered for reference, not ordered importance):
  1. No initial setup necessary
  2. Setup via WiFi only possible
- 3. Avoiding "rouge" DHCP servers in config mode
+ 3. Avoiding "rogue" DHCP servers in config mode
  4. Easier changing of settings after initial setup
 
 Possible things to change with targeted goals in []:
