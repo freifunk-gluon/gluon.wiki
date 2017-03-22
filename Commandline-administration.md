@@ -235,7 +235,12 @@ You can remotely stop fastd for a while with this script from your console
 ### Show fastd public key
 
     /etc/init.d/fastd show_key mesh_vpn
-    ~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648    
+    ~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648   
+
+### Show fastd private key
+
+    uci get fastd.mesh_vpn.secret
+    1234567890123456789012345678901234567890123456789012345678901234    
 
 ### Set existing fastd private key
 
