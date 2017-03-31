@@ -135,7 +135,7 @@ If you want to make the changes permanent, you can add the line to `~/.profile`,
 
 # Node Information
 
-##Setting location
+## Setting location
 
     uci set gluon-node-info.@location[0].latitude=53.834470
     uci set gluon-node-info.@location[0].longitude=10.702518
@@ -143,7 +143,7 @@ If you want to make the changes permanent, you can add the line to `~/.profile`,
     uci set gluon-node-info.@location[0].share_location=1
     uci commit gluon-node-info
 
-###Check settings
+### Check settings
 
     uci show gluon-node-info
 
