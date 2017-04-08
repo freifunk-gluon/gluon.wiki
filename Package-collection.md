@@ -28,7 +28,7 @@ While not every community has its own package repository and not every package i
 * [Hamburg](https://github.com/freifunkhamburg/ffhh-packages)
 * [Hochstift](https://git.c3pb.de/freifunk-pb/ffho-packages/tree/master/ffho)
 * [Mayen-Koblenz](https://github.com/FreifunkMYK/gluon-packages-extra)
-* [Mainz, Wiesbaden](https://github.com/freifunk-mwu/packages-ffmwu/tree/wi)
+* [Mainz, Wiesbaden & Umgebung](https://github.com/freifunk-mwu/packages-ffmwu/tree/master)
 * [München](https://github.com/freifunkMUC/gluon-packages)
 * VfN-NRW [Offline SSID](https://github.com/VfN-NRW/offline-ssid), [legacy-stats](https://github.com/VfN-NRW/legacy-stats)
 * [Freifunk Rheinland e.V.](https://github.com/ffrl/ffrl-packages)
