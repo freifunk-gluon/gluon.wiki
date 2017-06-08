@@ -4,11 +4,14 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 - [ ] Experimental support for the Babel routing protocol with l3roamd
 - [ ] VXLANs for Mesh-on-WAN/LAN
 - [ ] Rewrite autoupdater in C
-- [ ] Mesh-independent autoupdater?
-- [ ] New respondd protocol? (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
-- [ ] Support for [NetJSON](http://netjson.org/)?
-- [ ] New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)?
-  - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
 
 ## Gluon 2017.2 + 1
+
+- [ ] Mesh-independent autoupdater
+- [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
+- [ ] Support for [NetJSON](http://netjson.org/)
+- [ ] New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)
+  - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
+
+## Gluon 2017.2 + 2
 - [ ] Integration of a new configuration system more suitable for Gluon than UCI (NeoRaider's GSoC project)
