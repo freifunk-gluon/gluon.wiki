@@ -2,7 +2,7 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 
 ## Gluon 2017.2
 - [ ] Experimental support for the Babel routing protocol with l3roamd
-- [ ] VXLANs for Mesh-on-WAN/LAN
+- [x] VXLANs for Mesh-on-WAN/LAN
 - [ ] Rewrite autoupdater in C
 
 ## Gluon 2017.2 + 1
