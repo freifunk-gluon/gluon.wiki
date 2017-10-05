@@ -76,17 +76,21 @@ As an alternative to wget you can push the firmware file from your client using 
     # Build version (example: "2016.1.5-stable-2016-06.05")
     cat /lib/gluon/release
 
-## Change AutoUpdater Branch
+## Change autoupdater branch
 
     uci set autoupdater.settings.enabled=1
     uci set autoupdater.settings.branch=stable
-    uci set autoupdater.stable.good_signatures='1'  # workaround for manual update / August 2016
     uci commit autoupdater
     autoupdater -f
 
-To use a different branch than saved, on time only, use:
+To use a different branch than saved, one time only, use:
 
-    autoupdater -b [NAMEOFBRANCH]
+    autoupdater -b [NAMEOFBRANCH] -f
+
+To do an update to a firmware without enough signatures
+
+    uci set autoupdater.stable.good_signatures='1'
+    autoupdater -f
 
 ## Change the OpenWrt keyboard layout
 
