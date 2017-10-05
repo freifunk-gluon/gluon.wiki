@@ -55,6 +55,8 @@ GLUON_ARCHERC7_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
 ```
 
+**Note:** since Gluon 2017.x you need another syntax to add those packages only for certain models.
+
 #Example by Target:
 ```
 ifeq ($(GLUON_TARGET),x86-generic)
