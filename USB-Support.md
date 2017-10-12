@@ -55,7 +55,15 @@ GLUON_ARCHERC7_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
 ```
 
-**Note:** since Gluon 2017.x you need another syntax to add those packages only for certain models.
+**Note:** since Gluon 2017.x you need another syntax to add those packages only for certain models, i.e.
+```
+GLUON_tp-link-tl-wr842n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr842n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr842n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043nd-v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
+```
 
 #Example by Target:
 ```
