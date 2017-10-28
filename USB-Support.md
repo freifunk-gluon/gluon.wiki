@@ -30,7 +30,7 @@ If you want to be able to mount Fat32-USB-devices, you need these additional pac
 ```
 ( maybe also add `usbutils` - untested)
 
-#Example by Model
+# Example by Model
 Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the model you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2016.1.x/targets/ar71xx-generic/profiles.mk)
 
 To enable simple USB support for only some models with at least 8MB RAM add these lines in your `site.mk`:
@@ -85,7 +85,7 @@ GLUON_tp-link-tl-wdr4900-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 ```
 (use the target names of https://github.com/freifunk-gluon/gluon/blob/master/targets/ar71xx-generic#L163)
 
-#Example by Target:
+# Example by Target:
 ```
 ifeq ($(GLUON_TARGET),x86-generic)
 # support the usb stack on x86 devices
@@ -100,9 +100,7 @@ GLUON_SITE_PACKAGES += \
 endif
 ```
 
-#Example site.mk
-
-
+# Example site.mk
 
 This is a non-exhaustive list of site-repos from communities with a site.mk with USB support:
 
