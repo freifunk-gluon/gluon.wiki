@@ -55,15 +55,35 @@ GLUON_ARCHERC7_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
 ```
 
-**Note:** since Gluon 2017.x you need another syntax to add those packages only for certain models, i.e.
+Since Gluon 2017.x you need another syntax to add those packages only for certain models:
 ```
+#ar71xx-generic
 GLUON_tp-link-tl-wr842n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr842n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr842n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr1043nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr1043nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr1043nd-v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr1043n-nd-v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wdr4300-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-tl-wr2543n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_linksys-wrt160nl_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_d-link-dir-825-rev-b1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_d-link-dir-505-rev-a1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_d-link-dir-505-rev-a2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_gl-inet-6408a-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_gl-inet-6416a-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_netgear-wndr3700_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_netgear-wndr3700v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_netgear-wndr3700v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_buffalo-wzr-hp-g450h_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_buffalo-wzr-hp-g300h_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_tp-link-archer-c7-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
+
+#mpc85xx-generic
+GLUON_tp-link-tl-wdr4900-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 ```
+(use the target names of https://github.com/freifunk-gluon/gluon/blob/master/targets/ar71xx-generic#L163)
 
 #Example by Target:
 ```
