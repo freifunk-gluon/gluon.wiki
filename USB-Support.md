@@ -77,7 +77,7 @@ GLUON_netgear-wndr3700_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_netgear-wndr3700v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_netgear-wndr3700v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_buffalo-wzr-hp-g450h_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_buffalo-wzr-hp-g300h_SITE_PACKAGES := kmod-usb-core kmod-usb2
+GLUON_buffalo-wzr-hp-g300nh_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-archer-c7-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 
 #mpc85xx-generic
