@@ -292,6 +292,10 @@ Depending on the setup your community uses this can be helpful to avoid reregist
     uci set network.wan.proto=dhcp
     uci commit network
 
+### Mesh VXLAN ID (2017.2+)
+The VXLAN ID can be discovered from the `domain_seed`.
+    lua -lgluon.util -e 'print(tonumber(gluon.util.site_seed_bytes("gluon-mesh-vxlan", 3), 16))'
+
 ### Mesh on LAN
 
 This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
