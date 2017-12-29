@@ -100,7 +100,17 @@ IPv4.
     - The package works by DNAT on ebtables base
     - Technically and policically not clear. Postponed.
 
-   
+### 3. Working on pending issues, especially:
+
+- OOM trouble since 2017.x [6] (Martin)
+    - Critical issue since LEDE (2017.x)
+    - Frequent crashes on 32MB devices
+    - The problem is most likely in fq_codel
+    - Setting fq_memory_limit to 200 seems to fix the issue
+    - Next steps:
+        - Test different values for fq_memory_limit
+        - Maybe set fq_memory_limit on 32MB devices as a hotfix
+
 ### 4. Not on agenda: Automated Tests
 
 - Pro:
@@ -117,5 +127,3 @@ IPv4.
    - Automated tests have no priority for us yet, as we have no actual problem to solve.
    - If somebody is interested in helping here: feel free.
    - Some first ideas: [Link - Automated tests](https://github.com/freifunk-gluon/gluon/wiki/Automated-Tests)
-
-
