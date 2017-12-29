@@ -61,7 +61,7 @@ The project is growing, more and more people are contributing, which is awesome!
 - [BABEL+l3roamd](https://github.com/freifunk-gluon/gluon/pull/934) (Christof)
     - Discussion on IPvL (IPvLegacy) support:
         - The development of ddhcpd has fallen asleep.
-        - Neoraider sugests, that clients do not have to communicate to other clients
+        - Neoraider suggests, that clients do not have to communicate to other clients via IPv4 (it would be enough to communicate via IPv6)
             - We could use xlat464.
             - Each client would get the same IPv4 address.
             - Client isolation would be enabled for IPv4.
