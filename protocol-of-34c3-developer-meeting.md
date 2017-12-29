@@ -80,7 +80,7 @@ IPv4.
 - [gluon-hoodselector](https://github.com/freifunk-gluon/gluon/pull/1226) (Jan-Tarek)
     - Needs adjustments, so it uses the domain api from lemoer instead of hoodfiles.
     - May be greater adjustments because the domain api maybe needs to be extended in a more flexible way, so switching the domain often would be possible.
-- gluon-config-mode-geo-locator (Jan-Tarek)
+- [gluon-config-mode-geo-locator](https://github.com/freifunk-gluon/gluon/pull/1201) (Jan-Tarek)
     - With this PR the routers are able to scan the surrounding wifi to determine their location based on external databases.
     - No more information yet, since nobody has reviewed it and Jan-Tarek is not able to speak in mumble.
 - [gluon-ebtables-limit-arp](https://github.com/freifunk-gluon/gluon/pull/1113) (Linus)
