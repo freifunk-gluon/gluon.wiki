@@ -1,6 +1,6 @@
-### 1. Improving the Gluon maintainer model?
-
 27.12.2017, 9 participants on site, circa 8 listeners remote via mumble
+
+### 1. Improving the Gluon maintainer model?
 
 The project is growing, more and more people are contributing, which is awesome! But how to cope with the extra work on the maintainer side? How can we best help Matthias? Is there a way to share the maintenance workload?
 
