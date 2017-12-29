@@ -51,6 +51,7 @@ The project is growing, more and more people are contributing, which is awesome!
     - Guideline: Review-Process
     - Checklist before Release
     - Detailed Documentation for the project (no resonance here)
+- Those would be TODOs
 
 ### 4. Not on agenda: Automated Tests
 
