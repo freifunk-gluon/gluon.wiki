@@ -53,6 +53,55 @@ The project is growing, more and more people are contributing, which is awesome!
     - Detailed Documentation for the project (no resonance here)
 - Those would be TODOs
 
+### Reviewing & discussing pending PRs
+
+- gluon-radv-filterd (Jan-Philipp)
+    - state: there were some resource issues
+- BABEL+l3roamd (Christof)
+    - Discussion on IPvL (IPvLegacy) support:
+        - The development of ddhcpd has fallen asleep.
+        - Neoraider sugests, that clients do not have to communicate to other clients
+            - We could use xlat464.
+            - Each client would get the same IPv4 address.
+            - Client isolation would be enabled for IPv4.
+            - On the supernode/gateway a na64 daemon would be needed, which can handle that each client has the same 
+IPv4.
+            - Roaming in IPv4 is (hopefully) already solved by the IPv6-roaming, since each v4 client has a unique IPv6 assigned
+        - Initial babel support will be merged and released without IPv4.
+        - Currently Christoph and skorpy are using dns64+nat64 in their babel setup.
+            - They incourage to test those setup and write applications which do not work with dns64+nat64 into the [wiki](https://wiki.freifunk.net/IPv6#Anwendungen.2C_die_mit_IPV6_.2B_NAT64_nicht_klar_kommen)
+- "Add domain specific configs to gluon" (lemoer)
+    - The PR allows building multiple different site configurations into one firmware.
+    - Switching between them is currently solved by the scripts in */lib/gluon/upgrade/* which write into the flash. So it's highly undesirable that the domain is changed very often.
+    - PR is already tested by kb-light and hexa-.
+    - A lot of feedback from neoraider is already implemented.
+    - Will be merged soon.
+- gluon-hoodselector (Jan-Tarek)
+    - Needs adjustments, so it uses the domain api from lemoer instead of hoodfiles.
+    - May be greater adjustments because the domain api maybe needs to be extended in a more flexible way, so switching the domain often would be possible.
+- gluon-config-mode-geo-locator (Jan-Tarek)
+    - With this PR the routers are able to scan the surrounding wifi to determine their location based on external databases.
+    - No more information yet, since nobody has reviewed it and Jan-Tarek is not able to speak in mumble.
+- gluon-ebtables-limit-arp (Linus)
+    - This package should catch at least the heavy ARP-Scans.
+    - A daemon in C was written, which updates ebtables rules
+    - Problem: currently it talks to batman by spawning batctl as subprocess: 
+        - Alternative A: directly reading from debugfs - smaller change, for now
+        - Alternative B: port the DAT in batman to netlink and use netlink in the daemon - longtime
+        - Before the merging alternative A should be fulfilled
+    - Problem: ebtables rules are also set via spawing an ebtables subprocess:
+        - Alternative A: leave it as it is
+        - Alternative B: directly talk to the kernel interface
+        - Merging with alternative A is completely fine.
+        - Evaluate how ugly the ebtables kernel api is and decide then.
+- gluon-alt-esc (Linus)
+    - Package that provides a second wifi interface where a local exit gateway could be set.
+    - The package works by DNAT on ebtables base
+    - Technically and policically not clear. Postponed.
+
+    
+
+
 ### 4. Not on agenda: Automated Tests
 
 - Pro:
