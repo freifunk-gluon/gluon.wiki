@@ -44,9 +44,12 @@ The project is growing, more and more people are contributing, which is awesome!
 
 - Writing down guidelines:
     - Guideline: "How to solve problems in the gluon way"
+        - Small things:
+            - "lua > shell"
+            - try to avoid spawning processes in daemons
+        - Conceptual things
     - Guideline: Review-Process
     - Checklist before Release
-        - fo
     - Detailed Documentation for the project (no resonance here)
 
 ### 4. Not on agenda: Automated Tests
