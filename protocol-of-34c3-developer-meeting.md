@@ -64,6 +64,6 @@ The project is growing, more and more people are contributing, which is awesome!
 - Result of discussion:
    - Automated tests have no priority for us yet, as we have no actual problem to solve.
    - If somebody is interested in helping here: feel free.
-   - Some first ideas: **TODO: LINK**
+   - Some first ideas: [Link - Automated tests](https://github.com/freifunk-gluon/gluon/wiki/Automated-Tests)
 
 
