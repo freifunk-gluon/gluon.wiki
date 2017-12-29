@@ -11,7 +11,7 @@ The project is growing, more and more people are contributing, which is awesome!
    - He emphasizes that this is not **his** project, instead it's **our** project.
    - Everyone with commit access has the same rights (as in LEDE now)
    - If the code quality gets lower (in some borders), it's not that dramatically. More important is that the project continues in it's development.
-   - Bugs are toleratable, if they are not happening to often.
+   - Bugs are tolerable, if they are not happening too often.
    - Result: Also merge what's not perfect yet and improve later.
 - Submaintainer per subsystems:
    - Similar to the linux kernel
