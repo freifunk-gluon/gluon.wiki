@@ -11,3 +11,21 @@ A simple test scenario may look like this:
 - check whether the mesh works
 - check whether fastd works
 - ...
+
+Mögliche Tests:
+- Funktioniert der Buildprozess?
+- Bootet die Firmware?
+- Funktionieren die Setupmodule, wie erwartet?
+- Funktionieren die upgrade-scripte?
+- Laufen die Services?
+- Funktioniert VPN?
+- Funktioniert Mesh?
+- Funktioniert das Clientnetz?
+- Test auf verschiedenen Hardwareplattformen
+
+Vorhandene Ansätze/Beispiele
+- Das OpenWRT-community-Repo besitzt ein automatisches Testen für PRs
+- LEDE und OpenWRT bauen "nur" Branches.
+- LEDE baut nicht mehr die komplette Toolchain
+- https://github.com/qca/boardfarm Qualcom Boardfarm, automated Testing für OpenWRT basierte Router
+- Eine Kombination aus  pyexpect + pyserial + pytest mit serieller Konsole und dummen switchen reicht zum automatisierten Testing
