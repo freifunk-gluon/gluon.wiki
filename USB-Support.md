@@ -65,7 +65,6 @@ GLUON_tp-link-tl-wr1043n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr1043n-v5_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wdr4300-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr2543n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_linksys-wrt160nl_SITE_PACKAGES := kmod-usb-core kmod-usb2
