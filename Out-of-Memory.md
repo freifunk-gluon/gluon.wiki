@@ -8,7 +8,7 @@ The motivation of this page is ticket [#1243](https://github.com/freifunk-gluon/
 
 Collect any external things that might help other people to understand and debug OOM issues here.
 
-* [Add some links here, explaining userspace vs. kernelspace allocations, pages, slabs, kmalloc(), kmem_cache_alloc(), vmalloc(), /proc/slabinfo, /proc/vmallocinfo, /proc/vmstat, echo 'm' > /proc/sysrq-trigger,...]
+* [Add some links here, explaining userspace vs. kernelspace allocations, VIRT/RES/SHR, pages, slabs, kmalloc(), kmem_cache_alloc(), vmalloc(), /proc/slabinfo, /proc/vmallocinfo, /proc/vmstat, echo 'm' > /proc/sysrq-trigger,...]
 
 # How to Debug
 
