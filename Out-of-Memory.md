@@ -14,7 +14,7 @@ Collect any external things that might help other people to understand and debug
 
 * Build Gluon with <some-debug-options>
 * On OOM and after reboot, get crash report from /sys/kernel/debug/crashlog
-* Try to find a reproducable, isolate setup!
+* Try to find a reproducable, isolated setup!
 * Observe:
   * /proc/slabinfo
   * /proc/vmallocinfo
@@ -43,7 +43,7 @@ Collect any external things that might help other people to understand and debug
 _Observations so far:_
 * First observed after the first Gluon releases based on LEDE
 * Nothing suspicious in /proc/slabinfo on crash
-** Seems to outrule the Linux bridge or batman-adv as a potential causes
+  * Seems to outrule the Linux bridge or batman-adv as a potential causes
 * Setting 'echo fq_memory_limit 200 > /sys/kernel/debug/ieee80211/phy0/aqm' (seemingly?) had a positive effect
 
 Tasks:
