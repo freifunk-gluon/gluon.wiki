@@ -20,6 +20,7 @@ Collect any external things that might help other people to understand and debug
   * /proc/vmallocinfo
   * /proc/vmstat
   * echo 'm' > /proc/sysrq-trigger; dmesg
+  * /sys/kernel/debug/ieee80211/phy0/aqm
 * Helpful tools:
   * Traffic monitoring: tcpdump, wireshark, etc.
   * Traffic generators: mausezahn, iperf, tcpreplay, etc.
@@ -48,6 +49,17 @@ _Observations so far:_
 
 Tasks:
 * Finding a setup to reproduce the issue in an isolated configuration.
+
+NeoRaider's test wishlist:
+1. Observe reported memory usage in /sys/kernel/debug/ieee80211/phy0/aqm before crash
+1. Check if OOM is reproducible with all WLAN disabled (both mesh and AP), but active VPN (and possibly wired mesh)
+1. On a node with WLAN mesh only:
+    1. Check if crash is reproducible with disabled AP
+    1. Test different values for fq_memory_limit, can be set in `/etc/hotplug.d/ieee80211/01-gluon-core-codel-memusage`. What is the highest value that fixes crashes reliably
+    1. Like ii., but with disabled AP
+
+All of these tests should be done on both the master and the next branch of Gluon.
+
 
 ## OOM on IP Fragments
 
