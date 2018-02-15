@@ -4,6 +4,7 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 - [ ] Experimental support for the Babel routing protocol with l3roamd
 - [x] VXLANs for Mesh-on-WAN/LAN
 - [x] Rewrite autoupdater in C
+- [x] Multidomain Support
 
 ## Gluon 2018.1 + 1
 
