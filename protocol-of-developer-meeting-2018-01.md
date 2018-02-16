@@ -1,5 +1,3 @@
-# Gluon Developer Meeting #1/2018
-
 date: 15.02.2017 21:00, ca. 16 attending people, via mumble.freifunk.net
 
 ## 1. Reworking last meeting: acceleration of development
