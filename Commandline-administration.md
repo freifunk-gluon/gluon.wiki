@@ -282,7 +282,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
     uci set network.wan.proto=dhcp
     uci commit network
 
-### Mesh VXLAN ID (2017.2+)
+### Mesh VXLAN ID (>=2018.1)
 The VXLAN ID can be discovered from the `domain_seed`.
 
     lua -lgluon.util -e 'print(tonumber(gluon.util.site_seed_bytes("gluon-mesh-vxlan", 3), 16))'
