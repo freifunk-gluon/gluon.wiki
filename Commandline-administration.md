@@ -254,17 +254,7 @@ You can remotely stop fastd for a while with this script from your console
 
 Depending on the setup your community uses this can be helpful to avoid reregistration of your node due to new fastd keys
 
-### Limit Bandwidth (Gluon 2015.1.x)
-
-    uci set gluon-simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
-    uci set gluon-simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
-    uci set gluon-simple-tc.mesh_vpn.enabled=1
-    uci commit gluon-simple-tc
-    /etc/init.d/fastd restart
-
-*Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
-
-### Limit Bandwidth (Gluon 2016.x)
+### Limit Bandwidth (Gluon >=2016.x)
 
     uci set simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
     uci set simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
@@ -301,20 +291,7 @@ The VXLAN ID can be discovered from the `domain_seed`.
 
 This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
 
-#### activate (Gluon 2015.1.x)
-    uci set network.client.ifname="bat0"
-    uci set network.mesh_lan.auto=1
-    uci commit network
-    /etc/init.d/network restart
-
-#### deactivate (Gluon 2015.1.x)
-    uci set network.client.ifname="bat0 $(cat /lib/gluon/core/sysconfig/lan_ifname)"
-    uci set network.mesh_lan.auto=0
-    uci commit network
-    /etc/init.d/network restart
-
-
-#### activate (Gluon 2016.1.x)
+#### activate (Gluon >=2016.1.x)
     uci set network.mesh_lan.auto=1
     for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
       uci del_list network.client.ifname=$ifname
@@ -322,7 +299,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
     uci commit network
     /etc/init.d/network restart
 
-#### deactivate (Gluon 2016.1.x)
+#### deactivate (Gluon >=2016.1.x)
     uci set network.mesh_lan.auto=0
     for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
       uci add_list network.client.ifname=$ifname
@@ -413,23 +390,13 @@ This will disable the client network while the mesh network stays active:
 
 ## Disable IBSS/Ad-Hoc Mesh Network
 
-### deactivate (Gluon 2016.1.x)
+### deactivate (Gluon >=2016.1.x)
     uci set wireless.ibss_radio0.disabled=1
     uci commit wireless
     wifi
 
-### activate (Gluon 2016.1.x)
+### activate (Gluon >=2016.1.x)
     uci set wireless.ibss_radio0.disabled=0
-    uci commit wireless
-    wifi
-
-### deactivate (Gluon 2015.1.x)
-    uci set wireless.mesh_radio0.disabled=1
-    uci commit wireless
-    wifi
-
-### activate (Gluon 2015.1.x)
-    uci set wireless.mesh_radio0.disabled=0
     uci commit wireless
     wifi
 
@@ -506,11 +473,6 @@ you can check the currently set transmit power with:
 
     iwinfo radio0 txpower
 
-**Warning**: Starting with Gluon 2015.1 dive names and transmit power mapping have been changed. If you are on <2015.1 the correct command would be
-   
-    uci set wireless.radio0.txpower=8
-    uci commit
-    wifi
 
 #### Nanostation M2 **loco** 
    
