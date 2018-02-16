@@ -1,20 +1,15 @@
 # Gluon Developer Meeting #1/2018
 
-via mumble.freifunk.net
+date: 15.02.2017 21:00, ca. 16 attending people, via mumble.freifunk.net
 
-date: 15.02.2017 21:00
-
-ca. 16 attending people
-
-## 1. acceleration of development
+## 1. Reworking last meeting: acceleration of development
 
 - Generally the the development has accelerated a little, since the last meeting.
-- neoraider wants to write down guidelines, he inoffically likes to see for gluon.
+- neoraider wants to write down guidelines, he inoffically likes to see for gluon. [TODO]
 - mailing list archive: mlmmj -> http://mlmmj.org/
     - The ML archive is not accessible via web yet.
     - The archive is accessible via mail commands for now.
     - Neoraider wants to setup a mail software [TODO]
-- result:
 
 ## 2. Future projects
 
@@ -41,14 +36,16 @@ ca. 16 attending people
 
 - If someone wants to participate in the google summer of code and has a project idea and wants to participate, neoraider would be the maintainer.
 
-#### projects
+#### Already proposed Projects
+
+- Proposed projects are visible at https://projects.freifunk.net/
 - MPW is interested in implementing the GSoC project "Tunneldigger: support for connecting over IPv6 networks".
     - [Link](https://projects.freifunk.net/#/projects?project=libremesh_netjson_agent&lang=en) 
 - Evaluate usefulness and direction of LibreMesh NetJSON Agent, could be useful for replacing respondd
     - [Link](https://projects.freifunk.net/#/projects?project=libremesh_netjson_agent&lang=en)
 - Tata is a mentor for a google summer of code project: "Develop a new OpenWLANMap wardriver App which is compatible to newer Androids"
 
-#### own "gluon" projects
+#### Add an own proposal with a "gluon" project?
 
 - There is no own project yet.
 - The "network-rewrite" project seems not to be very suitable for GSoC, since it needs a lot of insights into OpenWrt.
@@ -71,9 +68,7 @@ ca. 16 attending people
 
 ## 4. Reviewing & discussing pending PRs
 
-### 4.1 domain documentation
-
-- [#1261](https://github.com/freifunk-gluon/gluon/pull/1261)
+### 4.1 domain documentation ([#1261](https://github.com/freifunk-gluon/gluon/pull/1261))
 - Plan:
      - Ugly formatted documentation is better than no documentation!
      - Add documentation a singe page for "multidomain". [TODO: lemoer]
@@ -84,41 +79,29 @@ ca. 16 attending people
     - It may be a good idea for future to add the site config option documentation into the *check_site.lua* files and merge them together into RestructuredText by a script.
 
 
-### 4.3 geolocator
-
-- [#1201](https://github.com/freifunk-gluon/gluon/pull/1201)
+### 4.3 geolocator ([#1201](https://github.com/freifunk-gluon/gluon/pull/1201))
 - neoraider plans to review soon.
 
 
-### 4.4 geolocater additional packages
-
-- [#1211](https://github.com/freifunk-gluon/gluon/pull/1211)
+### 4.4 geolocater additional packages ([#1211](https://github.com/freifunk-gluon/gluon/pull/1211))
 - depends on 4.3
 - neoraider reviews after 4.3
 
 
-### 4.5 hoodselector
-
-- [#1226](https://github.com/freifunk-gluon/gluon/pull/1226)
+### 4.5 hoodselector ([#1226](https://github.com/freifunk-gluon/gluon/pull/1226))
 - Reeds some more work to be based on the "multidomain" config feature.
 - Lemoer and tata will communicate, when tata has time to work on the PR.
 
 
-### 4.6 outdoor channels
-
-- [#1329](https://github.com/freifunk-gluon/gluon/pull/1329)
+### 4.6 outdoor channels ([#1329](https://github.com/freifunk-gluon/gluon/pull/1329))
 - Not that important, will be reviewed after the upcoming release.
 
 
-### 4.7 gluon-client-bridge: move IPv4 local subnet route to br-client
-
-- [#1312](https://github.com/freifunk-gluon/gluon/pull/1312)
+### 4.7 gluon-client-bridge: move IPv4 local subnet route to br-client ([#1312](https://github.com/freifunk-gluon/gluon/pull/1312))
 - Merged now live.
 
 
-### 4.8 Add site.conf option for fastd peer upgrade
-
-- [#1257](https://github.com/freifunk-gluon/gluon/pull/1257)
+### 4.8 Add site.conf option for fastd peer upgrade ([#1257](https://github.com/freifunk-gluon/gluon/pull/1257))
 - Generally the idea is good.
 - Code itself is not nice yet.
 - It deletes (all) peers before readding the new peers from the current site.conf after sysupgrade.
