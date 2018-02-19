@@ -5,6 +5,7 @@
   * [[USB Support]]
 
 * Development
+  * [[Device Integration]]
   * [[Roadmap]]
     * [[Network|Roadmap Network]]
   * Protocols
