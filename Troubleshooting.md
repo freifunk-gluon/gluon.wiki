@@ -1,6 +1,6 @@
 ## br0: received packet on bat0 with own address as source address
 ### Explanation
-The device `br0` complains, that it has seen packets from it's own mac address arrive on the bridge port `bat0`, the batman-adv mesh interface.
+The device `br0` complains, that it has seen packets from it's own mac address arrive on the bridge port `bat0`, the batman-adv mesh interface. This is likely caused by a loop in the client network.
 
 ### Recommendation
 Check `batctl tg` for the mac address of `br0` and find out who originates the mac address in the mesh. Resolve the originators mac address through respondd data, for example through a `nodes.json` file.
