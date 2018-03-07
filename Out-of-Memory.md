@@ -63,7 +63,7 @@ All of these tests should be done on both the master and the next branch of Gluo
 
 ## OOM on IP Fragments
 
-**Status:** Unsolved
+**Status:** Solved (unreleased)
 
 **Issue:** IPv4+v6 fragmentation buffers may buffer packets of up to a size of 8MB in total (4MB per address family)
 
@@ -73,7 +73,7 @@ All of these tests should be done on both the master and the next branch of Gluo
 
 ***
 
-Should be easily fixable by trimming /proc/sys/net/ipv6/ip6frag_{low,high}_thresh and /proc/sys/net/ipv4/ipfrag_{low,high}_thresh. Additional firewall rules might be considered, too.
+Mitigated in latest master and v2017.1.x. Additional firewall rules might be considered, too.
 
 # Archived Issues
 
