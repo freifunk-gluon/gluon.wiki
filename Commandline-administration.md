@@ -1,7 +1,7 @@
-On this page you can find various commands to manage your gluon based node using the command line. You can access the command line remotely using SSH if you've added keys or defined a password in the configuration wizzard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6.
+On this page you can find various commands to manage your Gluon based node using the command line. You can access the command line remotely using SSH if you've added your public key or defined a password in the configuration wizard. All nodes should be accessible using their IPv6 addresses. If in doubt ask your local community on how to find your devices IPv6 address.
 
 # Basics
-Most settings can be done with the UCI configuration tool.
+Most settings can be changed using the UCI configuration tool.
 
 ## shell
 On the console you have a Linux `busybox` shell with a limited command set.
@@ -46,13 +46,14 @@ Your Gluon Release may have some custom scripts, which use temporary UCI state t
 ## Install new firmware via commandline
 
     cd /tmp/
+    echo 3 > /proc/sys/vm/drop_caches
     wget [FIRMWAREURL]
     echo 3 > /proc/sys/vm/drop_caches
     sysupgrade [NAMEOFFIRMWAREFILE]
 
 As an alternative to wget you can push the firmware file from your client using scp
 
-## Add SSH key
+## Add SSH public key
 
     SSH_KEY="ssh-rsa ..."
     touch /etc/dropbear/authorized_keys
@@ -71,7 +72,7 @@ As an alternative to wget you can push the firmware file from your client using 
     lua -e 'print(require("platform_info").get_board_name())'
 
 ## Show installed gluon version
-    # Gluon version (example: "v2016.1.5")
+    # Gluon version (example: "v2017.1.5")
     cat /lib/gluon/gluon-version
     # Build version (example: "2016.1.5-stable-2016-06.05")
     cat /lib/gluon/release
@@ -83,11 +84,11 @@ As an alternative to wget you can push the firmware file from your client using 
     uci commit autoupdater
     autoupdater -f
 
-To use a different branch than saved, one time only, use:
+To use a different branch than saved only once, use:
 
     autoupdater -b [NAMEOFBRANCH] -f
 
-To do an update to a firmware without enough signatures
+To do an update to a firmware lacking enough signatures
 
     uci set autoupdater.stable.good_signatures='1'
     autoupdater -f
