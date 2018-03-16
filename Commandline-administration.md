@@ -324,7 +324,7 @@ This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
     uci commit network
     /etc/init.d/network restart
 
-### switch to legacy mode (without VXLAN, Gluon >=2018.1)
+#### switch to legacy mode (without VXLAN, Gluon >=2018.1)
     uci set network.mesh_lan.legacy='1'
     uci commit network
     /etc/init.d/network restart
@@ -358,7 +358,7 @@ This will change the behaviour of the WAN port (on most devices the blue port) s
     uci commit network
     /etc/init.d/network restart
 
-### switch to legacy mode (without VXLAN, Gluon >=2018.1)
+#### switch to legacy mode (without VXLAN, Gluon >=2018.1)
     uci set network.mesh_wan.legacy='1'
     uci commit network
     /etc/init.d/network restart
