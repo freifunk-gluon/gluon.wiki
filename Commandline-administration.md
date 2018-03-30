@@ -282,6 +282,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
 ### Enable DHCP for the WAN-Port
     uci set network.wan.proto=dhcp
     uci commit network
+    /etc/init.d/network restart
 
 ### Mesh VXLAN ID (>=2018.1)
 The VXLAN ID can be discovered from the `domain_seed`.
@@ -408,6 +409,7 @@ If you don't need Freifunk on LAN but do need more network ports of your local p
     uci set network.client.ifname=bat0
     uci set network.wan.ifname='eth0 eth1'
     uci commit network
+    /etc/init.d/network restart
 
 # Wireless configuration
 
