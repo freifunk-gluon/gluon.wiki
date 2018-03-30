@@ -413,6 +413,13 @@ If you don't need Freifunk on LAN but do need more network ports of your local p
 
 For the TP-LINK 3600/4300 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
 
+#### Client network on LAN ports (reverse switch mode)
+
+    uci set network.client.ifname='bat0 eth0'
+    uci set network.wan.ifname=eth1
+    uci commit network
+    /etc/init.d/network restart
+
 # Wireless configuration
 
 All tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
