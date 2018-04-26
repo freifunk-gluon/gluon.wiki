@@ -1,3 +1,16 @@
+## Build failed, why?
+
+Rebuild with `make V=s BUILD_LOG=1`. If it still fails you can search the build log for one of the following common errors:
+
+- opkg_install_cmd: Cannot install package
+- WARNING: Image file [...] is too big
+
+If no error is visible we can continue searching the build logs in either `openwrt/logs` or `lede/logs`. 
+
+```
+grep -r 'Error ' openwrt/logs
+```
+
 ## br0: received packet on bat0 with own address as source address
 ### Explanation
 The device `br0` complains, that it has seen packets from it's own mac address arrive on the bridge port `bat0`, the batman-adv mesh interface. This is likely caused by a loop in the client network.
