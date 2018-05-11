@@ -397,7 +397,7 @@ Then configure your private WiFi like you usually would:
     uci set wireless.wan_radio0.disabled=0
 And finish it all up:
 
-    uci commit
+    uci commit wireless
     reboot
 If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
 
@@ -525,18 +525,13 @@ There is a bug in the current (2015/01) OpenWRT Barrier Breaker which prevents t
 #### Nanostation
 
     uci set wireless.radio0.txpower=9
-    uci commit
+    uci commit wireless
     wifi
-
-you can check the currently set transmit power with:
-
-    iwinfo radio0 txpower
-
 
 #### Nanostation M2 **loco** 
    
     uci set wireless.radio0.txpower=12
-    uci commit
+    uci commit wireless
     wifi
 
 you can check the currently set transmit power with:
