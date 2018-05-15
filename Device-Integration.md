@@ -4,8 +4,4 @@ Before a device can be integrated into Gluon it needs to be integrated into Open
 
 ## Integration progress
 
-### Fritz!Box 4040
-
-- supported in OpenWrt Master ([1cb406d019](https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=1cb406d019dc84497a8405c470f0b0394d5ff64a))
-- waiting for the next OpenWrt release, because of larger patchset (likely 2018/04)
-- sysupgrade not working correctly, fixes in development
+A wishlist with progress for several devices is maintained at https://md.darmstadt.ccc.de/gluon-device-wishlist.
