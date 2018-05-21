@@ -287,7 +287,7 @@ Depending on the setup your community uses this can be helpful to avoid reregist
 ### Mesh VXLAN ID (>=2018.1)
 The VXLAN ID can be discovered from the `domain_seed`.
 
-    lua -lgluon.util -e 'print(tonumber(gluon.util.site_seed_bytes("gluon-mesh-vxlan", 3), 16))'
+    lua -lgluon.util -e 'print(tonumber(gluon.util.domain_seed_bytes("gluon-mesh-vxlan", 3), 16))'
 
 ### Mesh on LAN
 
