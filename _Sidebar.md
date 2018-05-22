@@ -2,6 +2,7 @@
 
 * Community
   * [[Community Packages]]
+  * [[Community Projects]]
   * [[USB Support]]
 
 * Development
