@@ -10,7 +10,7 @@ It needs some cleanup.
 1. [ ] route IPv4 traffic in IPv6
 1. [ ] anycast DNS, optionally terminated on node
 1. [ ] transition to layer3 mesh
-1. [ ] allow node to node VPN
+1. [ ] allow node to node VPN like mentioned in #378
 1. [ ] implement nftables
 1. [ ] implement network namespaces
 
