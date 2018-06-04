@@ -11,6 +11,8 @@ It needs some cleanup.
 1. [ ] anycast DNS, optionally terminated on node
 1. [ ] transition to layer3 mesh
 1. [ ] allow node to node VPN
+1. [ ] implement nftables
+1. [ ] implement network namespaces
 
 IPv6 Anycast Gateway
 --------------------
