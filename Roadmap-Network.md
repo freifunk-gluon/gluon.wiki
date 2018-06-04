@@ -10,6 +10,7 @@ It needs some cleanup.
 1. [ ] route IPv4 traffic in IPv6
 1. [ ] anycast DNS, optionally terminated on node
 1. [ ] transition to layer3 mesh
+1. [ ] allow node to node VPN
 
 IPv6 Anycast Gateway
 --------------------
