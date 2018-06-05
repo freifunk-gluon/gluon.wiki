@@ -1,4 +1,4 @@
-For basic USB support you need to add these packages in
+For basic USB support you need to add these packages:
 ```
 GLUON_SITE_PACKAGES := \
     ...
@@ -33,7 +33,7 @@ If you want to be able to mount Fat32-USB-devices, you need these additional pac
 # Example by Model
 Use `GLUON_$(PROFILE)_SITE_PACKAGES` for each model, where `$(PROFILE)` is the model you get from [`profiles.mk`](https://github.com/freifunk-gluon/gluon/blob/v2016.1.x/targets/ar71xx-generic/profiles.mk)
 
-To enable simple USB support for only some models with at least 8MB RAM add these lines in your `site.mk`:
+To enable simple USB support for only some models with at least 8MB Flash add these lines in your `site.mk`:
 
 ```
 #ar71xx-generic
@@ -55,13 +55,10 @@ GLUON_ARCHERC7_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_TLWDR4900_SITE_PACKAGES := mod-usb-core kmod-usb2
 ```
 
-Since Gluon 2017.x you need another syntax to add those packages only for certain models:
+Since Gluon 2017.1.x you need another syntax to add those packages only for certain models:
 ```
 #ar71xx-generic
-GLUON_tp-link-tl-wr842n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr842n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr842n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
-GLUON_tp-link-tl-wr1043n-nd-v1_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v2_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v3_SITE_PACKAGES := kmod-usb-core kmod-usb2
 GLUON_tp-link-tl-wr1043n-nd-v4_SITE_PACKAGES := kmod-usb-core kmod-usb2
@@ -105,4 +102,4 @@ endif
 This is a non-exhaustive list of site-repos from communities with a site.mk with USB support:
 
 * [Kiel](http://git.freifunk.in-kiel.de/ffki-site/tree/site.mk)
-* [Darmstadt](https://github.com/freifunk-darmstadt/site-ffda/blob/master/site.mk)
+* [Darmstadt](https://git.darmstadt.ccc.de/ffda/site/blob/master/site.mk)
