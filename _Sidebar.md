@@ -12,6 +12,7 @@
   * Protocols
     * [[Meeting 2017/01]]
     * [[Meeting 2018/01]]
+    * [[Meeting 2018/02]]
   * Concepts
     * [[Automated Testing]]
     * [[Configuration|New Configuration Concept]]
