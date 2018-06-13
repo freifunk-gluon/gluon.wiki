@@ -7,6 +7,7 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 
 ## 2018.2
 - [ ] Experimental support for the Babel routing protocol with l3roamd
+- [ ] Outdoor Mode<br />Enable the use of client accessible WiFi on 5 GHz outdoor channels that require DFS/TPC, with the limitation that WiFI mesh will be disabled, because it would require a stable channel configuration.
 
 ## Future
 - [ ] Mesh-independent autoupdater
