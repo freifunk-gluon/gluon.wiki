@@ -1,0 +1,1 @@
+date: 13.06.2018 20:00, ca. 15 attending people, via mumble.freifunk.net
