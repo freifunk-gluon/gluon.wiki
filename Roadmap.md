@@ -1,13 +1,14 @@
 This roadmap is not set in stone - we may always decide to defer a problematic feature to a later release, or bring something forward if we are provided with patches. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
-## next Gluon release
-- [ ] Experimental support for the Babel routing protocol with l3roamd
-- [x] VXLANs for Mesh-on-WAN/LAN
+## 2018.1
+- [x] VXLANs for Mesh-on-WAN/LAN<br />Encapsulate mesh traffic on LAN/WAN into VXLAN with VXLAN IDs that are unique per mesh domain, thereby preventing the bridging of multiple domains.
 - [x] Rewrite autoupdater in C
-- [x] Multidomain Support
+- [x] Multidomain Support<br />Support multiple distinct mesh domains in a single firmware image.
 
-## future Gluon Releases
+## 2018.2
+- [ ] Experimental support for the Babel routing protocol with l3roamd
 
+## Future
 - [ ] Mesh-independent autoupdater
 - [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
 - [ ] Support for [NetJSON](http://netjson.org/)
