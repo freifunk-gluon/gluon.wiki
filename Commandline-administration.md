@@ -385,16 +385,22 @@ This example was used on a TP-Link TL-WR841Nv9 which features an additional inte
     uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
     uci set network.wan_vlan.name=vlan-wan
     uci set network.wan.ifname=vlan-wan
+
 Then configure your private WiFi like you usually would:
 
-    uci set wireless.wan_radio0=wifi-iface
-    uci set wireless.wan_radio0.device=radio0
-    uci set wireless.wan_radio0.network=wan
-    uci set wireless.wan_radio0.mode=ap
-    uci set wireless.wan_radio0.encryption=psk2
-    uci set wireless.wan_radio0.ssid="privates WLAN"
-    uci set wireless.wan_radio0.key="geheime Passphrase für mein WLAN"
-    uci set wireless.wan_radio0.disabled=0
+    RID=0
+    SSID="privateWLANname"
+    KEY="yoursecret1337password"
+    uci set wireless.wan_radio$RID=wifi-iface
+    uci set wireless.wan_radio$RID.device=radio$RID
+    uci set wireless.wan_radio$RID.network=wan
+    uci set wireless.wan_radio$RID.mode=ap
+    uci set wireless.wan_radio$RID.encryption=psk2
+    uci set wireless.wan_radio$RID.ssid="$SSID"
+    uci set wireless.wan_radio$RID.key="$KEY"
+    uci set wireless.wan_radio$RID.disabled=0
+    uci set wireless.wan_radio$RID.macaddr="$($(echo "lua -e print(require('gluon.util').generate_mac(3+4*$RID))"))"
+
 And finish it all up:
 
     uci commit wireless
