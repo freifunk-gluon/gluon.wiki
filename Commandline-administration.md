@@ -421,13 +421,6 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-#### switch to legacy mode (without VXLAN, Gluon >=2018.1)
-````shell
-uci set network.mesh_lan.legacy='1'
-uci commit network
-/etc/init.d/network restart
-````
-use "legacy='0'" to enable VXLAN based meshing
 
 ### Mesh on WAN
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
