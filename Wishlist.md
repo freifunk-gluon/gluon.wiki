@@ -2,12 +2,17 @@
 ### Use status page design
 It is much cleaner and modern and we could offer a more streamlined experience that way.
 
+### Hostname
+Provide a hostname where the config mode can be reached. This hostname should be resolvable through the router when in config mode.
+
 ### IPv6-only
 So we can drop the DHCP daemon. Instead:
 
 - Announce prefix via radv,
 - provide DNS resolver with RDNSS
-- provide config mode hostname for easy usage in a browser
+
+Blocked by:
+- Windows 7/8 lacking proper RADV support
 
 ## DNS-Resolver
 ### Caching Resolver with DNSSEC-Support
