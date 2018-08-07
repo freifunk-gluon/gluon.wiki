@@ -28,9 +28,19 @@ https://android-developers.googleblog.com/2018/08/introducing-android-9-pie.html
 #### Examples
 unbound + odhcpd (https://blog.cloudflare.com/dns-over-tls-for-openwrt/)
 
+## SSH Daemon
+
+### ed25519 support
+Most sought-after SSH keypair support, likely out of reach with dropbear.
 
 ## WiFi
+### Advertise informational fields of 802.11u
+Hostapd has support for some fields that could prove useful.
+
+https://ruckus-www.s3.amazonaws.com/pdf/wp/wp-how-interworking-works.pdf
+
 ### Opportunistic Wireless Encryption
 Mitigate client exposure to simple sniffing attacks.
 - Requires another VAP during the transitional period.
+
 
