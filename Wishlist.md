@@ -2,6 +2,13 @@
 ### Use status page design
 It is much cleaner and modern and we could offer a more streamlined experience that way.
 
+### IPv6-only
+So we can drop the DHCP daemon. Instead:
+
+- Announce prefix via radv,
+- provide DNS resolver with RDNSS
+- provide config mode hostname for easy usage in a browser
+
 ## DNS-Resolver
 ### Caching Resolver with DNSSEC-Support
 https://github.com/freifunk-gluon/gluon/issues/1362
