@@ -1,11 +1,13 @@
 # Gluon Developer Meeting #2/2018
 via mumble.freifunk.net
+
 Date: 13.06.2018 20:00
+
 ca. 15 attending people
 
 ## Agenda:
 
-1. Review Progress of Last Meetings
+1. Review progress of last Meetings
    1. Acceleration of development
    1. Guidelines / Documentation / Mailing List Archive
 2. Release Planning v2017.1.8 bugfix release
@@ -19,18 +21,18 @@ ca. 15 attending people
 5. Device Support Policy
    1. https://md.darmstadt.ccc.de/gluon-device-support-policy#
 6. Miscellaneous
-   1. Chat Room Language Barrier
-   1. Communities Still Running Ancient Releases
-   1. Tool Diskussion Meeting Protocol
-   1. WBM/MeshUp Report
+   1. Chat room language barrier
+   1. Communities still running ancient releases
+   1. Tool discussion meeting protocol
+   1. WBM/MeshUp report
 
-## PROTOKOLL
+## PROTOCOL
 
 ### Todos from the Meeting:
 - all old TODOs:
     - ML archive https://github.com/freifunk-gluon/gluon/issues/1331
     - guidelines
-- Update all the documentation before the release, stuff should be in site_check, but might not be in the docu (@neoraider, as he does the relase notes)
+- Update all the documentation before the release, stuff should be in site_check, but might not be in the docu (@neoraider, as he does the release notes)
       e.g. add ebtables-limit-arp to site-example
 - A clear upgrade guide for each release would be nice, to ease updating for communities (This is exactly what the Release notes are for, but too technical sometimes, therefore: for each point in the release notes, add a layman description for builders)
 - We need pull request templates @skorpy
@@ -38,7 +40,7 @@ ca. 15 attending people
 - We need a complete checklist for Gluon device support
 - Decide on tool for documentation of meetings
 
-### 1. Review of Last TODOs
+### 1. Review of last TODOs
 * Development Acceleration: about the same status as last meeting
 * Guidelines/Documentation/ML Archives: still open
 * Roadmap was updated, but still needs small teasers
@@ -69,9 +71,9 @@ ca. 15 attending people
 
 ### 4. Release 2018.2
 
-* Proposision @rotanid/@neoraider: Should be a release based onto new Openwrt 18.X to leverage support for new devices
-* nftables migration <- not as a blocker
-* Babel (Klaus-Dieter) should be included
+* Proposision @rotanid/@neoraider: Should be a release based on new OpenWrt 18.06 to leverage support for new devices
+* nftables migration <- not a blocker
+* Babel (@Klaus-Dieter) should be included
 * gluon-hoodselector's (tata) functionality was reduced and integrated with gluons multidomain support, needs review
 * opkg feed update is on neoraiders todo list
 * dnsmasq autostart broken, anyone can pick up this task (evaluation as gluon-specific or openwrt, then open bug at openwrt)
