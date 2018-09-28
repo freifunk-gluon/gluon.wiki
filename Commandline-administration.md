@@ -74,9 +74,7 @@ As an alternative to wget you can push the firmware file from your client using 
 ## Add SSH public key
 
 ````shell
-SSH_KEY="ssh-rsa ..."
-touch /etc/dropbear/authorized_keys
-sed -i "1i$SSH_KEY" /etc/dropbear/authorized_keys 
+cat ~/.ssh/your_public_rsa_key.pub | ssh root@$ROUTER_IP 'cat >> /etc/dropbear/authorized_keys'
 ````
 
 ## Show number of connected clients
