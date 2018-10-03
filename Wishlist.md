@@ -3,13 +3,12 @@
 It is much cleaner and modern and we could offer a more streamlined experience that way.
 
 ### Hostname
-Provide a hostname where the config mode can be reached. This hostname should be resolvable through the router when in config mode.
+Provide a hostname where the config mode can be reached. This hostname should be resolvable through the router when in config mode. Possibly through mDNS.
 
 ### IPv6-only
 So we can drop the DHCP daemon. Instead:
 
 - Announce prefix via radv,
-- provide DNS resolver with RDNSS
 
 Blocked by:
 - Windows 7/8 lacking proper RADV support
