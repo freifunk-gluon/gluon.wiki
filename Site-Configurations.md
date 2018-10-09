@@ -29,6 +29,7 @@
 - [site-ffms](https://github.com/FreiFunkMuenster/site-ffms) (Münsterland)
 - [site-neuss](https://github.com/ffne/site-neuss) (Neuss)
 - [site-ffniers](https://github.com/ffruhr/site-ffniers) (Niersufer)
+- [site-nord](https://github.com/Freifunk-Nord/nord-site) (Freifunk Nord)
 - [site-ffndh](https://github.com/freifunk-nordheide/ffnordheide/tree/ffnh-lede/ffndh-site) (Nordheide)
 - [site-ffnw](https://git.nordwest.freifunk.net/ffnw-firmware/siteconf/tree/master) (Nordwest)
 - [site-ffrgb](https://github.com/ffrgb/site-ffrgb) (Regensburg)
