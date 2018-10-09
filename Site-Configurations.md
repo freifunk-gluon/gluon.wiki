@@ -1,3 +1,5 @@
+ This is a non-exhaustive list of site-repos from various communities: 
+
 - [site-ffa](https://github.com/tecff/site-ffa) (Altdorf, Landshut & Umgebung)
 - [site-ffac](https://github.com/ffac/site) (Regio Aachen)
 - [site-ffbs](https://github.com/ffbs/site-ffbs) (Braunschweig)
