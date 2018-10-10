@@ -3,6 +3,7 @@
 * Community
   * [[Community Packages]]
   * [[Community Projects]]
+  * [[Site Configurations]]
   * [[USB Support]]
 
 * Development
