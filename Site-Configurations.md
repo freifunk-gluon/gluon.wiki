@@ -37,3 +37,4 @@
 - [site-ffruhr](https://github.com/ffruhr?utf8=✓&query=site) (Ruhrgebiet, Multi-Communities)
 - [site-ffs](https://github.com/freifunk-stuttgart/site-ffs) (Stuttgart)
 - [site-fftr](https://github.com/freifunktrier/site-fftr) (Trier)
+- [site-fffd](https://git.maglab.space/fffd/site-fffd) (Fulda)
