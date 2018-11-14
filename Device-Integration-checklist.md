@@ -1,3 +1,5 @@
+Please copy the list into the pull request for the new device you would like to add to Gluon. The list is there to make sure the basic features that Gluon provides do work on the device. 
+
 ```
 - [ ] must be flashable from vendor firmware
   - [ ] webinterface
