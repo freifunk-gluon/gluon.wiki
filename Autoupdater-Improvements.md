@@ -1,4 +1,4 @@
-**tl;dr:** Signed site/domain-config updates, using a mesh-independent push (& pull) propagation
+**tl;dr:** Signed site/domain-config updates, using a site.conf-independent push (& pull) propagation
 
 ### Concept
 
