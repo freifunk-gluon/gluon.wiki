@@ -32,7 +32,9 @@
 * A power-cut during this update process is harmless.
 * site-/domain.conf are device and architecture independent and therefore easy and quick to propagate to and hold for neighbors: Each node is a site-/domain.config mirror on its own, no need for central update servers.
 
-### ToDo:
+### ToDo & Questions:
+
+* Always use public keys from the site.conf autoupdater section from the original version provided by the firmware? Instead of any new version provided by a signed site-/domain-config update. -> to avoid that such an update messes anything up irrevocably
 
 * How to best propagate an update over VPN and cable connections?
 
@@ -45,6 +47,8 @@ Option 1)
 Disadvantage:
 * Not revertable on broken VPN settings changes in new site-/domain-config
 
+=> Maybe add a special "site update channel" VPN. For its settings, always use the parameters specified in the original site.conf provided by the firmware (similar to public keys for site-/domain.conf updates, as suggested above).
+
 Option 2)
 
 * Allow direct push to potential, global IPv6 address on WAN/uplink interface
@@ -53,3 +57,7 @@ Option 2)
 Option 3)
 
 * Some central, last-resort web-server on the internet where an HTTP-GET with the own site-code might be send to over WAN/uplink interface?
+
+Option 4)
+
+* 
