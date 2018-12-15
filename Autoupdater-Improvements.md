@@ -30,6 +30,7 @@
 * Any potentially broken site-/domain.conf changes, including scheduled domain switches can be undone at any time. The site/domain-conf-updater itself is fully independent of any site-/domain.conf settings.
 * Flash writes are minimized.
 * A power-cut during this update process is harmless.
+* site-/domain.conf are device and architecture independent and therefore easy and quick to propagate to and hold for neighbors: Each node is an site-/domain.config mirror on its own, no need for central update servers.
 
 ### ToDo:
 
