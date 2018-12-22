@@ -12,6 +12,7 @@
 - [site-ffgoe](https://github.com/freifunk-goettingen/site-ffgoe) (Göttingen)
 - [site-ffgt-rhw](https://github.com/ffgtso/site-ffgt-rhw) (Guetersloh)
 - [site-ffhh](https://github.com/freifunkhamburg/site-ffhh) (Hamburg)
+- [site-ffh](https://github.com/freifunkh/site) (Hannover)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
 - [site-ffhgw](https://github.com/Freifunk-Greifswald/site-ffhgw) (Greifswald)
 - [site-ffka](https://github.com/ffka/site-ffka) (Karlsruhe)
