@@ -2,7 +2,7 @@
 
 - [site-ffa](https://github.com/tecff/site-ffa) (Altdorf, Landshut & Umgebung)
 - [site-ffac](https://github.com/ffac/site) (Regio Aachen)
-- [site-ffbs](https://github.com/ffbs/site-ffbs) (Braunschweig)
+- [site-ffbs](https://gitli.stratum0.org/ffbs/ffbs-site) (Braunschweig)
 - [site-ffhb](https://github.com/FreifunkBremen/gluon-site-ffhb) (Bremen)
 - [site-ffc](https://gitlab.com/FreifunkChemnitz/site-ffc) (Chemnitz)
 - [site-ffda](https://git.darmstadt.ccc.de/ffda/site) (Darmstadt)
