@@ -22,7 +22,7 @@
 - [site-ffhl](https://github.com/freifunk-luebeck/site-ffhl) (Lübeck)
 - [site-fflg](https://github.com/kartenkarsten/site-fflg) (Lüneburg)
 - [site-ffmd](https://github.com/FreifunkMD/site-ffmd) (Magdeburg)
-- [site-ffmwu](https://github.com/freifunk-mwu/sites-ffmwu) (Mainz, Wiesbaden & Umgebung)
+- [site-ffmwu](https://github.com/freifunk-mwu/site-ffmwu) (Mainz, Wiesbaden & Umgebung)
 - [site-ffmyk](https://github.com/FreifunkMYK/site-ffmyk) (Mayen-Koblenz)
 - [site-ffmo](https://github.com/ffruhr/site-ffmo) (Moers)
 - [site-ffmg](https://github.com/ffruhr/site-ffmg) (Mönchengladbach)
