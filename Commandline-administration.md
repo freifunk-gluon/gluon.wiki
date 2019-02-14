@@ -597,6 +597,13 @@ wifi
 
 Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
+### Preserve changed channels during update:
+````shell
+uci set wireless.preserve_channels=1
+uci commit wireless
+````
+
+
 # PoE passthrough
 
 ### activate (Gluon 2017.x ?) and above
