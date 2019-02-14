@@ -599,8 +599,8 @@ Please keep in mind changing the channel can prevent nearby devices from meshing
 
 ### Preserve changed channels during update:
 ````shell
-uci set wireless.preserve_channels=1
-uci commit wireless
+uci set gluon-core.@wireless[0].preserve_channels='1'
+uci commit gluon-core
 ````
 
 
