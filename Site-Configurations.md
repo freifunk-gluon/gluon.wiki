@@ -7,7 +7,6 @@
 - [site-ffc](https://gitlab.com/FreifunkChemnitz/site-ffc) (Chemnitz)
 - [site-ffda](https://git.darmstadt.ccc.de/ffda/site) (Darmstadt)
 - [site-ff3l](https://github.com/ff3l/site-ff3l) (Dreiländereck)
-- [site-ffeh](https://github.com/freifunk-ehingen/site-ffeh) (Ehingen)
 - [site-fffl](https://github.com/freifunk-flensburg/site-fffl) (Flensburg)
 - [site-ffgoe](https://github.com/freifunk-goettingen/site-ffgoe) (Göttingen)
 - [site-ffgt-rhw](https://github.com/ffgtso/site-ffgt-rhw) (Guetersloh)
