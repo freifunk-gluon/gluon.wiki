@@ -9,7 +9,7 @@
 - [site-ff3l](https://github.com/ff3l/site-ff3l) (Dreiländereck)
 - [site-fffl](https://github.com/freifunk-flensburg/site-fffl) (Flensburg)
 - [site-ffgoe](https://github.com/freifunk-goettingen/site-ffgoe) (Göttingen)
-- [site-ffgt-rhw](https://github.com/ffgtso/site-ffgt-rhw) (Guetersloh)
+
 - [site-ffhh](https://github.com/freifunkhamburg/site-ffhh) (Hamburg)
 - [site-ffh](https://github.com/freifunkh/site) (Hannover)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
