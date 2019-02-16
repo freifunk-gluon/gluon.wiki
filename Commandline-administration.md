@@ -564,10 +564,16 @@ uci set wireless.ibss_radio0.disabled=1
 uci commit wireless
 wifi
 ````
-
 ### activate (Gluon >=2016.1.x)
 ````shell
 uci set wireless.ibss_radio0.disabled=0
+uci commit wireless
+wifi
+````
+If you have 2.4GHz and 5GHz, enable/disable both (or according to your needs):
+````shell
+uci set wireless.ibss_radio0.disabled=1
+uci set wireless.ibss_radio1.disabled=1
 uci commit wireless
 wifi
 ````
