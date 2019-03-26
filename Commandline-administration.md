@@ -341,6 +341,13 @@ uci commit simple-tc
 /etc/init.d/fastd restart
 ````
 
+If you are using tunneldigger, ingress traffic is actually shaped by the server, so the setup for that is a bit different:
+
+```shell
+uci set tunneldigger.mesh_vpn.limit_bw_down=5000  # download 5.0 Mbit/s
+uci commit tunneldigger
+```
+
 *Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
 ### Set a static IPv4 for the WAN-Port
