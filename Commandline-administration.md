@@ -264,7 +264,8 @@ system.@system[0].hostname='newname'
 
 The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
 
-### Enabling fastd
+### fastd
+#### Enable fastd
 
 ````shell
 $ uci set fastd.mesh_vpn.enabled=1
@@ -273,7 +274,7 @@ $ /etc/init.d/fastd generate_key mesh_vpn
 18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 ````
 
-### Disable fastd
+#### Disable fastd
 
 ````shell
 /etc/init.d/fastd stop
@@ -283,9 +284,9 @@ uci commit fastd
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
 
-This will desable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
+This will disable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
 
-### Disable fastd for a limited time
+#### Disable fastd for a limited time
 
 You can remotely stop fastd for a while with this script from your console
 
@@ -295,7 +296,7 @@ ssh root@your:ipv6::addr:ess '(/etc/init.d/fastd stop && sleep '$SECONDS' && /et
 ````
 
 
-### Disable fastd encryption
+#### Disable fastd encryption
 
 ````shell
 uci del_list fastd.mesh_vpn.method=salsa2012+umac
@@ -307,21 +308,21 @@ uci commit fastd
 
 *Note*: Your community's servers need to support unencrypted connections.
 
-### Show fastd public key
+#### Show fastd public key
 
 ````shell
 /etc/init.d/fastd show_key mesh_vpn
 ~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648   
 ````
 
-### Show fastd private key
+#### Show fastd private key
 
 ````shell
 uci get fastd.mesh_vpn.secret
 1234567890123456789012345678901234567890123456789012345678901234    
 ````
 
-### Set existing fastd private key
+#### Set existing fastd private key
 
 ````shell
 uci set fastd.mesh_vpn.enabled=1
@@ -331,7 +332,7 @@ uci commit fastd
 
 Depending on the setup your community uses this can be helpful to avoid reregistration of your node due to new fastd keys
 
-### Limit Bandwidth (Gluon >=2016.x)
+#### Limit Bandwidth with fastd (Gluon >=2016.x)
 
 ````shell
 uci set simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
@@ -340,15 +341,47 @@ uci set simple-tc.mesh_vpn.enabled=1
 uci commit simple-tc
 /etc/init.d/fastd restart
 ````
+*Note*: Ingress (download) bandwidth limiting with simple-tc is probably not going to work effectively, because the node has no influence on how much data is directed towards it and can only queue or drop overflowing packets, thus degrading the connection rather than limiting it's speed. Use with caution.
 
-If you are using tunneldigger, ingress traffic is actually shaped by the server, so the setup for that is a bit different:
+*Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
+### Tunneldigger
+#### Enable Tunneldigger
+
+````shell
+$ uci set tunneldigger.mesh_vpn.enabled=1
+$ uci commit tunneldigger
+$ /etc/init.d/tunneldigger restart
+````
+
+#### Disable Tunneldigger
+
+````shell
+/etc/init.d/tunneldigger stop
+uci set tunneldigger.mesh_vpn.enabled=0
+uci commit tunneldigger
+````
+This will disable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
+
+#### Disable Tunneldigger for a limited time
+
+You can remotely stop Tunneldigger for a while with this script from your console
+
+````shell
+SECONDS=3600 # one hour
+ssh root@your:ipv6::addr:ess '(/etc/init.d/tunneldigger stop && sleep '$SECONDS' && /etc/init.d/tunneldigger start)&'
+````
+
+#### Limit Bandwidth with Tunneldigger (Gluon >=2018.2)
 ```shell
 uci set tunneldigger.mesh_vpn.limit_bw_down=5000  # download 5.0 Mbit/s
-uci commit tunneldigger
+uci set simple-tc.mesh_vpn.limit_egress=800       # upload 0.8 Mbit/s
+uci set simple-tc.mesh_vpn.enabled=1
+uci commit simple-tc tunneldigger
 ```
+*Note*: Tunneldigger sets the download bandwidth limit on the gateway server, therefor the note about simple-tc above does not apply and download traffic limiting is probably going to work fine.
 
-*Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
+*Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
 ### Set a static IPv4 for the WAN-Port
 ````shell
