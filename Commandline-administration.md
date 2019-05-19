@@ -326,7 +326,7 @@ uci get fastd.mesh_vpn.secret
 
 ````shell
 uci set fastd.mesh_vpn.enabled=1
-uci set fastd.mesh_vpn.secret=18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+uci set fastd.mesh_vpn.secret=1234567890123456789012345678901234567890123456789012345678901234
 uci commit fastd  
 ````
 
