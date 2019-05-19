@@ -327,7 +327,8 @@ uci get fastd.mesh_vpn.secret
 ````shell
 uci set fastd.mesh_vpn.enabled=1
 uci set fastd.mesh_vpn.secret=1234567890123456789012345678901234567890123456789012345678901234
-uci commit fastd  
+uci commit fastd
+/etc/init.d/fastd stop; /etc/init.d/fastd start
 ````
 
 Depending on the setup your community uses this can be helpful to avoid reregistration of your node due to new fastd keys
