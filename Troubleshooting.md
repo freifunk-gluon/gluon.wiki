@@ -4,6 +4,8 @@ Rebuild with `make V=s BUILD_LOG=1`. If it still fails you can search the build 
 
 - opkg_install_cmd: Cannot install package
 - WARNING: Image file [...] is too big
+- expected [...] to [...], but it is [...]
+- [...] is obsolete
 
 If no error is visible we can continue searching the build logs in either `openwrt/logs` or `lede/logs`. 
 
