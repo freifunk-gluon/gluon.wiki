@@ -39,3 +39,4 @@
 - [site-ffs](https://github.com/freifunk-stuttgart/site-ffs) (Stuttgart)
 - [site-fftr](https://github.com/freifunktrier/site-fftr) (Trier)
 - [site-fffd](https://git.maglab.space/fffd/site-fffd) (Fulda)
+- [site-ffv](https://github.com/FreifunkVogtland/site-ffv) (Vogtland)
