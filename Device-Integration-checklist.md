@@ -11,7 +11,7 @@ Please copy the list into the pull request for the new device you would like to 
       *think `sysupgrade [-n]` or `firstboot`*
   - [ ] must have working autoupdate
     *usually means: gluon profile name must match image name*
-- [ ] reset/wps button must return device into config mode
+- [ ] reset/wps/phone button must return device into config mode
 - [ ] primary mac should match address on device label (or packaging) (https://gluon.readthedocs.io/en/latest/dev/hardware.html#notes)
 - wired network
   - [ ] should support all network ports on the device
