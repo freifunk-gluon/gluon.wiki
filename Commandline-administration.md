@@ -182,6 +182,16 @@ printf '\033[9;0]\033[14;0]'
 
 If you want to make the changes permanent, you can add the line to `~/.profile`, which is executed everytime a shell is started. If the file is missing simply create it.
 
+## Running command on WAN interface
+
+By default, commands you run on gluon use routing and DNS of the Freifunk mesh.
+You can run a command "on the WAN interface", using WAN routing and DNS, by wrapping it in `gluon-wan`:
+
+```shell
+gluon-wan nslookup heise.de
+gluon-wan ping 1.1.1.1
+```
+
 # Node Information
 
 ## Setting location
