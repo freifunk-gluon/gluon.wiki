@@ -19,7 +19,7 @@ criteria:
     - installation possible without opening the device (e.g. to access serial console)
         - new flags describing features/impairment of devices to decide at  build time which devices should be built **TODO**
     - integration tested (not only "this should work", see criteria above)
-        - create pull request template with test checklist **TODO** [name=skorpy]
+        - create pull request template with test checklist **TODO**
     - basic required featureset:
         - sysupgrade support
         - correct LED mapping
