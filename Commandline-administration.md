@@ -388,7 +388,8 @@ ssh root@your:ipv6::addr:ess '(/etc/init.d/tunneldigger stop && sleep '$SECONDS'
 uci set tunneldigger.mesh_vpn.limit_bw_down=5000  # download 5.0 Mbit/s
 uci set simple-tc.mesh_vpn.limit_egress=800       # upload 0.8 Mbit/s
 uci set simple-tc.mesh_vpn.enabled=1
-uci commit simple-tc tunneldigger
+uci commit tunneldigger
+uci commit simple-tc
 ```
 *Note*: Tunneldigger sets the download bandwidth limit on the gateway server, therefor the note about simple-tc above does not apply and download traffic limiting is probably going to work fine.
 
