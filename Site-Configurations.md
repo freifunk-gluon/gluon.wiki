@@ -5,11 +5,10 @@
 - [site-ffbs](https://gitli.stratum0.org/ffbs/ffbs-site) (Braunschweig)
 - [site-ffhb](https://github.com/FreifunkBremen/gluon-site-ffhb) (Bremen)
 - [site-ffc](https://gitlab.com/FreifunkChemnitz/site-ffc) (Chemnitz)
-- [site-ffda](https://git.darmstadt.ccc.de/ffda/site) (Darmstadt)
+- [site-ffda](https://git.darmstadt.ccc.de/ffda/firmware/site) (Darmstadt)
 - [site-ff3l](https://github.com/ff3l/site-ff3l) (Dreiländereck)
 - [site-fffl](https://github.com/freifunk-flensburg/site-fffl) (Flensburg)
 - [site-ffgoe](https://github.com/freifunk-goettingen/site-ffgoe) (Göttingen)
-
 - [site-ffhh](https://github.com/freifunkhamburg/site-ffhh) (Hamburg)
 - [site-ffh](https://github.com/freifunkh/site) (Hannover)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
