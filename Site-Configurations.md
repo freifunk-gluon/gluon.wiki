@@ -13,7 +13,7 @@
 - [site-ffh](https://github.com/freifunkh/site) (Hannover)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
 - [site-ffhgw](https://github.com/Freifunk-Greifswald/site-ffhgw) (Greifswald)
-- [site-ffka](https://github.com/ffka/site-ffka) (Karlsruhe)
+- [site-ffka](https://gitlab.karlsruhe.freifunk.net/firmware/site/) (Karlsruhe)
 - [site-ffki](https://git.freifunk.in-kiel.de/ffki-site/) (Kiel)
 - [site-fflz](https://github.com/freifunk-lausitz/site-fflz) (Lausitz)
 - [site-ffl](https://github.com/freifunk-leipzig/freifunk-gluon-leipzig) (Leipzig)
