@@ -660,7 +660,13 @@ Please keep in mind changing the channel can prevent nearby devices from meshing
 uci set gluon-core.@wireless[0].preserve_channels='1'
 uci commit gluon-core
 ````
-
+## activate Outdoor Mode
+````shell
+uci set gluon.wireless.outdoor='1'
+uci commit
+gluon-reconfigure
+reboot
+````
 
 # PoE passthrough
 
