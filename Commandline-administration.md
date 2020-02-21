@@ -567,7 +567,7 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 ### switching WAN network to LAN ports 
 #### WAN at all LAN ports (switch mode)
 
-If you don't need Freifunk on LAN but do need more network ports of your local private network, you can user your router as switch.
+If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
 
 ````shell
 uci set network.client.ifname=bat0
