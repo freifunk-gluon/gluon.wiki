@@ -32,7 +32,6 @@ While not every community has its own package repository and not every package i
 * VfN-NRW [Offline SSID](https://github.com/VfN-NRW/offline-ssid), [legacy-stats](https://github.com/VfN-NRW/legacy-stats)
 * [Freifunk Rheinland e.V.](https://github.com/ffrl/ffrl-packages)
 * [Troisdorf](https://github.com/Freifunk-Troisdorf/packages)
-* [wifi-config](https://github.com/do9xe/wifi-config)
 * [Westerwald](https://github.com/FreifunkWesterwald/gluon-extra-packages)
 
 Again, please add your own community package repository, no matter if it currently contains packages that you consider useful for anybody else.
