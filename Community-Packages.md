@@ -18,7 +18,6 @@ While not every community has its own package repository and not every package i
 
 * [Gluon Community Packages (GCP)](https://github.com/freifunk-gcp)
 * [Aachen](https://github.com/ffac/gluon-ssid-changer)
-* [Braunschweig](https://github.com/permanentmedia/ffbs-packages)
 * [Bremen](https://github.com/FreifunkBremen/ffhb-packages/)
 * [Darmstadt](https://github.com/freifunk-darmstadt/ffda-packages)
 * [Dresden](https://github.com/c3d2/gluon-packages/tree/patched/gluon)
