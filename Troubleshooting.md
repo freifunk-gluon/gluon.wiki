@@ -2,6 +2,7 @@
 
 Rebuild with `make V=s BUILD_LOG=1`. If it still fails you can search the build log for one of the following common errors:
 
+- Waiting for unfinished jobs....
 - site.conf error
 - opkg_install_cmd: Cannot install package
 - WARNING: Image file [...] is too big
