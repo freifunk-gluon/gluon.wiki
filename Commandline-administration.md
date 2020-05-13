@@ -343,19 +343,6 @@ uci commit fastd
 
 Depending on the setup your community uses this can be helpful to avoid reregistration of your node due to new fastd keys
 
-#### Limit Bandwidth with fastd (Gluon >=2016.x)
-
-````shell
-uci set simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
-uci set simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
-uci set simple-tc.mesh_vpn.enabled=1
-uci commit simple-tc
-/etc/init.d/fastd restart
-````
-*Note*: Ingress (download) bandwidth limiting with simple-tc is probably not going to work effectively, because the node has no influence on how much data is directed towards it and can only queue or drop overflowing packets, thus degrading the connection rather than limiting it's speed. Use with caution.
-
-*Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
-
 ### Tunneldigger
 #### Enable Tunneldigger
 
@@ -383,7 +370,22 @@ SECONDS=3600 # one hour
 ssh root@your:ipv6::addr:ess '(/etc/init.d/tunneldigger stop && sleep '$SECONDS' && /etc/init.d/tunneldigger start)&'
 ````
 
-#### Limit Bandwidth with Tunneldigger (Gluon >=2018.2)
+### VPN bandwidth limitation
+
+#### Limit Bandwidth with fastd (Gluon <2019.1)
+
+````shell
+uci set simple-tc.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
+uci set simple-tc.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
+uci set simple-tc.mesh_vpn.enabled=1
+uci commit simple-tc
+/etc/init.d/fastd restart
+````
+*Note*: Ingress (download) bandwidth limiting with simple-tc is probably not going to work effectively, because the node has no influence on how much data is directed towards it and can only queue or drop overflowing packets, thus degrading the connection rather than limiting it's speed. Use with caution.
+
+*Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
+
+#### Limit Bandwidth with Tunneldigger (Gluon 2018.2.x)
 ```shell
 uci set tunneldigger.mesh_vpn.limit_bw_down=5000  # download 5.0 Mbit/s
 uci set simple-tc.mesh_vpn.limit_egress=800       # upload 0.8 Mbit/s
@@ -394,6 +396,16 @@ uci commit simple-tc
 *Note*: Tunneldigger sets the download bandwidth limit on the gateway server, therefor the note about simple-tc above does not apply and download traffic limiting is probably going to work fine.
 
 *Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
+
+#### Limit Bandwidth (Gluon >=v2019.1)
+Since Gluon v2019.1, bandwidth limitations are configured independently of the used VPN software.
+```shell
+uci set gluon.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
+uci set gluon.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
+uci set gluon.mesh_vpn.limit_enabled=1
+/lib/gluon/mesh-vpn/update-config
+uci commit
+```
 
 ### Set a static IPv4 for the WAN-Port
 ````shell
