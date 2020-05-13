@@ -1,10 +1,10 @@
 This roadmap is not set in stone - we may always decide to defer a problematic feature to a later release, or bring something forward if we are provided with patches. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
 ## 2019.1
-- [ ] Outdoor Mode<br />Enable the use of client accessible WiFi on 5 GHz outdoor channels that require DFS/TPC, with the limitation that WiFI mesh will be disabled, because it would require a stable channel configuration.
+- [x] Outdoor Mode<br />Enable the use of client accessible WiFi on 5 GHz outdoor channels that require DFS/TPC, with the limitation that WiFI mesh will be disabled, because it would require a stable channel configuration.
 
 ## Future
-- [ ] based on OpenWrt 19.x
+- [x] based on OpenWrt 19.x
 - [ ] Mesh-independent autoupdater
 - [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
 - [ ] Support for [NetJSON](http://netjson.org/)
