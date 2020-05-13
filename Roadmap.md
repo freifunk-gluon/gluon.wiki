@@ -3,8 +3,11 @@ This roadmap is not set in stone - we may always decide to defer a problematic f
 ## 2019.1
 - [x] Outdoor Mode<br />Enable the use of client accessible WiFi on 5 GHz outdoor channels that require DFS/TPC, with the limitation that WiFI mesh will be disabled, because it would require a stable channel configuration.
 
+## v2020.1
+- [x] based on OpenWrt 19.07
+
 ## Future
-- [x] based on OpenWrt 19.x
+
 - [ ] Mesh-independent autoupdater
 - [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
 - [ ] Support for [NetJSON](http://netjson.org/)
