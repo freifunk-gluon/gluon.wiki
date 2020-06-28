@@ -101,6 +101,14 @@ cat /lib/gluon/gluon-version
 cat /lib/gluon/release
 ````
 
+## Switching the domain
+
+```shell
+uci set gluon.core.domain="newdomaincode"
+gluon-reconfigure
+reboot
+```
+
 ## Change autoupdater branch
 
 ````shell
