@@ -283,7 +283,7 @@ system.@system[0].hostname='newname'
 The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
 
 ### fastd
-#### Enable fastd
+#### Enable fastd (gluon <v2019.1)
 
 ````shell
 $ uci set fastd.mesh_vpn.enabled=1
@@ -292,7 +292,17 @@ $ /etc/init.d/fastd generate_key mesh_vpn
 18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 ````
 
-#### Disable fastd
+#### Enable fastd (gluon >=v2019.1)
+Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN software.
+```shell
+uci set gluon.mesh_vpn.enabled=1
+/lib/gluon/mesh-vpn/update-config
+uci commit
+/etc/init.d/fastd generate_key mesh_vpn
+18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+```
+
+#### Disable fastd (gluon <v2019.1)
 
 ````shell
 /etc/init.d/fastd stop
@@ -301,6 +311,15 @@ uci commit fastd
 ````
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
+
+#### Disable fastd (gluon >=v2019.1)
+Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN software.
+```shell
+/etc/init.d/fastd stop
+uci set gluon.mesh_vpn.enabled=0
+/lib/gluon/mesh-vpn/update-config
+uci commit
+```
 
 This will disable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
 
