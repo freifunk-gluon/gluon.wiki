@@ -51,3 +51,6 @@ This document describes the steps that were done when v2018.1.2 was released.
     - To: gluon@luebeck.freifunk.net
     - CC: firmware-devel@freifunk.net
     - CC: wlanware@freifunk.net
+
+### activate Tag/Release on "Read the Docs"
+https://readthedocs.org/projects/gluon/versions/
