@@ -10,6 +10,7 @@
   * [[Device Integration]]
   * [[Roadmap]]
     * [[Network|Roadmap Network]]
+  * [[Release-life-cycle]]
   * Protocols
     * [[Meeting 2019/01]]
     * [[Meeting 2018/03]]
