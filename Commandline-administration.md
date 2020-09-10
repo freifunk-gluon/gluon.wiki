@@ -709,53 +709,19 @@ reboot
 
 # PoE passthrough
 
-### activate (Gluon 2017.x ?) and above
+### activate (Gluon >=2016.2.x) and above
 ````shell
 uci set system.gpio_switch_poe_passthrough.value=1
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
 
-### deactivate (Gluon 2017.x ?) and above
+### deactivate (Gluon >=2016.2.x) and above
 ````shell
 uci set system.gpio_switch_poe_passthrough.value=0
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
-
-### activate (Gluon 2016.2.x)
-````shell
-uci set system.poe_passthrough.value=1
-uci commit system
-/etc/init.d/gpio_switch restart
-````
-
-### deactivate (Gluon 2016.2.x)
-````shell
-uci set system.poe_passthrough.value=0
-uci commit system
-/etc/init.d/gpio_switch restart
-````
-
-### Gluon 2016.1.6 and below
-Execute the following commands to enable PoE passthrough, or add to `/etc/rc.local` to
-automatically enable on boot.
-
-````shell
-# Uncomment one of these three:
-#GPIO=20 # TP-LINK CPE210/510
-#GPIO=8 # Ubiquiti Nanostation M2/M5 (XM)
-#GPIO=2 # Ubiquiti Nanostation M2/M5 (XW)
-````
-
-````shell
-echo $GPIO > /sys/class/gpio/export
-echo out > /sys/class/gpio/gpio$GPIO/direction
-echo 1 > /sys/class/gpio/gpio$GPIO/value
-````
-
-To prevent the `/etc/rc.local` to be overwritten during a sysupgrade add the filename as one line into `/etc/sysupgrade.conf`
-
 # Device specific
 
 ## TP-Link CPE 210/510/...
