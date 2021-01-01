@@ -278,6 +278,12 @@ system.@system[0].hostname='newname'
 
 # Connectivity
 
+## Show switch infos like link status and negotiated speeds
+
+````shell
+$ swconfig dev switch0 show
+````
+
 ## Uplink-Related
 
 The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
