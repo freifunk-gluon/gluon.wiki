@@ -204,20 +204,11 @@ gluon-wan ping 1.1.1.1
 
 ## Setting location
 
-````shell
-uci set gluon-node-info.@location[0].latitude=53.834470
-uci set gluon-node-info.@location[0].longitude=10.702518
-uci set gluon-node-info.@location[0].altitude=11.51
-uci set gluon-node-info.@location[0].share_location=1
-uci commit gluon-node-info
-````
-
-### Check settings
+### Check Location settings
 
 ````shell
 uci show gluon-node-info
 ````
-
 ````text
 gluon-node-info.@location[0]=location
 gluon-node-info.@location[0].share_location=1
@@ -226,6 +217,22 @@ gluon-node-info.@location[0].longitude=10.702518
 gluon-node-info.@location[0].altitude=11.51
 ````
 
+### Set and Share Location
+
+````shell
+uci set gluon-node-info.@location[0].latitude=53.834470
+uci set gluon-node-info.@location[0].longitude=10.702518
+uci set gluon-node-info.@location[0].altitude=11.51
+uci set gluon-node-info.@location[0].share_location=1
+uci commit gluon-node-info
+````
+
+### Don't Share Location
+
+````shell
+uci set gluon-node-info.@location[0].share_location=0
+uci commit gluon-node-info
+````
 
 ## Setting contact
 
