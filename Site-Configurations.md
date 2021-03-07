@@ -14,6 +14,7 @@
 - [site-ffhb](https://github.com/FreifunkBremen/gluon-site-ffhb) (Bremen)
 - [site-ffhgw](https://github.com/Freifunk-Greifswald/site-ffhgw) (Greifswald)
 - [site-ffhh](https://github.com/freifunkhamburg/site-ffhh) (Hamburg)
+- [site-ffin](https://git.bingo-ev.de/freifunk/ffin-site) (Ingolstadt)
 - [site-ffhl](https://github.com/freifunk-luebeck/site-ffhl) (Lübeck)
 - [site-ffhmue](https://github.com/Freifunk-Muenden/site-conf) (Münden)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
