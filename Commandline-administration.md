@@ -483,6 +483,30 @@ lua -lgluon.util -e 'print(tonumber(gluon.util.domain_seed_bytes("gluon-mesh-vxl
 
 This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
 
+#### activate (Gluon >=2018.1)
+````shell
+uci set network.mesh_lan.disabled=0
+for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
+  uci del_list network.client.ifname=$ifname
+done
+uci commit network
+/etc/init.d/network restart
+````
+
+#### deactivate (Gluon >=2018.1)
+````shell
+uci set network.mesh_lan.disabled=1
+for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
+  uci add_list network.client.ifname=$ifname
+done
+uci commit network
+/etc/init.d/network restart
+````
+
+<details>
+<summary>Instructions for Gluon >=2016.1.x (click to show)</summary>
+<br>
+
 #### activate (Gluon >=2016.1.x)
 ````shell
 uci set network.mesh_lan.auto=1
@@ -503,25 +527,7 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-#### activate (Gluon >=2018.1)
-````shell
-uci set network.mesh_lan.disabled=0
-for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
-  uci del_list network.client.ifname=$ifname
-done
-uci commit network
-/etc/init.d/network restart
-````
-
-#### deactivate (Gluon >=2018.1)
-````shell
-uci set network.mesh_lan.disabled=1
-for ifname in $(cat /lib/gluon/core/sysconfig/lan_ifname); do
-  uci add_list network.client.ifname=$ifname
-done
-uci commit network
-/etc/init.d/network restart
-````
+</details>
 
 
 ### Mesh on WAN
