@@ -649,6 +649,20 @@ uci commit network
 
 All tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
 
+## Helpful tools
+`iw`, `iwinfo` e.g.
+```
+# list devices by phy and current radio properties (freq,channel,width,tx-power by phy# etc.)
+iw dev
+# show info for all devices
+iwinfo
+# list all connected clients to dev client0
+iwinfo client0 assoclist
+# both tools can do much more, ask them about it
+iw --help
+iwinfo --help
+```
+
 ## Disable Client Network
 This will disable the client network while the mesh network stays active:
 
