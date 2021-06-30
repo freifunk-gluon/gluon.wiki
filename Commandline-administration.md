@@ -104,6 +104,13 @@ cat /lib/gluon/release
 ## Switching the domain
 
 ```shell
+gluon-switch-domain newdomaincode
+```
+
+**prior to v2021.1**
+
+
+```shell
 uci set gluon.core.domain="newdomaincode"
 gluon-reconfigure
 reboot
