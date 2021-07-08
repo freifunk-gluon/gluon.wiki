@@ -303,14 +303,6 @@ $ swconfig dev switch0 show
 The VPN-Uplink (Mesh-VPN) can be enabled and disabled via console.
 
 ### fastd
-#### Enable fastd (gluon <v2019.1)
-
-````shell
-$ uci set fastd.mesh_vpn.enabled=1
-$ uci commit fastd
-$ /etc/init.d/fastd generate_key mesh_vpn
-18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
-````
 
 #### Enable fastd (gluon >=v2019.1)
 Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN software.
@@ -322,6 +314,28 @@ uci commit
 18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 ```
 
+#### Disable fastd (gluon >=v2019.1)
+Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN software.
+```shell
+/etc/init.d/fastd stop
+uci set gluon.mesh_vpn.enabled=0
+/lib/gluon/mesh-vpn/update-config
+uci commit
+```
+
+<details>
+<summary>Instructions for Gluon < v2019.1 (click to show)</summary>
+<br>
+
+#### Enable fastd (gluon <v2019.1)
+
+````shell
+$ uci set fastd.mesh_vpn.enabled=1
+$ uci commit fastd
+$ /etc/init.d/fastd generate_key mesh_vpn
+18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
+````
+
 #### Disable fastd (gluon <v2019.1)
 
 ````shell
@@ -332,14 +346,7 @@ uci commit fastd
 
 *Note*: "/etc/init.d/fastd stop" won't stop fastd process if enabled=0.
 
-#### Disable fastd (gluon >=v2019.1)
-Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN software.
-```shell
-/etc/init.d/fastd stop
-uci set gluon.mesh_vpn.enabled=0
-/lib/gluon/mesh-vpn/update-config
-uci commit
-```
+</details>
 
 This will disable Mesh-VPN permanently. If you just want to disable it for example for one hour or until reboot, the preferred method is the following:
 
@@ -550,7 +557,7 @@ uci commit network
 *Note:*
 
 1. If you now connect your WAN port to your Home Router too and don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
-2. Be sure to have [VPN disabled](#disable-fastd), otherwise this connection would build up another fastd tunnel inside the Freifunk net.
+2. Be sure to have [VPN disabled](#disable-fastd-gluon-v20191), otherwise this connection would build up another fastd tunnel inside the Freifunk net.
 
 #### deactivate (Gluon >= 2018.1.x)
 ````shell
