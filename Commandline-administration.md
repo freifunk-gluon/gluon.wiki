@@ -540,13 +540,6 @@ uci commit network
 ### Mesh on WAN
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
 
-#### activate (Gluon <=2017.1.x)
-````shell
-uci set network.mesh_wan.auto=1
-uci commit network
-/etc/init.d/network restart
-````
-
 #### activate (Gluon >=2018.1.x)
 ````shell
 uci set network.mesh_wan.disabled=0
@@ -559,19 +552,30 @@ uci commit network
 1. If you now connect your WAN port to your Home Router too and don't configure some additional VLAN, the whole mesh traffic will also be pushed into your local network, which might cause problems.
 2. Be sure to have [VPN disabled](#disable-fastd), otherwise this connection would build up another fastd tunnel inside the Freifunk net.
 
-#### deactivate (Gluon <= 2017.1.x)
-````shell
-uci set network.mesh_wan.auto=0
-uci commit network
-/etc/init.d/network restart
-````
-
 #### deactivate (Gluon >= 2018.1.x)
 ````shell
 uci set network.mesh_wan.disabled=1
 uci commit network
 /etc/init.d/network restart
 ````
+
+<details>
+<summary>Instructions for Gluon <=2017.1.x (click to show)</summary>
+<br>
+#### activate (Gluon <=2017.1.x)
+````shell
+uci set network.mesh_wan.auto=1
+uci commit network
+/etc/init.d/network restart
+````
+
+#### deactivate (Gluon <= 2017.1.x)
+````shell
+uci set network.mesh_wan.auto=0
+uci commit network
+/etc/init.d/network restart
+````
+</details>
 
 #### switch to legacy mode (without VXLAN, Gluon >=2018.1)
 ````shell
