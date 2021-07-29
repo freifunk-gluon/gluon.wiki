@@ -80,7 +80,7 @@ cat ~/.ssh/your_public_rsa_key.pub | ssh root@$ROUTER_IP 'cat >> /etc/dropbear/a
 ## Show number of connected clients
 
 ````shell
-grep -cEo "\[.*W.*\]+" /sys/kernel/debug/batman_adv/bat0/transtable_local
+batctl tl | grep -cEo "\[.*W.*\]+"
 ````
 
 ## Show router model
