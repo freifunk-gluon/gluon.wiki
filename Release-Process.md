@@ -60,3 +60,4 @@ If the release was a minor one, then the latest documentation and version refere
     - To: gluon@luebeck.freifunk.net
     - CC: firmware-devel@freifunk.net
     - CC: wlanware@freifunk.net
+19. Change Topic of #gluon on hackint.org
