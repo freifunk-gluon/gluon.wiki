@@ -16,6 +16,8 @@ Please copy the list into the pull request for the new device you would like to 
 - wired network
   - [ ] should support all network ports on the device
   - [ ] must have correct port assignment (WAN/LAN)
+    - On devices supplied via PoE, there is usually no explicit WAN/LAN labeling on the hardware.
+      The PoE input should be the WAN port in this case.
 - wifi (if applicable)
   - [ ] association with AP must be possible on all radios
   - [ ] association with 802.11s mesh must be working on all radios 
