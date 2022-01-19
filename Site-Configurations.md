@@ -40,6 +40,7 @@
 - [site-ffs](https://github.com/freifunk-stuttgart/site-ffs) (Stuttgart)
 - [site-ffsaar](https://git.hacksaar.de/FreifunkSaar/gluon-site) (Saarland)
 - [site-fftr](https://github.com/freifunktrier/site-fftr) (Trier)
+- [site-ffue](https://github.com/FreifunkUE/site) (Uelzen, Multi-Communities) 
 - [site-ffv](https://github.com/FreifunkVogtland/site-ffv) (Vogtland)
 - [site-neuss](https://github.com/ffne/site-neuss) (Neuss)
 - [site-nord](https://github.com/Freifunk-Nord/nord-site) (Freifunk Nord)
