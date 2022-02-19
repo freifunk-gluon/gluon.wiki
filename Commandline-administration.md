@@ -101,6 +101,12 @@ cat /lib/gluon/gluon-version
 cat /lib/gluon/release
 ````
 
+## Show Current Site
+
+````shell
+gluon-show-site
+````
+
 ## Switching the domain
 
 ```shell
