@@ -652,8 +652,10 @@ If you can't reach your node on the WAN port after it has rebooted, you're in th
 If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
 
 ````shell
-uci set network.client.ifname=bat0
-uci set network.wan.ifname='eth0 eth1'
+uci set network.client.ifname=local-port
+uci add_list network.client.ifname=bat0
+uci set network.wan.ifname=eth0
+uci add_list network.wan.ifname=eth1
 uci commit network
 /etc/init.d/network restart
 ````
@@ -663,7 +665,9 @@ For the TP-LINK 3600/4300 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`
 #### Client network on LAN ports (reverse switch mode)
 
 ````shell
-uci set network.client.ifname='bat0 eth0'
+uci set network.client.ifname=eth0
+uci add_list network.client.ifname=local-port
+uci add_list network.client.ifname=bat0
 uci set network.wan.ifname=eth1
 uci commit network
 /etc/init.d/network restart
