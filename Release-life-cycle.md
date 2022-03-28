@@ -18,6 +18,6 @@ The support for a release usually ends some time after the next major release. E
 | v2018.2.x     | 18.06           | 2018-12-29   | 2020-01-03 (v2018.2.4) |
 | v2019.1.x     | 18.06           | 2019-09-14   | 2020-12 | Last release with IBSS & batman-adv compat14 support
 | v2020.1.x     | 19.07           | 2020-02-10   | 2020-09-01 (v2020.1.4) |
-| v2020.2.x     | 19.07           | 2020-07-19   | 2022-03-01 | Last release to support updates from before v2018.2, added device classes (tiny/standard), WPA3, SAE |
-| v2021.1.x     | 19.07           | 2021-06-10   | 2022-03-01 |  |
-| v2022.1.x     | 21.02           | TBA          | TBA        |  |
+| v2020.2.x     | 19.07           | 2020-07-19   | 2022-03-31 | Last release to support updates from before v2018.2, added device classes (tiny/standard), WPA3, SAE |
+| v2021.1.x     | 19.07           | 2021-06-10   | 2022-03-31 | Last release to support devices with only 4MB RAM |
+| v2022.1.x     | 21.02 or 22.03           | TBA          | TBA        |  |
