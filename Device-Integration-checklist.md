@@ -26,7 +26,7 @@ Please copy the list into the pull request for the new device you would like to 
   - [ ] Association with 802.11s mesh must work on all radios 
   - [ ] AP+mesh mode must work in parallel on all radios
 - LED mapping
-  - Power/sys LED
+  - Power/system LED
     - [ ] Lit while the device is on
     - [ ] Should display config mode blink sequence 
           (https://gluon.readthedocs.io/en/latest/features/configmode.html)
