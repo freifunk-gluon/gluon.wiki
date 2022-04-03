@@ -8,8 +8,8 @@ Please copy the list into the pull request for the new device you would like to 
 - [ ] Must support upgrade mechanism
   - [ ] Must have working sysupgrade
     - [ ] Must keep/forget configuration (`sysupgrade [-n]`, `firstboot`)
-  - [ ] Must have working autoupdate
-        *Usually means: Gluon profile name must match image name*
+  - [ ] Gluon profile name matches autoupdater image name
+        (`lua -e 'print(require("platform_info").get_image_name())'`)
 - [ ] Reset/WPS/... button must return device into config mode
 - [ ] Primary MAC address should match address on device label (or packaging)
       (https://gluon.readthedocs.io/en/latest/dev/hardware.html#notes)
