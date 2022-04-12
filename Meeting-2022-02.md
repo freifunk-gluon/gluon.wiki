@@ -87,7 +87,7 @@
         - Should we have a roadmap?
         - What are the goals of a roadmap?
             - Some comments in the discussion seem to indicate that people try to use it for planing what happens when.
-            - This is certainly shouldn't been done. This is a FOSS project, where nothing is not predictable. A note has been added.
+            - This certainly shouldn't been done. This is a FOSS project, where nothing is not predictable. A note has been added.
         - Potentially use the meeting to update the roadmap
             - We could also have internal benefit from the regular discussion of the roadmap. (Update of opinions, New discussion on old points, ...)
         - The roadmap has been updated coloboratively using a hackMD.
