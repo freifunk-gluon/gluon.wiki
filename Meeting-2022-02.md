@@ -1,3 +1,5 @@
+# Gluon Meetup 2022-02
+
 12.04.2022 20:00 CEST - mumble.freifunk.net
 
 ## Attendees
@@ -39,7 +41,7 @@
 - switch to OpenWRT 22.03 for master ([#2426](https://github.com/freifunk-gluon/gluon/pull/2426)) (blocktrron)
     - should be done before Gluon v2022.1
     - mpc85xx - WDR4900 -> progress by neoraider
-- it can happen that there are prosseces running multiple times:
+- it can happen that there are prosseces running multiple times ([#2468](https://github.com/freifunk-gluon/gluon/issues/2468)):
     ```
     gluon-neighbour-info -s  -l -d ::1 -p 1001 -t 3 -r statistics
     /lib/gluon/status-page/providers/stations mesh1
@@ -50,6 +52,7 @@
     - seen on ath79 with 128 MB RAM (EAP225-Outdoor, WS-AP3610, ...) with gluon master
     - also observed with Xiaomi Mi Router 4A Gigabit Edition (128 MB RAM)
     - can be reproduced by opening multiple tabs with the status page
+    - 
 
 - OLSR v1 & v2 support ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418)) (mkg20001)
     - ganz viel hack
