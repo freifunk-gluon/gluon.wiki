@@ -1,16 +1,44 @@
+*Last updated Gluon Meeting 2022-02 (on 12th April 2022).*
+
 This roadmap is not set in stone - we may always decide to defer a problematic feature to a later release, or bring something forward if we are provided with patches. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
-## 2019.1
-- [x] Outdoor Mode<br />Enable the use of client accessible WiFi on 5 GHz outdoor channels that require DFS/TPC, with the limitation that WiFI mesh will be disabled, because it would require a stable channel configuration.
+Especially keep in mind, that this is an OpenSource-Project and there just aren't any ETAs, as it depends on people's goodwill and free time to implement those features.
 
-## v2020.1
-- [x] based on OpenWrt 19.07
+## Currently working on
 
-## Future
+Here we document, what people are currently working on.
 
-- [ ] Mesh-independent autoupdater
+- [ ] respondd rework (mkg20001)
+    - async data fetching ([#2467](https://github.com/freifunk-gluon/gluon/issues/2467))
+- [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418) - mkg20001)
+- [ ] ar71xx -> ath79 Migration ([#2413](https://github.com/freifunk-gluon/gluon/issues/2413) - aiyion, all)
+- [ ] Switch to OpenWrt 22.03 ([#2426](https://github.com/freifunk-gluon/gluon/pull/2426) - neoraider) 
+- [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
+- [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
+- [ ] usteer in gluon ([next-usteer](https://github.com/freifunk-gluon/gluon/tree/next-usteer) - blocktrron)
+
+## Stale
+
+Here we moved things from *"Currently working on"* where people did work on, but the approach went stale. 
+
+- [ ] XLAT ([#1808](https://github.com/freifunk-gluon/gluon/pull/1808) - christf)
+    - Maybe superseeded by this in the future (would be great if OLSR could support it too): https://alioth-lists.debian.net/pipermail/babel-users/2022-March/003895.html
+- [ ] Babel support (christf)
+    - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
+
+## Wishlist
+
+Here we write down ideas there are for the future and nobody picked them up yet.
+
+- [ ] "Fallback autoupdater" (also known as Mesh Protocol-independent autoupdater)
+    - Abbility for clients to fetch an update even if no mesh connection is there, for ex by connecting to FF via Client AP
 - [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
-- [ ] Support for [NetJSON](http://netjson.org/)
 - [ ] New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)
   - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
-- [ ] Integration of a new configuration system more suitable for Gluon than UCI (NeoRaider's GSoC project)
+- [ ] Single source of truth for config in Gluon
+    - Avoid upgrade scripts modifying complex UCI configuration, instead regenerate UCI config files on upgrade
+    - Would require a unified way to allow user to preserve specific config sections, to prevent them from being made less useful by gluon
+        - Currently network "gluon_preserve" flag
+- [ ] DFS on 5GHz Mesh, also see:
+    - https://github.com/freifunk-gluon/gluon/wiki/Meeting-2021-01
+    - https://github.com/freifunk/projects.freifunk.net-contents/pull/56
