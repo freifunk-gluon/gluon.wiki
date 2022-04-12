@@ -32,7 +32,7 @@ Here we write down ideas there are for the future and nobody picked them up yet.
 
 - [ ] "Fallback autoupdater" (also known as Mesh Protocol-independent autoupdater)
     - Abbility for clients to fetch an update even if no mesh connection is there, for ex by connecting to FF via Client AP
-- [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol)?)
+- [ ] New respondd protocol (based on [CoAP](https://en.wikipedia.org/wiki/Constrained_Application_Protocol) or HTTP?)
 - [ ] New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)
   - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
 - [ ] Single source of truth for config in Gluon
