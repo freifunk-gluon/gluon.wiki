@@ -1,6 +1,4 @@
-# Gluon Meetup 2022-01
 > 08.02.2022 20:00 CET [https://meet.ffmuc.net/gluon-meetup](https://meet.ffmuc.net/gluon-meetup)
-
 
 ## Attendees
 
