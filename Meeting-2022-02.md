@@ -90,7 +90,7 @@
             - This certainly shouldn't been done. This is a FOSS project, where nothing is not predictable. A note has been added.
         - Potentially use the meeting to update the roadmap
             - We could also have internal benefit from the regular discussion of the roadmap. (Update of opinions, New discussion on old points, ...)
-        - The roadmap has been updated coloboratively using a hackMD.
+        - The roadmap has been updated coloboratively using a HedgeDoc. Results are found [here](https://github.com/freifunk-gluon/gluon/wiki/Roadmap).
         - Categories have been introduced in the roadmap.
         - We decided not to put releases numbers into the roadmap. 
 - 60GHz (mkg20001)
