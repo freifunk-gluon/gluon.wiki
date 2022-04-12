@@ -1,5 +1,3 @@
-# Gluon Meetup 2022-02
-
 12.04.2022 20:00 CEST - mumble.freifunk.net
 
 ## Attendees
