@@ -1,6 +1,6 @@
 *Last updated Gluon Meeting 2022-02 (on 12th April 2022).*
 
-This roadmap is not set in stone - we may always decide to defer a problematic feature to a later release, or bring something forward if we are provided with patches. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
+This roadmap is not set in stone. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
 Especially keep in mind, that this is an OpenSource-Project and there just aren't any ETAs, as it depends on people's goodwill and free time to implement those features.
 
