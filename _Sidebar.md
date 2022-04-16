@@ -8,6 +8,7 @@
 
 * Development
   * [[Device Integration]]
+    * [[Checklist|Device Integration checklist]]
   * [[Roadmap]]
     * [[Network (UNMAINTAINED PAGE)|Roadmap Network]]
   * [[Release-life-cycle]]
