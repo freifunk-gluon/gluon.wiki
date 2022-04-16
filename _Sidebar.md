@@ -25,6 +25,7 @@
     * [[Automated Testing]]
     * [[Configuration|New Configuration Concept]]
     * [[Modularity|modularity in gluon]]
+  * [[Release Process]]
 
 * Usage
   * [[Commandline administration]]
