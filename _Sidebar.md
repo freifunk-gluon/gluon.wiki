@@ -9,7 +9,7 @@
 * Development
   * [[Device Integration]]
   * [[Roadmap]]
-    * [[Network (UNMAINAINED PAGE)|Roadmap Network]]
+    * [[Network (UNMAINTAINED PAGE)|Roadmap Network]]
   * [[Release-life-cycle]]
   * Protocols
     * [[Meeting 2022/02]]
