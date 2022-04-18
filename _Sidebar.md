@@ -1,5 +1,8 @@
 * [[Home]]
 
+* Usage
+  * [[Commandline administration]]
+
 * Community
   * [[Community Packages]]
   * [[Community Projects]]
@@ -26,9 +29,6 @@
     * [[Configuration|New Configuration Concept]]
     * [[Modularity|modularity in gluon]]
   * [[Release Process]]
-
-* Usage
-  * [[Commandline administration]]
 
 * Debugging
   * [[Out of Memory]]
