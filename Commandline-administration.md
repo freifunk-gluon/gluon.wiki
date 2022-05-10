@@ -492,6 +492,14 @@ uci commit network
 /etc/init.d/network restart
 ````
 
+### Disable DHCP+DHCPv6 on WAN port
+````shell
+uci set network.wan.proto=none
+uci set network.wan6.proto=none
+uci commit network
+/etc/init.d/network restart
+````
+
 ### Mesh VXLAN ID (>=2018.1)
 The VXLAN ID can be discovered from the `domain_seed`.
 
