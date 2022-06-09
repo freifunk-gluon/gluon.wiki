@@ -19,7 +19,7 @@
 - [site-ffhmue](https://github.com/Freifunk-Muenden/site-conf) (Münden)
 - [site-ffho](https://git.ffho.net/freifunkhochstift/ffho-site) (Hochstift)
 - [site-ffka](https://gitlab.karlsruhe.freifunk.net/firmware/site/) (Karlsruhe)
-- [site-ffki](https://git.freifunk.in-kiel.de/ffki-site/) (Kiel)
+- [site-ffki](https://gitlab.toppoint.de/ffki/ffki-site) (Kiel)
 - [site-ffl](https://github.com/freifunk-leipzig/freifunk-gluon-leipzig) (Leipzig)
 - [site-fflg](https://github.com/kartenkarsten/site-fflg) (Lüneburg)
 - [site-fflz](https://github.com/freifunk-lausitz/site-fflz) (Lausitz)
