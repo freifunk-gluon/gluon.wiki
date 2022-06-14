@@ -15,7 +15,6 @@ Here we document, what people are currently working on.
 - [ ] Switch to OpenWrt 22.03 ([#2426](https://github.com/freifunk-gluon/gluon/pull/2426) - neoraider) 
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
-- [ ] usteer in gluon ([next-usteer](https://github.com/freifunk-gluon/gluon/tree/next-usteer) - blocktrron)
 
 ## Stale
 
