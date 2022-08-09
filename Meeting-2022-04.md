@@ -20,9 +20,8 @@ Notes from last Meetup: [Meeting 2022-03](https://github.com/freifunk-gluon/gluo
 
 ## Discussion about the v2022.1
 
-Timeline: Release within two weeks (19.08.2022).
-Afterwards: ~ 6 weeks later, release v2022.1.1
-
+- Timeline: Release within two weeks (19.08.2022).
+    - Afterwards: ~ 6 weeks later, release v2022.1.1
 - Discussion about the PRs that are **already** in the v2022.1 milestone:
     - https://github.com/freifunk-gluon/gluon/pull/2365
         - Since v2022.1 already bumps OpenWrt, we already change a lot.
