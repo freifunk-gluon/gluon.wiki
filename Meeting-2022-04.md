@@ -1,5 +1,3 @@
-# Gluon Meetup 2022-4
-
 09.08.2022 - 20:00 CEST - mumble.freifunk.net
 
 Notes from last Meetup: [Meeting 2022-03](https://github.com/freifunk-gluon/gluon/wiki/Meeting-2022-03)
