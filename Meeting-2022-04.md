@@ -6,11 +6,11 @@ Notes from last Meetup: [Meeting 2022-03](https://github.com/freifunk-gluon/gluo
 
 ## Attendees
 
- - [name=aiyion] (ffh)
- - [name=blocktrron] (ffda)
- - [name=lemoer] (ffh)
- - [name=mkg20001] (ffgraz)
- - [name=tomh] (ffda)
+ - [👤 aiyion] (ffh)
+ - [👤 blocktrron] (ffda)
+ - [👤 lemoer] (ffh)
+ - [👤 mkg20001] (ffgraz)
+ - [👤 tomh] (ffda)
 
 ## Topics
 
@@ -31,7 +31,7 @@ Afterwards: ~ 6 weeks later, release v2022.1.1
         - Therefore this feature is postponed to the v2022.1.1 in order to be able to differentiate issues.
     - https://github.com/freifunk-gluon/gluon/pull/2491
         - Must become upstream in OpenWrt.
-        - This has been tested by [name=NeoRaider]. But since then, the gcc version has been bumped. So it should be tested again.
+        - This has been tested by [👤 NeoRaider]. But since then, the gcc version has been bumped. So it should be tested again.
         - Since recent tests are missing, this will most likely not happen within the next two weeks.
 - Discussion about potential new PRs to this milestone:
     - https://github.com/freifunk-gluon/gluon/pull/2601
@@ -47,9 +47,9 @@ Afterwards: ~ 6 weeks later, release v2022.1.1
 - Release-Notes:
     - https://md.darmstadt.ccc.de/gluon-v2022.1.x-rn
     - Missing Parts:
-        - Wireguard ([name=lemoer], [name=aiyion])
-        - L2TP ([name=blocktrron])
-        - Network Regeneration ([name=blocktrron])
+        - Wireguard ([👤 lemoer], [👤 aiyion])
+        - L2TP ([👤 blocktrron])
+        - Network Regeneration ([👤 blocktrron])
 - Is there anything open from the ar71-xx -> ath79 migration?
     - No, everything important has been done.
 
