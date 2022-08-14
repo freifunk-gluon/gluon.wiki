@@ -77,6 +77,9 @@ Kind=bridge
 Description=Bridge for all fastd Domain {{ domain_id }} tap interfaces
 IPv6AcceptRA=False
 BatmanAdvanced=dom{{ domain_id }}-bat
+
+[Link]
+RequiredForOnline=False
 ```
 
 #### dom{{ domain_id }}p-*
