@@ -53,11 +53,21 @@ reboot
 ````
 
 ## (Re-)entering config mode
+
+```shell
+gluon-enter-setup-mode
+```
+
+<details>
+  <summary>Manual Steps for Versions from before v2022.1</summary>
+
 ````shell
 uci set gluon-setup-mode.@setup_mode[0].enabled='1'
 uci commit gluon-setup-mode
 reboot
 ````
+
+</details>
 
 ## Install new firmware via commandline
 
@@ -83,7 +93,14 @@ cat ~/.ssh/your_public_rsa_key.pub | ssh root@$ROUTER_IP 'cat >> /etc/dropbear/a
 batctl tl | grep -cEo "\[.*W.*\]+"
 ````
 
-## Show router model
+## Show Informations about Node
+
+```shell
+gluon-info
+```
+This will show some Human Readable stats about a Node. Otherwise, the following commands will return specifics:
+
+### Show router model
 ````shell
 # With vendor and hardware version (example: "tp-link-tl-wdr4300-v1")
 lua -e 'print(require("platform_info").get_image_name())'
@@ -93,13 +110,14 @@ lua -e 'print(require("platform_info").get_model())'
 lua -e 'print(require("platform_info").get_board_name())'
 ````
 
-## Show installed gluon version
+### Show installed gluon version
 ````shell
 # Gluon version (example: "v2017.1.5")
 cat /lib/gluon/gluon-version
 # Build version (example: "2016.1.5-stable-2016-06.05")
 cat /lib/gluon/release
 ````
+
 
 ## Show Current Site
 
@@ -112,15 +130,16 @@ gluon-show-site
 ```shell
 gluon-switch-domain newdomaincode
 ```
-
-**prior to v2021.1**
-
+<details>
+  <summary>show steps prior to v2021.1</summary>
 
 ```shell
 uci set gluon.core.domain="newdomaincode"
 gluon-reconfigure
 reboot
 ```
+
+</details>
 
 ## Change autoupdater branch
 
@@ -278,10 +297,13 @@ $ pretty-hostname
 hostname-with-utf8-support
 ````
 
+<details>
+  <summary>Showing / Setting Hostname without pretty-hostname</summary>
 
-#### Setting Hostname without pretty-hostname
 *Note*: this paragraph is meant for routers with old firmware, that may not have 'pretty-hostname', yet.
 This way utf8-support is not given.
+
+#### Setting Hostname without pretty-hostname
 
 ````shell
 uci set system.@system[0].hostname='newname'
@@ -296,12 +318,15 @@ $ uci show system
 system.@system[0].hostname='newname'
 ````
 
+</details>
+
+
 # Connectivity
 
-## Show switch infos like link status and negotiated speeds
+## Show switch infos like link status and negotiated speeds (swconfig)
 
 ````shell
-$ swconfig dev switch0 show
+swconfig dev switch0 show
 ````
 
 ## Uplink-Related
@@ -315,7 +340,7 @@ Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN softwa
 ```shell
 uci set gluon.mesh_vpn.enabled=1
 /lib/gluon/mesh-vpn/update-config
-uci commit
+uci commit gluon.mesh_vpn.enabled
 /etc/init.d/fastd generate_key mesh_vpn
 18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 ```
@@ -365,18 +390,38 @@ SECONDS=3600 # one hour
 ssh root@your:ipv6::addr:ess '(/etc/init.d/fastd stop && sleep '$SECONDS' && /etc/init.d/fastd start)&'
 ````
 
+#### Enable null@l2tp fastd connections
 
-#### Disable fastd encryption
+This requires at least v2022.1 and that the `gluon-mesh-vpn-fastd-l2tp` package was included during the build process.
+Later can be checked via `opkg status gluon-mesh-vpn-fastd-l2tp` (no output means it's missing).
+
+You should check your currently fastd connection methods:
 
 ````shell
-uci del_list fastd.mesh_vpn.method=salsa2012+umac
+uci show fastd.mesh_vpn.method
+````
+
+Then delete all:
+
+````shell
+uci del fastd.mesh_vpn.method
+````
+
+and add null@l2tp at first and then the others:
+
+````shell
+uci add_list fastd.mesh_vpn.method=null@l2tp
 uci add_list fastd.mesh_vpn.method=null
-uci add_list fastd.mesh_vpn.method=salsa2012+umac
-uci commit fastd
+# ...
+````
+Finally commit the changes and restart fastd:
+
+````shell
+uci commit fastd.mesh_vpn.method
 /etc/init.d/fastd restart
 ````
 
-*Note*: Your community's servers need to support unencrypted connections.
+*Note*: Your community's servers need to support null@l2tp connections.
 
 #### Show fastd public key
 
@@ -509,7 +554,26 @@ lua -lgluon.util -e 'print(tonumber(gluon.util.domain_seed_bytes("gluon-mesh-vxl
 
 ### Mesh on LAN
 
-This will activate mesh on all LAN ports (usually yellow on TP-Link devices).
+#### activate
+
+````shell
+uci add_list gluon.iface_lan.role='mesh'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+#### disable
+
+````shell
+uci del_list gluon.iface_lan.role='mesh'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
 
 #### activate (Gluon >=2018.1)
 ````shell
@@ -530,10 +594,6 @@ done
 uci commit network
 /etc/init.d/network restart
 ````
-
-<details>
-<summary>Instructions for Gluon >=2016.1.x (click to show)</summary>
-<br>
 
 #### activate (Gluon >=2016.1.x)
 ````shell
@@ -561,6 +621,27 @@ uci commit network
 ### Mesh on WAN
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
 
+#### activate
+
+````shell
+uci add_list gluon.iface_wan.role='mesh'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+#### disable
+
+````shell
+uci del_list gluon.iface_wan.role='mesh'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
+
 #### activate (Gluon >=2018.1.x)
 ````shell
 uci set network.mesh_wan.disabled=0
@@ -580,9 +661,6 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-<details>
-<summary>Instructions for Gluon <=2017.1.x (click to show)</summary>
-<br>
 #### activate (Gluon <=2017.1.x)
 ````shell
 uci set network.mesh_wan.auto=1
@@ -597,6 +675,7 @@ uci commit network
 /etc/init.d/network restart
 ````
 </details>
+
 
 #### switch to legacy mode (without VXLAN, Gluon >=2018.1)
 ````shell
@@ -764,10 +843,22 @@ wifi
 Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
 ### Preserve changed channels during update:
+
+````shell
+uci set gluon.wireless.preserve_channels='1'
+uci commit gluon
+````
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
+
 ````shell
 uci set gluon-core.@wireless[0].preserve_channels='1'
 uci commit gluon-core
 ````
+
+</details>
+
 ## activate Outdoor Mode
 ````shell
 uci set gluon.wireless.outdoor='1'
