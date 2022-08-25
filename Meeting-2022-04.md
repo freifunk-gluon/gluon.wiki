@@ -43,6 +43,7 @@ Notes from last Meetup: [Meeting 2022-03](https://github.com/freifunk-gluon/gluo
         - Should be sane, only needs testing.
 - Release-Notes:
     - https://md.darmstadt.ccc.de/gluon-v2022.1.x-rn
+    - https://github.com/freifunk-gluon/gluon/pull/2609
     - Missing Parts:
         - Wireguard ([👤 lemoer], [👤 aiyion])
         - L2TP ([👤 blocktrron])
