@@ -38,4 +38,6 @@ Please copy the list into the pull request for the new device you would like to 
     - [ ] Should show link state and activity
 - Outdoor devices only:
   - [ ] Added board name to `is_outdoor_device` function in `package/gluon-core/luasrc/usr/lib/lua/gluon/platform.lua`
+- Docs:
+  - [ ] Added Device to `docs/user/supported_devices.rst`
 ```
