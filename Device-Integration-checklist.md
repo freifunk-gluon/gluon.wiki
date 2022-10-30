@@ -12,7 +12,7 @@ Please copy the list into the pull request for the new device you would like to 
         (`lua -e 'print(require("platform_info").get_image_name())'`)
 - [ ] Reset/WPS/... button must return device into config mode
 - [ ] Primary MAC address should match address on device label (or packaging)
-      (https://gluon.readthedocs.io/en/latest/dev/hardware.html#notes)
+      (https://gluon.readthedocs.io/en/latest/dev/hardware.html#hardware-support-in-packages)
   - When re-adding a device that was supported by an earlier version of Gluon, a
     factory reset must be performed before checking the primary MAC address, as
     the setting from the old version is not reset otherwise.
