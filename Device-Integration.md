@@ -20,7 +20,7 @@ criteria:
         - attaching to a serial console which is accessible from the outside also qualifies for non-BROKEN
         - new flags describing features/impairment of devices to decide at  build time which devices should be built **TODO**
     - integration tested (not only "this should work", see criteria above)
-        - create pull request template with test checklist **TODO**
+        - create pull request template with [test checklist](https://github.com/freifunk-gluon/gluon/wiki/Device-Integration-checklist)
     - basic required featureset:
         - sysupgrade support
         - correct LED mapping
