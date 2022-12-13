@@ -1,4 +1,4 @@
-*Last updated Gluon Meeting 2022-02 (on 12th April 2022).*
+*Last updated Gluon Meeting 2022-06 (on 13th Dec 2022).*
 
 This roadmap is not set in stone. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
@@ -8,22 +8,27 @@ Especially keep in mind, that this is an OpenSource-Project and there just aren'
 
 Here we document, what people are currently working on.
 
-- [ ] respondd rework (mkg20001)
-    - async data fetching ([#2467](https://github.com/freifunk-gluon/gluon/issues/2467))
 - [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418) - mkg20001)
-- [ ] ar71xx -> ath79 Migration ([#2413](https://github.com/freifunk-gluon/gluon/issues/2413) - aiyion, all)
 - [ ] Switch to OpenWrt 22.03 ([#2426](https://github.com/freifunk-gluon/gluon/pull/2426) - neoraider) 
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
+- [ ] Babel support (christf)
+    - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
+    - We hope, that we can continue with IPv4 via IPv6 routing (without XLAT).
+        - "IPv4 routes with an IPv6 nexthop"
+        - https://www.rfc-editor.org/rfc/rfc9229.html
+
 
 ## Stale
 
 Here we moved things from *"Currently working on"* where people did work on, but the approach went stale. 
 
+- [ ] respondd rework (mkg20001)
+    - async data fetching ([#2467](https://github.com/freifunk-gluon/gluon/issues/2467))
 - [ ] XLAT ([#1808](https://github.com/freifunk-gluon/gluon/pull/1808) - christf)
     - Maybe superseeded by this in the future (would be great if OLSR could support it too): https://alioth-lists.debian.net/pipermail/babel-users/2022-March/003895.html
-- [ ] Babel support (christf)
-    - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
+    - Most likely succeeded by IPv4 over IPv6 routing.
+
 
 ## Wishlist
 
@@ -35,6 +40,7 @@ Here we write down ideas there are for the future and nobody picked them up yet.
 - [ ] New network setup based on network namespaces (for better separation of mesh and WAN on the nodes)
   - Issues we hope to solve by using network namespaces: https://github.com/freifunk-gluon/gluon/milestones/network-rewrite
 - [ ] Single source of truth for config in Gluon
+    - Currently partially implemented for network interface configuration ("role-based interface configuration")
     - Avoid upgrade scripts modifying complex UCI configuration, instead regenerate UCI config files on upgrade
     - Would require a unified way to allow user to preserve specific config sections, to prevent them from being made less useful by gluon
         - Currently network "gluon_preserve" flag
