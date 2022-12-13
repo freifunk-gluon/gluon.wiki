@@ -9,7 +9,6 @@ Especially keep in mind, that this is an OpenSource-Project and there just aren'
 Here we document, what people are currently working on.
 
 - [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418) - mkg20001)
-- [ ] Switch to OpenWrt 22.03 ([#2426](https://github.com/freifunk-gluon/gluon/pull/2426) - neoraider) 
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
 - [ ] Babel support (christf)
