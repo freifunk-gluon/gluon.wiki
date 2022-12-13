@@ -16,6 +16,7 @@
     * [[Network (UNMAINTAINED PAGE)|Roadmap Network]]
   * [[Release-life-cycle]]
   * Protocols
+    * [[Meeting 2022/06]]
     * [[Meeting 2022/05]]
     * [[Meeting 2022/04]]
     * [[Meeting 2022/03]]
