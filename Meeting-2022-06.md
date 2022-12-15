@@ -86,6 +86,6 @@ Further Changes:
 ### Contribution Culture in Gluon
 
 - Often it takes long to get a good review.
-- Good reviews often only come from [user=NeoRaider]. But this can take long.
+- Good reviews often only come from [👤 NeoRaider]. But this can take long.
 - The maintainers could look through issues/PRs more often and "remove the garbage" more efficiently
     - Has happend more often now
