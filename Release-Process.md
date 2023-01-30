@@ -26,6 +26,7 @@ The target branch can be `master` for a major release, or a stable branch for mi
     - docs/user/getting_started.rst
 8. Commit
     - `git commit -S -m "docs, README: Gluon v2018.1.2"`
+    - `make lint` (until the last supported release without lint-editorconfig (2022.x) is not anymore (2023-02-31).)
     - `git push`
 9. Merge Pull Request into target branch
 10. Create and push a signed tag
