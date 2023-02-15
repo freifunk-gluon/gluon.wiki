@@ -87,13 +87,13 @@ We plan to do a bugfix release 2022.1.3:
 
 - There is no other way to support the ZyXEL NWA55AXE.
     - The device has no reset button.
-- There is no other outdoor device, that is currently purchasable.
+- There is no other modern outdoor device, that is currently purchasable.
 - Implementation is:
-    - During boot, the router looks for the reception of a magic packet. Then it boots to config mode after an additional power cycle.
+    - During boot, the router looks for the reception of a magic packet. Then it boots to config mode.
 - Original firmware handles this similar.
 - Ideas to reduce the attack vector:
-    - Trigger the config mode only when the additional power cycle is after less than e.g. 3 min after boot.
-    - Add a flag that the next reboot should not trigger the boot script "network-triggered activation". This flag could be set 
+    - Trigger the config mode only an additional power cycle is after less than e.g. 3 min after boot.
+    - Add a flag that the next reboot should not trigger the boot script "network-triggered activation". This could happen for scheduled reboots like an firmware upgrade done by the autoupdater.
 
 ## Short Review of Open PRs
 
