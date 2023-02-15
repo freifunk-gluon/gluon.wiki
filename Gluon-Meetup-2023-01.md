@@ -14,8 +14,6 @@ Notes from Last Meetup: [Meeting-2022-06](https://github.com/freifunk-gluon/gluo
 
 ## Topics
 
-Please add your name to the topic you want to add!
-
 - [name=lemoer] Reviewing the Roadmap.
 - [name=rotanid] 2022.1.x regressions
     - can we do better in the future? how?
