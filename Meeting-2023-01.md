@@ -73,7 +73,7 @@ We plan to do a bugfix release 2022.1.3:
 - [-> Link to the PR (#2535)](https://github.com/freifunk-gluon/gluon/pull/2535)
 - It (only) meshes.
 - Some upstream patches for openwrt/routing are pending: [here](https://github.com/openwrt/routing/pulls/stargieg) and [here](https://github.com/openwrt/routing/pulls/mkg20001).
-- The PR has been reviewed by [name=T_X] and [name=Klaus_Dieter].
+- The PR has been reviewed by [:bust_in_silhouette: T_X] and [:bust_in_silhouette: Klaus_Dieter].
 - This PR is a good first step.
 - Let's merge it. [:bust_in_silhouette: Aiyion] will merge it tomorrow.
 
@@ -81,7 +81,7 @@ We plan to do a bugfix release 2022.1.3:
 
 - [Config-Mode UI for Interface Role Assignment (v2)](https://github.com/freifunk-gluon/gluon/pull/2688)?
 - It needs a proper review.
-- [:bust_in_silhouette: lemoer] reports that a coworker of [name=T_X] wants to ask [name=T_X] for a review. [:bust_in_silhouette: lemoer] will assign [name=T_X].
+- [:bust_in_silhouette: lemoer] reports that a coworker of [:bust_in_silhouette: T_X] wants to ask [:bust_in_silhouette: T_X] for a review. [:bust_in_silhouette: lemoer] will assign [:bust_in_silhouette: T_X].
 
 ## gluon-setup-mode: allow network-triggered activation
 
