@@ -1,4 +1,4 @@
-*Last updated Gluon Meeting 2022-06 (on 13th Dec 2022).*
+*Last updated Gluon Meeting 2023-01 (on 15th Feb 2023).*
 
 This roadmap is not set in stone. It is supposed to give an overview and a basis for discussions of the future development of Gluon.
 
@@ -8,7 +8,7 @@ Especially keep in mind, that this is an OpenSource-Project and there just aren'
 
 Here we document, what people are currently working on.
 
-- [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418) - mkg20001)
+- [ ] OLSR v1/v2 ([#2535](https://github.com/freifunk-gluon/gluon/pull/2535) - mkg20001)
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
 - [ ] Babel support (christf)
@@ -46,3 +46,5 @@ Here we write down ideas there are for the future and nobody picked them up yet.
 - [ ] DFS on 5GHz Mesh, also see:
     - https://github.com/freifunk-gluon/gluon/wiki/Meeting-2021-01
     - https://github.com/freifunk/projects.freifunk.net-contents/pull/56
+- [ ] Support for more than two wireless interfaces
+    - needs new approach for assigning mac addresses
