@@ -37,7 +37,7 @@ maybe discussing some open PRs? we did this in the past
 [List can be found here](https://github.com/freifunk-gluon/gluon/issues?q=is%3Aissue+is%3Aopen+label%3A%220.+type%3A+regression%22)
 
 Especially three regressions are new:
-- [#2692](https://github.com/freifunk-gluon/gluon/issues/2692)
+- [#2692 [ipq40xx: issue with WiFi Mesh since v2022.1.x]](https://github.com/freifunk-gluon/gluon/issues/2692)
     - This issue was discussed.
     - Short term plan:
         - Use ath-10k mainline until the problem is resolved.
