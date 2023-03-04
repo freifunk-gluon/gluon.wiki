@@ -57,7 +57,7 @@ If the release was a minor one, then the latest documentation and version refere
 17. Push to master branch
 
 ### Publish announcements
-18. Write a signed announce mail
+18. Write a signed announce mail (you need to be subscribed to these lists in order not to have the mail bounced)
     - To: gluon@luebeck.freifunk.net
     - CC: firmware-devel@freifunk.net
     - CC: wlanware@freifunk.net
