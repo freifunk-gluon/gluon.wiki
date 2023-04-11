@@ -10,7 +10,6 @@ Here we document, what people are currently working on.
 
 - [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418), [#2788](https://github.com/freifunk-gluon/gluon/pull/2788) - mkg20001)
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
-- [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
 - [ ] Babel support (christf)
     - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
     - We hope, that we can continue with IPv4 via IPv6 routing (without XLAT).
@@ -27,6 +26,7 @@ Here we moved things from *"Currently working on"* where people did work on, but
 - [ ] XLAT ([#1808](https://github.com/freifunk-gluon/gluon/pull/1808) - christf)
     - Maybe superseeded by this in the future (would be great if OLSR could support it too): https://alioth-lists.debian.net/pipermail/babel-users/2022-March/003895.html
     - Most likely succeeded by IPv4 over IPv6 routing.
+- [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
 
 
 ## Wishlist
