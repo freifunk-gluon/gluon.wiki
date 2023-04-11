@@ -27,6 +27,7 @@ Here we moved things from *"Currently working on"* where people did work on, but
     - Maybe superseeded by this in the future (would be great if OLSR could support it too): https://alioth-lists.debian.net/pipermail/babel-users/2022-March/003895.html
     - Most likely succeeded by IPv4 over IPv6 routing.
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
+    - There is no urgent usecase for lemoer anymore.
 
 
 ## Wishlist
