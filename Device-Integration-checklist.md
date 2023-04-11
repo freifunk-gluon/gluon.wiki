@@ -39,9 +39,9 @@ Please copy the list into the pull request for the new device you would like to 
     - [ ] Should show link state and activity
 - Outdoor devices only:
   - [ ] Added board name to `is_outdoor_device` function in `package/gluon-core/luasrc/usr/lib/lua/gluon/platform.lua`
-- Docs:
-  - [ ] Added Device to `docs/user/supported_devices.rst`
 - Cellular devices only:
   - [ ] Added board name to `is_cellular_device` function in `package/gluon-core/luasrc/usr/lib/lua/gluon/platform.lua`
   - [ ] Added board name with modem setup function `setup_ncm_qmi` to `package/gluon-core/luasrc/lib/gluon/upgrade/250-cellular`
+- Docs:
+  - [ ] Added Device to `docs/user/supported_devices.rst`
 ```
