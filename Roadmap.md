@@ -10,12 +10,6 @@ Here we document, what people are currently working on.
 
 - [ ] OLSR v1/v2 ([#2418](https://github.com/freifunk-gluon/gluon/pull/2418), [#2788](https://github.com/freifunk-gluon/gluon/pull/2788) - mkg20001)
 - [ ] Allow more flexible network setups ([#2193](https://github.com/freifunk-gluon/gluon/issues/2393) - lemoer)
-- [ ] Babel support (christf)
-    - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
-    - We hope, that we can continue with IPv4 via IPv6 routing (without XLAT).
-        - "IPv4 routes with an IPv6 nexthop"
-        - https://www.rfc-editor.org/rfc/rfc9229.html
-
 
 ## Stale
 
@@ -28,6 +22,13 @@ Here we moved things from *"Currently working on"* where people did work on, but
     - Most likely succeeded by IPv4 over IPv6 routing.
 - [ ] RestAPI for Config Mode ([#2296](https://github.com/freifunk-gluon/gluon/pull/2296) - lemoer)
     - There is no urgent usecase for lemoer anymore.
+- [ ] Babel support (christf)
+    - Currently no community is actively using the babel features of gluon. So there is no active testing. See here: [#2353](https://github.com/freifunk-gluon/gluon/issues/2353).
+    - We hope, that we can continue with IPv4 via IPv6 routing (without XLAT).
+        - "IPv4 routes with an IPv6 nexthop"
+        - https://www.rfc-editor.org/rfc/rfc9229.html
+
+
 
 
 ## Wishlist
