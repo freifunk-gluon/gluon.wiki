@@ -21,7 +21,7 @@ Please copy the list into the pull request for the new device you would like to 
   - [ ] must have correct port assignment (WAN/LAN)
     - if there are multiple ports but no WAN port:
       - the PoE input should be WAN, all other ports LAN
-      - otherwise the first port should be delcared as WAN, all other ports LAN
+      - otherwise the first port should be declared as WAN, all other ports LAN
 - Wireless network (if applicable)
   - [ ] Association with AP must be possible on all radios
   - [ ] Association with 802.11s mesh must work on all radios 
