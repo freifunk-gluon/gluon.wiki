@@ -28,7 +28,7 @@
 - [site-ffmg](https://github.com/ffruhr/site-ffmg) (Mönchengladbach)
 - [site-ffmk](https://github.com/freifunk-mk/ff-sites) (Märkischer Kreis)
 - [site-ffmo](https://github.com/ffruhr/site-ffmo) (Moers)
-- [site-ffms](https://github.com/FreiFunkMuenster/site-ffms) (Münsterland)
+- [site-ffmsl](https://github.com/FreiFunkMuenster/site-ffmsl) (Münsterland)
 - [site-ffmwu](https://github.com/freifunk-mwu/site-ffmwu) (Mainz, Wiesbaden & Umgebung)
 - [site-ffmyk](https://github.com/FreifunkMYK/site-ffmyk) (Mayen-Koblenz)
 - [site-ffndh](https://github.com/freifunk-nordheide/ffnordheide/tree/ffnh-lede/ffndh-site) (Nordheide)
