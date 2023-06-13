@@ -17,7 +17,7 @@ Please always note your name next to your topic
 - [:bust_in_silhouette: skorpy] Can one take this over: gluon-setup-mode: allow network-triggered activation (#2778)
 - [:bust_in_silhouette: djfe] cleanup /etc/opkg/keys on upgrades [#2665](https://github.com/freifunk-gluon/gluon/issues/2665)
     - it would be nice to delete those before the upgrade via a script from inside the sysupgrade image before the upgrade
-        - currenlty no realistic option
+        - currently no realistic option
     - delete keys via a hook from inside the autoupdater once it's clear that an update is going to happen
 - [:bust_in_silhouette: mkg20001] olsr2 client ap https://github.com/freifunk-gluon/gluon/pull/2788
   - would be nice to have, stuck on l3roamd prefix import
