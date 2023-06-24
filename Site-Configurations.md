@@ -6,6 +6,7 @@
 - [site-ffbs](https://gitli.stratum0.org/ffbs/ffbs-site) (Braunschweig)
 - [site-ffc](https://gitlab.com/FreifunkChemnitz/site-ffc) (Chemnitz)
 - [site-ffda](https://git.darmstadt.ccc.de/ffda/firmware/site) (Darmstadt)
+- [site-ffef](https://github.com/FreifunkErfurt/site-ffef) (Erfurt)
 - [site-fffd](https://git.maglab.space/fffd/site-fffd) (Fulda)
 - [site-ffffm](https://chaos.expert/FFFFM/site) (Frankfurt am Main)
 - [site-fffl](https://github.com/freifunk-flensburg/site-fffl) (Flensburg)
