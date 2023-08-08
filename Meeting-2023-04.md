@@ -38,4 +38,3 @@ Please always note your name next to your topic
         - would allow saving some space (-ucode, -nftables-json)
         - might be more stable (nftables directly vs fw4, what is more long lasting...) and wouldn't require indirection over uci
         - custom config via /etc/nftables.d would still be possible
-- 
