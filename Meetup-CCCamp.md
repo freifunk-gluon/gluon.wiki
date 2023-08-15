@@ -2,4 +2,4 @@
 
 ## Location
 
-Will be announced later here. Alternatively, watch out `#openwrt@oftc` and/or `#gluon@hackint`.
+See https://chaos.social/@ffffm/110895447399101376 for date and location
