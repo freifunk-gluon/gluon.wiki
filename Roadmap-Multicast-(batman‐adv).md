@@ -77,10 +77,11 @@ Videostreaming via:
     * or a private way to tune into, token via QR-code?
     * receives audio via multicast, in a robust way
 
-* Meshenger routable address discovery via multicast:
-  * https://github.com/dakhnod/Meshenger/issues/5#issuecomment-501062868
+* [Meshenger](https://github.com/meshenger-app/meshenger-android/) enhancements:
+  * Routable address discovery via multicast: https://github.com/dakhnod/Meshenger/issues/5#issuecomment-501062868
+  * Group calls via multicast?
 
-* St|Dream Pi:
+* St~Dream Pi:
   * A Raspberry Pi distro configured to easily become either a radio and/or TV receiver or sender
   * similar to the "radio app" idea above, but more like a plug&play TV solution, decentral, based on multicast
   * A UI that is similar to / compatible to Kodi for the receiver side?
@@ -88,3 +89,9 @@ Videostreaming via:
 ---
 
 * Add your ideas above ^
+
+## Proxy Meshtastic/TTN(LoRa) and Bluetooth Mesh into batman-adv mesh
+
+To be able to receive any text messages or sensor data from LoRaWAN or a Bluetooth Mesh as an IPv6 client on the Gluon mesh.
+
+(Also the other way, from Gluon -> LoRaWAN/Bluetooth Mesh? More tricky: How to avoid loops or to find best medium/path? Potential bandwidth issues for that direction? At least Bluetooth Mesh always floods any message, no path discovery to interested receivers. And Meshtastic, which meshes over LoRa, also floods.)
