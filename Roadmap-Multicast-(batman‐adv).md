@@ -107,4 +107,6 @@ Videostreaming via:
 
 To be able to receive any text messages or sensor data from LoRaWAN or a Bluetooth Mesh as an IPv6 client on the Gluon mesh.
 
+A Bluetooth mesh for instance has the concept of groups, which are text strings. Which could be mapped to individual IPv6 multicast addresses. And messages in a Bluetooth mesh are flooded to all nodes anyway, so a proxying Bluetooth->WiFi mesh node would not create more overhead for the Bluetooth side.
+
 (Also the other way, from Gluon -> LoRaWAN/Bluetooth Mesh? More tricky: How to avoid loops or to find best medium/path? Potential bandwidth issues for that direction? At least Bluetooth Mesh always floods any message, no path discovery to interested receivers. And Meshtastic, which meshes over LoRa, also floods.)
