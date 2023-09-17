@@ -64,6 +64,7 @@ Videostreaming via:
 (gstreamer with a custom pipeline that has more redundancy and uses the raptor code plugin might work better on potentially lossy WiFi)
 
 * socat + ping6, for testing & debugging: https://dn42.dev/howto/IPv6-Multicast#creating-a-test-multicast-listener
+* mDNS / DNSSD (it is a bit inefficient though: https://lists.freedesktop.org/archives/avahi/2023-January/002596.html)
 
 ## Implement New Multicast Applications and Libraries (ToDo)
 
