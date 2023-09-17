@@ -86,14 +86,15 @@ Videostreaming via:
   * similar to the "radio app" idea above, but more like a plug&play TV solution, decentral, based on multicast
   * A UI that is similar to / compatible to Kodi for the receiver side?
 
-* flow3r bed:
+* [flow3r](https://git.flow3r.garden/flow3r/flow3r-firmware/) bed:
   * the flow3r badge with its ESP32 supports IPv6, including multicast and WiFi
   * stream inputs from one badge (or a desktop app) to multiple others
   * multiplayer apps without needing servers
+  * allow a decentral, interactive, collaborative light and audio installation (or other apps or games; also some inspiration from: https://fabianschwarze.de/strombluete/)
 
 * Multiplayer RTS over Multicast:
   * add a serverless mode to [0 A.D.](https://play0ad.com/), [Warzone2100](https://wz2100.net/) or [OpenRA](https://www.openra.net/)
-  * game state (changes) will be exchanged via multicast
+  * game state (changes) will be exchanged via multicast, with no central game host
   * if game state changes are invalid, all participants could vote on which participant was wrong and is going to be kicked
   * advantage: more robust, than with current approaches with one game host/server -> if the game host disconnects then all participants would need to restart
   * Warzone2100 might be a good candidate as it has a deterministic and quantified (100ms?) game state engine (all randomness comes from an initial seed)
