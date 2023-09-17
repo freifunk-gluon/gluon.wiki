@@ -1,6 +1,6 @@
 # Roadmap Multicast (batman-adv)
 
-## batman-adv multicast packet type
+## batman-adv multicast packet type (WIP)
 
 The current listener limit in Gluon with batman-adv is 16 (with a few exceptions that are currently unlimited: https://github.com/freifunk-gluon/gluon/tree/master/package/gluon-ebtables-filter-multicast/luasrc/lib/gluon/ebtables).
 
@@ -10,7 +10,7 @@ https://patchwork.open-mesh.org/project/b.a.t.m.a.n./cover/20230907010910.22427-
 
 After it was merged and Gluon's batman-adv version updated accordingly then the new limits should apply automatically, with no changes needed to Gluon.
 
-## MLD proxy for routable multicast
+## MLD proxy for routable multicast (WIP)
 
 Currently MLD is filtered to and from the mesh. And batman-adv's translation table acts as a (hopefully) more efficient "one-way" proxy for it already.
 
@@ -26,7 +26,7 @@ $ brmldproxy -6 -b br-client -p bat0 -e local-port -E ff02::/ff0f:ffff:ffff:ffff
 
 Then only if a node has client with a multicast listener for a routable multicast address group then should this generate MLD traffic into the mesh. And it should be able to use MLDv2 over the mesh to a layer 3 multicast router, so with one compact MLDv2 report in a single packet which (in contrast to MLDv1 which uses one packet per group) contains all routable multicast groups from all clients on this node. No redundant report packets. (MLDv2 should also work even if br-client is still set to use MLDv1 for now.)
 
-## MLD to Multicast Routers Only option for batman-adv
+## MLD to Multicast Routers Only option for batman-adv (ToDo)
 
 tl;dr: Reduce MLD (proxy) overhead by adding an option to batman-adv to forward MLD to multicast routers only, instead of flooding MLD.
 
@@ -40,7 +40,7 @@ Background to RFC4541's recommended behaviour:
 
 Note that batman-adv does not need to (and currently does not) adhere to this rule from RFC4541 and instead floods MLD. This works fine because inside the batman-adv mesh routing layer there are no multicast listeners. Instead they are on bat0 or behind a bridge over bat0. In the latter case the bridge will take care of adhering to RFC4541 for us.
 
-## IPv6 multicast routers between communities, via ICVPN + DN42
+## IPv6 multicast routers between communities, via ICVPN + DN42 (ToDo)
 
 To make multicast more useful, it would be great to increase the chance to get a critical mass for it. The more hosts collaborate, the more likely and greater the benefits of multicasting will be.
 
@@ -65,7 +65,7 @@ Videostreaming via:
 
 * socat + ping6, for testing & debugging: https://dn42.dev/howto/IPv6-Multicast#creating-a-test-multicast-listener
 
-## Implement New Multicast Applications and Libraries
+## Implement New Multicast Applications and Libraries (ToDo)
 
 * A smartphone radio app? Where anyone can with ease start their own radio channel?
   * Studio side:
