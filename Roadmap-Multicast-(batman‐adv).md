@@ -111,3 +111,7 @@ To be able to receive any text messages or sensor data from LoRaWAN or a Bluetoo
 A Bluetooth mesh for instance has the concept of groups, which are text strings. Which could be mapped to individual IPv6 multicast addresses. And messages in a Bluetooth mesh are flooded to all nodes anyway, so a proxying Bluetooth->WiFi mesh node would not create more overhead for the Bluetooth side.
 
 (Also the other way, from Gluon -> LoRaWAN/Bluetooth Mesh? More tricky: How to avoid loops or to find best medium/path? Potential bandwidth issues for that direction? At least Bluetooth Mesh always floods any message, no path discovery to interested receivers. And Meshtastic, which meshes over LoRa, also floods.)
+
+## Improve ARP handling
+
+There are still quite some broadcasted ARP Requests, especially from the gateways. Verify that the following patchset for the batman-adv Distributed ARP Table helps: https://patchwork.open-mesh.org/project/b.a.t.m.a.n./cover/20190407112320.32021-1-linus.luessing@c0d3.blue/
