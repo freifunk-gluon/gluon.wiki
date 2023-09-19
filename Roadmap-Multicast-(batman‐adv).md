@@ -21,7 +21,7 @@ https://github.com/T-X/brmldproxy
 And should be started like:
 
 ```
-$ brmldproxy -6 -b br-client -p bat0 -e local-port -E ff02::/ff0f:ffff:ffff:ffff:ffff:ffff:ffff:ffff -E ff00::/ff0e:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+$ brmldproxy -6 -b br-client -p bat0 -e local-port -E ff05::2:1001 -E ff02::/ff0f:: -E ff00::/ff0e::
 ```
 
 Then only if a node has client with a multicast listener for a routable multicast address group then should this generate MLD traffic into the mesh. And it should be able to use MLDv2 over the mesh to a layer 3 multicast router, so with one compact MLDv2 report in a single packet which (in contrast to MLDv1 which uses one packet per group) contains all routable multicast groups from all clients on this node. No redundant report packets. (MLDv2 should also work even if br-client is still set to use MLDv1 for now.)
