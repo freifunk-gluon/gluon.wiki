@@ -1,4 +1,4 @@
-## Proceedings and Recordings
+## Proceedings
 
 * https://md.darmstadt.ccc.de/meetup-cccamp23
 
