@@ -747,7 +747,7 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-For the TP-LINK 3600/4300 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
+For the TP-LINK TL-WDR3600 / TL-WDR4300 / Archer C7 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
 
 #### Client network on LAN ports (reverse switch mode)
 
