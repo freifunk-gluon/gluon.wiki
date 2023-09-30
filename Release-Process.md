@@ -17,6 +17,7 @@ The target branch can be `master` for a major release, or a stable branch for mi
     - `git push`
 5. Create Pull Request against the target branch and make changes addressing issues mentioned
     - `$EDITOR docs/releases/v2018.1.2.rst`
+    - `$EDITOR docs/releases/index.rst`
     - `git commit --amend`
     - `git push --force`
 7. Update references to the latest version in
@@ -24,7 +25,6 @@ The target branch can be `master` for a major release, or a stable branch for mi
     - contrib/ci/minimal-site/site.conf
     - contrib/ci/olsr-site/site.conf
     - docs/conf.py
-    - docs/releases/index.rst
     - docs/site-example/site.conf
     - docs/user/getting_started.rst
 8. Verify & Commit
