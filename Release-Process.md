@@ -21,7 +21,10 @@ The target branch can be `master` for a major release, or a stable branch for mi
     - `git push --force`
 7. Update references to the latest version in
     - README.md
+    - contrib/ci/minimal-site/site.conf
+    - contrib/ci/olsr-site/site.conf
     - docs/conf.py
+    - docs/releases/index.rst
     - docs/site-example/site.conf
     - docs/user/getting_started.rst
 8. Verify & Commit
