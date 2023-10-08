@@ -130,9 +130,9 @@ lua -e 'print(require("platform_info").get_board_name())'
 
 ### Show installed gluon version
 ````shell
-# Gluon version (example: "v2017.1.5")
+# Gluon version (example: "v2023.1")
 cat /lib/gluon/gluon-version
-# Build version (example: "2016.1.5-stable-2016-06.05")
+# Build version (example: "2023.1.0-stable-2016-06.05")
 cat /lib/gluon/release
 ````
 
@@ -342,6 +342,14 @@ system.@system[0].hostname='newname'
 
 
 # Connectivity
+
+## Network Reconfiguration
+
+Starting with release 2022.1, the wired network configuration is rebuilt from `/etc/config/gluon` upon each `gluon-reconfigure`. Therefore the network configuration is overwritten at least with every firmware upgrade.
+
+Update-Safe configuration can be achieved using the roles API to attach `uplink`, `mesh` or `client` to ports - or add VLAN configurations.
+
+Note, that the role `uplink` enables access to the private WAN network on ports, but does not require to actually have `mesh_vpn` enabled (and does not interfer with such settings.
 
 ## Show switch infos like link status and negotiated speeds (swconfig)
 
@@ -696,6 +704,19 @@ uci commit network
 ````
 </details>
 
+#### create a Mesh VLAN on one port
+
+You can add mesh-on-lan in a given VLAN on one port (for example while the `lan` ports have the client role).
+Here, we are creating a new interface with tagged VLAN 8
+
+````shell
+uci set gluon.iface_lan_vlan8=interface
+uci set gluon.iface_lan_vlan8.name='eth0.8'
+uci add_list gluon.iface_lan_vlan8.role='mesh'
+uci commit gluon
+gluon-reconfigure
+reboot
+````
 
 #### switch to legacy mode (without VXLAN, Gluon >=2018.1)
 ````shell
@@ -706,6 +727,12 @@ uci commit network
 use "legacy='0'" to enable VXLAN based meshing
 
 ### Mesh on WAN and private WiFi simultaneously
+
+Nowadays, the `web-private-wifi` package allows an easy configuration through the UI of such configurations.
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
+
 _(tested & valid for Gluon 2014.4)_
 
 Simultaneous configuration of Mesh-on-WAN and a private WiFi network (bridged to your local network on the WAN port) is not usually possible - in Mesh-on-WAN mode B.A.T.M.A.N. consumes the WAN interface completely, no other traffic should use that interface anymore. A private WiFi would not have access to your LAN in this case.
@@ -753,10 +780,24 @@ reboot
 ````
 If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
 
+</details>
+
 ### switching WAN network to LAN ports 
 #### WAN at all LAN ports (switch mode)
 
 If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
+
+Using the roles API this can be achieved with:
+````shell
+uci del_list gluon.iface_lan.role='client'
+uci add_list gluon.iface_lan.role='uplink'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
 
 ````shell
 uci set network.client.ifname=local-port
@@ -768,9 +809,22 @@ uci commit network
 ````
 
 For the TP-LINK TL-WDR3600 / TL-WDR4300 / Archer C7 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
+</details>
 
-#### Client network on LAN ports (reverse switch mode)
+#### Client network on WAN ports (reverse switch mode)
 
+````shell
+uci del_list gluon.iface_wan.role='uplink'
+uci add_list gluon.iface_wan.role='client'
+uci del_list gluon.iface_lan.role='client'
+uci add_list gluon.iface_lan.role='uplink'
+uci commit gluon
+gluon-reconfigure
+/etc/init.d/network restart
+````
+
+<details>
+<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
 ````shell
 uci set network.client.ifname=eth0
 uci add_list network.client.ifname=local-port
@@ -779,6 +833,7 @@ uci set network.wan.ifname=eth1
 uci commit network
 /etc/init.d/network restart
 ````
+</details>
 
 # Wireless configuration
 
@@ -889,14 +944,17 @@ reboot
 
 # PoE passthrough
 
-### activate (Gluon >=2016.2.x) and above
+PoE passtrough can be set since Gluon >=2016.2.x
+
+### activate
+
 ````shell
 uci set system.gpio_switch_poe_passthrough.value=1
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
 
-### deactivate (Gluon >=2016.2.x) and above
+### deactivate
 ````shell
 uci set system.gpio_switch_poe_passthrough.value=0
 uci commit system
