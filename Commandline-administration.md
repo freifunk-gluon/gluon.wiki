@@ -77,6 +77,15 @@ reboot
 
 ## Install new firmware via commandline
 
+Nowadays, sysupgrade supports upgrading from a given URL and takes care of everything else
+
+````shell
+sysupgrade [FIRMWAREURL]
+````
+
+<details>
+  <summary>Manual Steps for Versions from before v2020.1</summary>
+
 ````shell
 cd /tmp/
 echo 3 > /proc/sys/vm/drop_caches
@@ -84,14 +93,17 @@ wget [FIRMWAREURL]
 echo 3 > /proc/sys/vm/drop_caches
 sysupgrade [NAMEOFFIRMWAREFILE]
 ````
+</details>
 
-As an alternative to wget you can push the firmware file from your client using scp
+As an alternative to wget you can push the firmware file from your client using `scp -O` into `/tmp`
 
 ## Add SSH public key
 
 ````shell
 cat ~/.ssh/your_public_rsa_key.pub | ssh root@$ROUTER_IP 'cat >> /etc/dropbear/authorized_keys'
 ````
+
+ed25519 keys are supported since v2022.1
 
 ## Show number of connected clients
 
@@ -231,12 +243,14 @@ If you want to make the changes permanent, you can add the line to `~/.profile`,
 ## Running command on WAN interface
 
 By default, commands you run on gluon use routing and DNS of the Freifunk mesh.
-You can run a command "on the WAN interface", using WAN routing and DNS, by wrapping it in `gluon-wan`:
+You can run a command "on the WAN interface", using the WAN DNS, by wrapping it in `gluon-wan`:
 
 ```shell
 gluon-wan nslookup heise.de
 gluon-wan ping 1.1.1.1
 ```
+
+`gluon-wan` only affects DNS. For regular traffic, IPv4 is always sent over the Uplink/WAN port, IPv6 always over mesh (except for destination addresses that are directly reachable via Uplink/WAN.
 
 # Node Information
 
