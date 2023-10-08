@@ -45,6 +45,12 @@ Your Gluon Release may have some custom scripts, which use temporary UCI state t
 uci changes
 ````
 
+If you are fine with the changes, you can commit them all at once with `uci commit` or just individual sections (e.g. gluon section) using:
+
+````shell
+uci commit gluon
+````
+
 # Common Tasks
 
 ## Reboot
@@ -351,7 +357,7 @@ Since Gluon v2019.1, mesh-vpn is configured independently of the used VPN softwa
 /etc/init.d/fastd stop
 uci set gluon.mesh_vpn.enabled=0
 /lib/gluon/mesh-vpn/update-config
-uci commit
+uci commit gluon
 ```
 
 <details>
@@ -509,7 +515,7 @@ uci set gluon.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
 uci set gluon.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
 uci set gluon.mesh_vpn.limit_enabled=1
 /lib/gluon/mesh-vpn/update-config
-uci commit
+uci commit gluon
 ```
 
 ### Set a static IPv4 for the WAN-Port
@@ -862,7 +868,7 @@ uci commit gluon-core
 ## activate Outdoor Mode
 ````shell
 uci set gluon.wireless.outdoor='1'
-uci commit
+uci commit gluon
 gluon-reconfigure
 reboot
 ````
