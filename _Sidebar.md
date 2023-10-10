@@ -18,6 +18,7 @@
   * [[Release-life-cycle]]
   * Protocols
     * [[Meetup-CCCamp]]
+    * [[Meeting 2023/05]]
     * [[Meeting 2023/04]]
     * [[Meeting 2023/03]]
     * [[Meeting 2023/02]]
