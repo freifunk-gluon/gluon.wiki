@@ -23,10 +23,13 @@ Please always note your name next to your topic
     - Are there any Advantages over fastd with null@l2tp?
         - not that the people present are aware
     - There were two quite significant issues with tunneldigger in v2023.1. Seems like nobody tests it?
+        - core features of Gluon should be kinda tested and maintained
     - Migration for existing installations might not be easy, idk?
     - But maybe at least mark it as deprecated in favour of fastd with null@l2tp?
-        - deprecate it with v2023.2 in docs+Release Notes
-        - move to community packages in v2024.1
+
+    => deprecate it with v2023.2 in docs+Release Notes and recomend fastd with null@l2tp as the stable alternative with IPv6 Support  
+    => remove it from the gluon core with v2024.1  
+    => community-packages, but that also needs someone willing to maintain it
 - [:bust_in_silhouette: tomh] The [Commandline-administration](https://github.com/freifunk-gluon/gluon/wiki/Commandline-administration) in our Wiki is in parts quite outdated
 - [:bust_in_silhouette: tomh] Gluon v2023.1.1 ([#3005](https://github.com/freifunk-gluon/gluon/pull/3005))
     - [:bust_in_silhouette: neocturne] will create an release
