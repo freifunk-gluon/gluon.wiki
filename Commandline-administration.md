@@ -960,6 +960,52 @@ uci set system.gpio_switch_poe_passthrough.value=0
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
+
+# Custom Update Safe Configuration
+
+Network configurations and changed files are overwritten with every sysupgrade, to keep configurations, one can use the following hacks.
+This is generally discouraged and a dedicated package should be used instead if possible for your modifications.
+
+## Regular Jobs
+
+To execute custom jobs regularly, you can add a micron.d job by adding a file to `/usr/lib/micron.d/yourfilename`.
+
+To echo the current date to a custom logger every morning at 01:05 add the following file content:
+```
+5 1 * * * logger -s -t "date_topic" -p 5 "The Time is `date`"
+```
+
+As micron.d is much smaller than openwrt [cron](https://openwrt.org/docs/guide-user/base-system/cron) it does not support custom aliases like `@reboot` or `@daily`
+
+## Execution on Boot
+
+To execute a script on boot, the content can be added to `/etc/rc.local`. This can be used to make sure additional packages are installed or change other configurations.
+
+You must be sure, that this is late enough, else, your config does not seem to work, as it is overwritten by the later init process.
+In fact, `/etc/rc.local` is executed in `/etc/rc.d/S95done` which is directly running before `S96led`.
+
+So to change the LED configuration, we need to be after S96led. We can do this by creating a new file:
+`/etc/rc.d/S97ledchange`
+
+### Disable LEDs on boot
+
+To disable all LEDs on boot, we can add the following content to `/etc/rc.d/S97ledoff`:
+
+```
+#!/bin/sh /etc/rc.common
+START=97
+
+for i in /sys/class/leds/*; do
+	echo 0 > "$i"/brightness
+done
+/etc/init.d/led stop
+logger -s -t "turnoff_led" -p 5 "leds turned off"
+```
+
+of course, don't forget to set the executable bit:
+
+`chmod +x /etc/rc.d/S97ledoff`
+
 # Device specific
 
 ## TP-Link CPE 210/510/...
