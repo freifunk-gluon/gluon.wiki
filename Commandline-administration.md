@@ -1013,11 +1013,11 @@ To add SNMP in a update-proof way, you can add adjust the
 Now add the following to `/etc/rc.local` to make sure that the snmp service exists and is installed:
 
 ```bash
-opkg update
-opkg install snmpd
-service restart snmpd
+sh -c "sleep 120 && opkg update && opkg install snmpd && service restart snmpd" &
 exit 0
 ```
+
+This does not only look like a dirty hack, but can be quite useful to reduce manual maintenance.
 
 # Device specific
 
