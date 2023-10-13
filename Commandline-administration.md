@@ -1006,6 +1006,19 @@ of course, don't forget to set the executable bit:
 
 `chmod +x /etc/rc.d/S97ledoff`
 
+## Install SNMP
+
+To add SNMP in a update-proof way, you can add adjust the 
+`/etc/config/snmpd` according to your expectations. This file is generally not touched during updates.
+Now add the following to `/etc/rc.local` to make sure that the snmp service exists and is installed:
+
+```bash
+opkg update
+opkg install snmpd
+service restart snmpd
+exit 0
+```
+
 # Device specific
 
 ## TP-Link CPE 210/510/...
