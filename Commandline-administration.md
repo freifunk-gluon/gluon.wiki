@@ -984,10 +984,10 @@ To execute a script on boot, the content can be added to `/etc/rc.local`. This c
 You must be sure, that this is late enough, else, your config does not seem to work, as it is overwritten by the later init process.
 In fact, `/etc/rc.local` is executed in `/etc/rc.d/S95done` which is directly running before `S96led`.
 
-So to change the LED configuration, we need to be after S96led. We can do this by creating a new file:
-`/etc/rc.d/S97ledchange`
-
 ### Disable LEDs on boot
+
+So to change the LED configuration, we should be after S96led. We can do this by creating a new file:
+`/etc/rc.d/S97ledchange`
 
 To disable all LEDs on boot, we can add the following content to `/etc/rc.d/S97ledoff`:
 
@@ -1006,6 +1006,17 @@ of course, don't forget to set the executable bit:
 
 `chmod +x /etc/rc.d/S97ledoff`
 
+### Update proof way
+
+while the above is quite neat, it is not update-safe if not part of a package.
+To turn the lights off in an update safe way, we can only use the `/etc/rc.local` file.
+
+We can let something run in a background with it using:
+
+`sh -c "sleep 10 && echo 0 > /sys/class/leds/white:status/brightness" &`
+
+This turns the led off in the background correctly and persists during sysupgrades
+
 ## Install SNMP
 
 To add SNMP in a update-proof way, you can add adjust the 
@@ -1013,7 +1024,7 @@ To add SNMP in a update-proof way, you can add adjust the
 Now add the following to `/etc/rc.local` to make sure that the snmp service exists and is installed:
 
 ```bash
-sh -c "sleep 120 && opkg update && opkg install snmpd && service restart snmpd" &
+sh -c "sleep 240 && opkg update && opkg install snmpd && service restart snmpd" &
 exit 0
 ```
 
