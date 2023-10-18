@@ -942,6 +942,23 @@ gluon-reconfigure
 reboot
 ````
 
+### set htmode
+
+to increase the bandwith in Outdoor Mode, one can set the htmode to something else than HT20.
+Tod do so first, find out possible htmodes using:
+
+`iwinfo client0 htmodelist` or `iwinfo client1 htmodelist`
+
+Then one can set the htmode for the respective radio.
+5GHz Wifi is not always radio1
+
+````shell
+uci set gluon.wireless.outdoor_radio1_htmode='VHT40'
+uci commit gluon
+gluon-reconfigure
+reboot
+````
+
 # PoE passthrough
 
 PoE passtrough can be set since Gluon >=2016.2.x
