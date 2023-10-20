@@ -3,22 +3,22 @@ Please copy the list into the pull request for the new device you would like to 
 ```
 - [ ] Must be flashable from vendor firmware
   - [ ] Web interface
-  - [ ] TFTP
+  - [X] TFTP
   - [ ] Other: <specify>
 - [ ] Must support upgrade mechanism
   - [ ] Must have working sysupgrade
     - [ ] Must keep/forget configuration (`sysupgrade [-n]`, `firstboot`)
-  - [ ] Gluon profile name matches autoupdater image name
+  - [X] Gluon profile name matches autoupdater image name
         (`lua -e 'print(require("platform_info").get_image_name())'`)
-- [ ] Reset/WPS/... button must return device into config mode
+- [X] Reset/WPS/... button must return device into config mode
 - [ ] Primary MAC address should match address on device label (or packaging)
       (https://gluon.readthedocs.io/en/latest/dev/hardware.html#hardware-support-in-packages)
   - When re-adding a device that was supported by an earlier version of Gluon, a
     factory reset must be performed before checking the primary MAC address, as
     the setting from the old version is not reset otherwise.
 - Wired network
-  - [ ] should support all network ports on the device
-  - [ ] must have correct port assignment (WAN/LAN)
+  - [X] should support all network ports on the device
+  - [X] must have correct port assignment (WAN/LAN)
     - if there are multiple ports but no WAN port:
       - the PoE input should be WAN, all other ports LAN
       - otherwise the first port should be declared as WAN, all other ports LAN
@@ -28,7 +28,7 @@ Please copy the list into the pull request for the new device you would like to 
   - [ ] AP+mesh mode must work in parallel on all radios
 - LED mapping
   - Power/system LED
-    - [ ] Lit while the device is on
+    - [X] Lit while the device is on
     - [ ] Should display config mode blink sequence 
           (https://gluon.readthedocs.io/en/latest/features/configmode.html)
   - Radio LEDs
