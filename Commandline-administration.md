@@ -949,6 +949,14 @@ Tod do so first, find out possible htmodes using:
 
 `iwinfo client0 htmodelist` or `iwinfo client1 htmodelist`
 
+while the number behind is the MHz of channel width
+
+```
+ HT - 802.11n
+VHT - 802.11ac
+ HE - 802.11ax
+```
+
 Then one can set the htmode for the respective radio.
 5GHz Wifi is not always radio1
 
