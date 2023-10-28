@@ -38,7 +38,7 @@
 - [site-ffrgb](https://github.com/ffrgb/site-ffrgb) (Regensburg)
 - [site-ffrn](https://github.com/Freifunk-Rhein-Neckar/site-ffrn) (Rhein-Neckar)
 - [site-ffruhr](https://github.com/ffruhr?utf8=✓&query=site) (Ruhrgebiet, Multi-Communities)
-- [site-ffs](https://github.com/freifunk-stuttgart/site-ffs) (Stuttgart)
+- [site-ffs](https://gitlab.freifunk-stuttgart.de/firmware/site-ffs) (Stuttgart)
 - [site-ffsaar](https://git.hacksaar.de/FreifunkSaar/gluon-site) (Saarland)
 - [site-fftr](https://github.com/freifunktrier/site-fftr) (Trier)
 - [site-ffue](https://github.com/FreifunkUE/site) (Uelzen, Multi-Communities) 
