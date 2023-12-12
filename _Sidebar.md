@@ -17,6 +17,7 @@
     * [[Multicast (batman-adv)|Roadmap-Multicast-(batman‐adv)]]
   * [[Release-life-cycle]]
   * Protocols
+    * [[Meeting 2023/06]]
     * [[Meeting 2023/05]]
     * [[Meetup-CCCamp]]
     * [[Meeting 2023/04]]
