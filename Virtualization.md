@@ -26,7 +26,7 @@ For UEFI boot, a UEFI firmware must be passed to qemu using the `-bios` argument
 - `/usr/share/OVMF/OVMF32_VARS_4M.fd` (`x86-generic`, Debian)
 - `/usr/share/edk2/ia32/OVMF_CODE.fd` (`x86-generic`, Arch Linux)
 
-Note: Only `x86-64` boot on Arch Linux has been tested with UEFI at the time of writing.
+*Note: Only `x86-64` boot on Arch Linux has been tested with UEFI at the time of writing.*
 
 ### ARM
 
@@ -39,7 +39,7 @@ The ArmSR targets always require a UEFI firmware to be passed via the `-bios` ar
 - `/usr/share/AAVMF/AAVMF32_CODE.fd` (`armsr-armv7`, Debian)
 - `/usr/share/edk2/arm/QEMU_CODE.fd` (`armsr-armv7`, Arch Linux)
 
-Note: Only boot on Arch Linux has been tested (for both ARMv7 and ARMv8) at the time of writing. Native virtualization using KVM has not been tested on ARM at the time of writing.
+*Note: Only boot on Arch Linux has been tested (for both ARMv7 and ARMv8) at the time of writing. Native virtualization using KVM has not been tested on ARM at the time of writing.*
 
 ### Examples
 
