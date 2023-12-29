@@ -8,6 +8,7 @@
   * [[Community Projects]]
   * [[Site Configurations]]
   * [[USB Support]]
+  * [[Image customization]]
 
 * Development
   * [[Device Integration]]
