@@ -1,4 +1,4 @@
-Starting with Gluon v2023.2 there is a new way to manage features and packages for new Releases.
+Starting with Gluon v2023.2 there is a new way to manage features and packages.
 
 The `image-customization.lua` file in your site. While this change might seem at first a bit annoying due to having to having to update the site this will make things better in the long run.
 
