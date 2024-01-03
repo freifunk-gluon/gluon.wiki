@@ -2,7 +2,7 @@ If you want to install a larger amount of Nodes you might want to build a specia
 
 This can be easily done by a few site changes.
 
-Some helpfull settings are:
+Some helpful settings are:
 
 ## Skip Setup Mode
 
@@ -10,6 +10,12 @@ Some helpfull settings are:
 setup_mode = {
 	skip = true,
 },
+```
+
+## Default Domain
+
+```
+default_domain = 'xy_not_your_default',
 ```
 
 ## Default Network Interface Roles
@@ -28,12 +34,6 @@ interfaces = {
 },	
 ```
 More Infos: https://gluon.readthedocs.io/en/latest/user/site.html#user-site-interfaces
-
-## Default Domain
-
-```
-default_domain = 'xy_not_your_default',
-```
 
 ## SSH Keys
 
