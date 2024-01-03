@@ -2,6 +2,7 @@
 
 * Usage
   * [[Commandline administration]]
+  * [[Preconfigured Images]]
 
 * Community
   * [[Community Packages]]
