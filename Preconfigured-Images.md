@@ -44,3 +44,13 @@ authorized_keys = {
 ```
 
 For this to work you need to add the `authorized-keys` feature.
+
+## VPN on
+
+Keep in mind with this that this will only enable the VPN functionality but won't register the node if that's required for your community.
+
+```
+mesh_vpn = {
+	enabled = true;
+}
+```
