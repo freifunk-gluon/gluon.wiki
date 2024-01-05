@@ -8,6 +8,7 @@ There are a few functions which are explained in the docs: https://gluon.readthe
 
 To make the migration easier and give you some ideas are here a few communities which already switched to this new mechanism:
 
+- FFAC: https://github.com/ffac/site/blob/v2023.2.x/image-customization.lua
 - FFDA: https://github.com/freifunk-darmstadt/site-ffda/blob/master/image-customization.lua
 - FFMUC: https://github.com/grische/site-ffm/blob/feature/image-customizations/image-customization.lua
 - FFRN: https://github.com/Freifunk-Rhein-Neckar/site-ffrn/blob/main/image-customization.lua
