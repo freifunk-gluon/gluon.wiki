@@ -13,6 +13,12 @@ Here, we want to compile a list of some packages that may be of use to others bu
 
 Please expand this list with your own package developments if you think they might be useful to others! But please only include packages that can be built with "vanilla" Gluon, no patched Gluon trees and no dependencies on those.
 
+## Main Community Packages Repository
+
+To reduce the amount of different used package versions out in the wild, a centralized community-packages repository has been established [and is found here](https://github.com/freifunk-gluon/community-packages/).
+
+This repository is generally better maintained and allows to work together on the same version, allowing for easier contributions.
+
 ## Community repositories
 While not every community has its own package repository and not every package in it is useful for other communities, if you are looking for a functionality that is not provided by Gluon core or the packages above, maybe you will find something in those repositories:
 
