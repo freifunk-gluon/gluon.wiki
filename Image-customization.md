@@ -10,6 +10,6 @@ To make the migration easier and give you some ideas are here a few communities 
 
 - FFAC: https://github.com/ffac/site/blob/v2023.2.x/image-customization.lua
 - FFDA: https://github.com/freifunk-darmstadt/site-ffda/blob/master/image-customization.lua
-- FFMUC: https://github.com/grische/site-ffm/blob/feature/image-customizations/image-customization.lua
+- FFMUC: https://github.com/freifunkMUC/site-ffm/blob/next/image-customization.lua
 - FFRN: https://github.com/Freifunk-Rhein-Neckar/site-ffrn/blob/main/image-customization.lua
 
