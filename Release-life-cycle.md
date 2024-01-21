@@ -39,7 +39,7 @@ stateDiagram-v2
     v2018.2.x --> v2019.1.x
     v2019.1.x --> v2020.1.x
     v2019.1.x --> v2021.1.x: shortest
-    note left of v2019.1.x: last BATMAN_COMPAT_VERSION 14 release
+    note left of v2019.1.x: last IBSS & batman-adv compat14 release
     note left of v2021.1.x: last 4/32 release
     v2020.1.x --> v2022.1.x: oldest
     note right of v2020.1.x: Upgrading ERX from before v2020.1.x might brick (#1937)
@@ -50,7 +50,7 @@ stateDiagram-v2
     note right of v2023.1.x: v2023.1.1 bricks FB7520/7530
     v2022.1.x --> v2023.2.x: oldest
     v2023.1.x --> v2023.2.x
-    note right of v2023.2.x: below v2022.1.x bricks x86-64\nLast release to support Tunneldigger and Babel
+    note right of v2023.2.x: Upgrading from before v2022.1.x bricks x86-64\nLast release to support Tunneldigger and Babel
     v2023.2.x --> [*]
 ```
 
