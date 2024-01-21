@@ -23,3 +23,43 @@ The support for a release usually ends some time after the next major release. E
 | v2022.1.x     | 22.03           | 2022-09-05   | 2023-08-10 |  |
 | v2023.1.x     | 22.03           | 2023-08-10   | 2024-03-31 | Last release to support updates from before v2022.1.x |
 | v2023.2.x     | 22.03           | 2024-01-05   | tbd | Last release to support Tunneldigger and Babel |
+
+## Migration paths diagram
+
+Legend:
+* oldest - the smallest version which can update to the next release
+* shortest - the highest version which is supported from this release
+
+```mermaid
+stateDiagram-v2
+    [*] --> v2016.2.x
+    v2016.2.x --> v2019.1.x: shortest
+    v2016.2.x --> v2018.2.x
+    v2018.2.x --> v2021.1.x: oldest
+    v2018.2.x --> v2019.1.x
+    v2019.1.x --> v2020.1.x
+    v2019.1.x --> v2021.1.x: shortest
+    note left of v2019.1.x: last BATMAN_COMPAT_VERSION 14 release
+    note left of v2021.1.x: last 4/32 release
+    v2020.1.x --> v2022.1.x: oldest
+    note right of v2020.1.x: Upgrading ERX from before v2020.1.x might brick (#1937)
+    v2021.1.x --> v2023.1.x: shortest
+    
+    v2021.1.x --> v2022.1.x
+    v2022.1.x --> v2023.1.x
+    note right of v2023.1.x: v2023.1.1 bricks FB7520/7530
+    v2022.1.x --> v2023.2.x: oldest
+    v2023.1.x --> v2023.2.x
+    note right of v2023.2.x: below v2022.1.x bricks x86-64\nLast release to support Tunneldigger and Babel
+    v2023.2.x --> [*]
+```
+
+### Migration issues and affected devices
+
+When migrating, one should be aware of the following issues and avoid/skip the exact versions for affected devices:
+
+* before v2020.1 [UBNT Edgerouter X/X-SFP might soft-brick](https://github.com/oszilloskop/UBNT_ERX_Gluon_Factory-Image/blob/master/ERX-Sysupgrade-Problem.md) - see [also the gluon issue](https://github.com/freifunk-gluon/gluon/issues/1937)
+* releases before v2021.1.2 are affected of CVE-2022-24884 and can be upgraded with signatures of all zero
+* v2021.1.1/v2021.1.2 [Joy-IT OR 750i can not upgrade](https://github.com/freifunk-gluon/gluon/issues/2839]
+* v2023.1.1 [soft-bricks FB7520/FB7530](https://github.com/freifunk-gluon/gluon/issues/3023)
+* v2022.1 up to v2023.1.2/v2023.2.1 (WDR4300 and WDR3600 hang occasionally at boot](https://github.com/freifunk-gluon/gluon/issues/2904)
