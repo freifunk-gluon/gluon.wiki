@@ -17,7 +17,6 @@ Notes from Last Meetup: [Meeting-2023-06](https://github.com/freifunk-gluon/gluo
 ## Topics
 Please always note your name next to your topic
 
-- [ :bust_in_silhouette: yourNameHere] This is an example topic
 - [ :bust_in_silhouette: tom], [ :bust_in_silhouette: neocturne] new version scheme?
     - Problems with the current version scheme:
         - The year may change during the release process
