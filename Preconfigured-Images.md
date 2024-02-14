@@ -45,7 +45,7 @@ authorized_keys = {
 
 For this to work you need to add the `authorized-keys` feature.
 
-Another option to manage ssh keys is the [ffda-ssh-manager](https://github.com/freifunk-gluon/community-packages/tree/master/ffda-ssh-manager). It all
+Another option to manage ssh keys is the [ffda-ssh-manager](https://github.com/freifunk-gluon/community-packages/tree/master/ffda-ssh-manager).
 
 
 ## VPN on
