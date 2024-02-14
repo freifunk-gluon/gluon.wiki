@@ -1,4 +1,4 @@
-If you want to install a larger amount of Nodes you might want to build a special image that doesn't use your usual settings for new nodes.
+If you want to install a larger amount of Nodes you might want to build a special image that doesn't use your usual settings.
 
 This can be easily done by a few site changes.
 
@@ -43,7 +43,8 @@ authorized_keys = {
 },
 ```
 
-For this to work you need to add the `authorized-keys` feature.
+For this to work you need to add the `authorized-keys` feature. Another option to manage ssh keys is the [ffda-ssh-manager](https://github.com/freifunk-gluon/community-packages/tree/master/ffda-ssh-manager). It all
+
 
 ## VPN on
 
