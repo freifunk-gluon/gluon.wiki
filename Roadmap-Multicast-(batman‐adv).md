@@ -1,6 +1,6 @@
 # Roadmap Multicast (batman-adv)
 
-## batman-adv multicast packet type (WIP)
+## ~~batman-adv multicast packet type~~ DONE
 
 The current listener limit in Gluon with batman-adv is 16 (with a few exceptions that are currently unlimited: https://github.com/freifunk-gluon/gluon/tree/master/package/gluon-ebtables-filter-multicast/luasrc/lib/gluon/ebtables).
 
@@ -11,6 +11,10 @@ https://patchwork.open-mesh.org/project/b.a.t.m.a.n./cover/20230907010910.22427-
 After it was merged and Gluon's batman-adv version updated accordingly then the new limits should apply automatically, with no changes needed to Gluon.
 
 ## MLD proxy for routable multicast (WIP)
+
+Status:
+* implemented + tested at FFHL
+* needs review / merging upstream
 
 Currently MLD is filtered to and from the mesh. And batman-adv's translation table acts as a (hopefully) more efficient "one-way" proxy for it already.
 
@@ -26,7 +30,12 @@ $ brmldproxy -6 -b br-client -p bat0 -e local-port -E ff05::2:1001 -E ff02::/ff0
 
 Then only if a node has client with a multicast listener for a routable multicast address group then should this generate MLD traffic into the mesh. And it should be able to use MLDv2 over the mesh to a layer 3 multicast router, so with one compact MLDv2 report in a single packet which (in contrast to MLDv1 which uses one packet per group) contains all routable multicast groups from all clients on this node. No redundant report packets. (MLDv2 should also work even if br-client is still set to use MLDv1 for now.)
 
-## MLD to Multicast Routers Only option for batman-adv (ToDo)
+## MLD to Multicast Routers Only option for batman-adv (WIP)
+
+Status:
+* option implemented, seems to work at FFHL
+* needs to be submitted upstream
+* needs a bit documentation (in the batman-adv Wiki?) before submission
 
 tl;dr: Reduce MLD (proxy) overhead by adding an option to batman-adv to forward MLD to multicast routers only, instead of flooding MLD.
 
@@ -50,7 +59,50 @@ There currently exist two implementations for IPv6 multicast routers:
 
 * [pim6sd](https://github.com/troglobit/pim6sd) -> an old-ish implementation, but seems to work?
   -> example configuration: https://dn42.dev/howto/IPv6-Multicast
-* [lcroute](https://codeberg.org/librecast/lcroute) -> a new implementation
+* [lcroute](https://codeberg.org/librecast/lcroute) -> a new implementation -> incomplete! not an option yet?
+
+## Multicast Application Enhancements
+
+Basically the following with gstreamer works great!
+
+Transmitter:
+
+```
+$ while true; do gst-launch-1.0 -v rtpbin name=rtp fec-encoders='fec,0="raptorqenc\ mtu=400\ repair-packets=15\ repair-window=500\ symbol-size=192";' pulsesrc ! audio/x-raw,channels=2 ! audioconvert ! audioresample ! opusenc ! queue ! rtpopuspay ! rtp.send_rtp_sink_0 rtp.send_rtp_src_0 ! udpsink host=ff15::2342:1337 port=5000 rtp.send_fec_src_0_0 ! udpsink host=ff15::2342:1337 port=5002 async=false; sleep 1; done
+```
+
+Receiver:
+
+```
+while true; do gst-launch-1.0 rtpbin latency=3000 fec-decoders='fec,0="raptorqdec";' name=rtp udpsrc address=ff15::2342:1337 port=5002 caps="application/x-rtp, payload=96, raptor-scheme-id=(string)6, repair-window=(string)500, t=(string)192" ! rtp.recv_fec_sink_0_0 udpsrc address=ff15::2342:1337 port=5000 caps="application/x-rtp, media=audio, clock-rate=48000, encoding-name=OPUS, payload=96" ! queue ! rtp.recv_rtp_sink_0 rtp. ! decodebin ! audioconvert ! queue ! autoaudiosink; sleep 1; done
+```
+
+Also VLC (Git master, not 3.0.x...) can receive the gstreamer stream fine like this:
+
+```
+$ cat /tmp/description.sdp
+v=0
+o=jdoe 2890844526 2890842807 IN IP6 2001:67c:2d50:0:be24:11ff:fe5e:d24f
+s=FREIRAUMDISKO
+i=A community managed Radio stream (via MPD), tracks from Jamendo.com
+e=tux@c0d3.blue (T_X)
+c=IN IP6 ff7e:240:2001:67c:2d50:0:545f:5800
+t=0 0
+a=recvonly
+m=audio 5000 RTP/AVP 96
+a=rtpmap:96 opus/48000/2
+a=fmtp:96 stereo=1; sprop-stereo=1
+$ ./vlc --version
+...
+VLC version 4.0.0-dev Otto Chriek (4.0.0-dev-27807-g678d0466d0d6)
+...
+$ ./vlc /tmp/description.sdp
+```
+
+TODOs:
+* add SAP ([RFC2974](https://www.rfc-editor.org/rfc/rfc2974)) support to gstreamer
+* add RaptorQ support to VLC
+* document freifraumdisko and other streams/radio setups
 
 ## Install Multicast Applications
 
