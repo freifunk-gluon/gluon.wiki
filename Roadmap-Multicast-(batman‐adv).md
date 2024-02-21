@@ -15,6 +15,7 @@ After it was merged and Gluon's batman-adv version updated accordingly then the 
 Status:
 * implemented + tested at FFHL
 * needs review / merging upstream
+* see https://github.com/T-X/gluon-batman-adv-next/
 
 Currently MLD is filtered to and from the mesh. And batman-adv's translation table acts as a (hopefully) more efficient "one-way" proxy for it already.
 
@@ -36,6 +37,7 @@ Status:
 * option implemented, seems to work at FFHL
 * needs to be submitted upstream
 * needs a bit documentation (in the batman-adv Wiki?) before submission
+* see https://github.com/T-X/gluon-batman-adv-next/
 
 tl;dr: Reduce MLD (proxy) overhead by adding an option to batman-adv to forward MLD to multicast routers only, instead of flooding MLD.
 
