@@ -22,7 +22,7 @@
 - [site-ffka](https://gitlab.karlsruhe.freifunk.net/firmware/site/) (Karlsruhe)
 - [site-ffki](https://gitlab.toppoint.de/ffki/ffki-site) (Kiel)
 - [site-ffl](https://github.com/freifunk-leipzig/freifunk-gluon-leipzig) (Leipzig)
-- [site-fflev](https://github.com/fflev/site)
+- [site-fflev](https://github.com/fflev/site) (Leverkusen)
 - [site-fflg](https://github.com/kartenkarsten/site-fflg) (Lüneburg)
 - [site-fflz](https://github.com/freifunk-lausitz/site-fflz) (Lausitz)
 - [site-ffm](https://github.com/freifunkMUC/site-ffm) (München)
