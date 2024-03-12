@@ -34,6 +34,7 @@
 - [site-ffmwu](https://github.com/freifunk-mwu/site-ffmwu) (Mainz, Wiesbaden & Umgebung)
 - [site-ffmyk](https://github.com/FreifunkMYK/site-ffmyk) (Mayen-Koblenz)
 - [site-ffndh](https://github.com/freifunk-nordheide/ffnordheide/tree/ffnh-lede/ffndh-site) (Nordheide)
+- [ffnh-site](https://gitlab.com/freifunk-nordhessen/ffnh-site) (Nordhessen)
 - [site-ffniers](https://github.com/ffruhr/site-ffniers) (Niersufer)
 - [site-ffnw](https://git.nordwest.freifunk.net/ffnw-firmware/siteconf/tree/master) (Nordwest)
 - [site-ffrgb](https://github.com/ffrgb/site-ffrgb) (Regensburg)
