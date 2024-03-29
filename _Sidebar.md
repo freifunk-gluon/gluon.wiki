@@ -12,7 +12,7 @@
   * [[Image customization]]
   * [[Multicast (batman-adv)]]
     * [[Multicast Applications]]
-    * [[Multicast Routing]]
+    * [[Multicast Routing (layer 3)]]
 
 * Development
   * [[Device Integration]]
