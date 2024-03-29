@@ -10,6 +10,9 @@
   * [[Site Configurations]]
   * [[USB Support]]
   * [[Image customization]]
+  * [[Multicast (batman-adv)]]
+    * [[Multicast Applications]]
+    * [[Multicast Routing]]
 
 * Development
   * [[Device Integration]]
