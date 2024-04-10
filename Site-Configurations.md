@@ -38,6 +38,7 @@
 - [ffnh-site](https://gitlab.com/freifunk-nordhessen/ffnh-site) (Nordhessen)
 - [site-ffniers](https://github.com/ffruhr/site-ffniers) (Niersufer)
 - [site-ffnw](https://git.nordwest.freifunk.net/ffnw-firmware/siteconf/tree/master) (Nordwest)
+- [site-ffp](https://github.com/Freifunk-Potsdam/site-ffp) (Potsdam)
 - [site-ffpi](https://github.com/freifunk-pinneberg/firmware) (Pinneberg)
 - [site-ffrgb](https://github.com/ffrgb/site-ffrgb) (Regensburg)
 - [site-ffrn](https://github.com/Freifunk-Rhein-Neckar/site-ffrn) (Rhein-Neckar)
