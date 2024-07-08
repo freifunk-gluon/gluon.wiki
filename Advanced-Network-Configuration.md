@@ -23,7 +23,7 @@ What you want is either a device with DSA or only physical PHYs.
 
 ### Configure LAN1 as WAN on the AVM 7530
 
-```
+```bash
 # unconfigure all roles for the LAN Ports
 uci delete gluon.iface_single.role
 
