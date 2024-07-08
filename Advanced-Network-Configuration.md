@@ -23,6 +23,27 @@ What you want is either a device with DSA or only physical PHYs.
 
 For the time beeing roles of configured Network Interfaces can be changed via the web interface in the setup mode. Hoewer it's not possible to delete or create interfaces via the config mode. This has to be done via the console.
 
+There are diffrent default interfaces:
+
+On single Port devices:
+
+**gluon.iface_single** with the name option `/single`
+
+On devices with multiple Ports:
+
+**gluon.iface_wan** with the name option `/wan`  
+**gluon.iface_lan** with the name option `/lan`
+
+Those sections have to remain. They will be recreated by `gluon-reconfigure` if you delete them.
+
+To unconfigure them just delete all roles from them:
+
+```bash
+uci delete gluon.iface_single.role # or
+uci delete gluon.iface_wan.role    # or
+uci delete gluon.iface_lan.role
+```
+
 
 ### Configure LAN1 as WAN on the AVM FRITZ!Box 7530/7520
 
