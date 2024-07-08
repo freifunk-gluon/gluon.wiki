@@ -21,6 +21,9 @@ What you want is either a device with DSA or only physical PHYs.
 
 ## Configure DSA Interfaces
 
+For the time beeing roles of configured Network Interfaces can be changed via the web interface in the setup mode. Hoewer it's not possible to delete or create interfaces via the config mode. This has to be done via the console.
+
+
 ### Configure LAN1 as WAN on the AVM FRITZ!Box 7530/7520
 
 The 7530/7520 is part of the ipq40xx-generic target. This target has been migrated from swconfig to DSA with Gluon v2023.2 (OpenWrt 23.05). This means all four lan ports can now be configured with independent roles.  
