@@ -3,7 +3,7 @@
 * Usage
   * [[Commandline administration]]
   * [[Preconfigured Images]]
-  * [[Advanced-Network-Configuration]]
+  * [[Advanced Network Configuration]]
 
 * Community
   * [[Community Packages]]
