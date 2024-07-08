@@ -21,3 +21,31 @@ What you want is either a device with DSA or only physical PHYs.
 
 ## Configure DSA Interfaces
 
+### Configure LAN1 as WAN on the AVM 7530
+
+```
+# unconfigure all roles for the LAN Ports
+uci delete gluon.iface_single.role
+
+# add section for lan1 as with the uplink role
+uci set gluon.iface_lan1=interface
+uci set gluon.iface_lan1.name="lan1"
+uci add_list gluon.iface_lan1.role="uplink"
+
+# add sections for lan2, lan3, lan4 with the client role
+uci set gluon.iface_lan2=interface
+uci set gluon.iface_lan2.name="lan2"
+uci add_list gluon.iface_lan2.role="client"
+
+uci set gluon.iface_lan3=interface
+uci set gluon.iface_lan3.name="lan3"
+uci add_list gluon.iface_lan3.role="client"
+
+uci set gluon.iface_lan4=interface
+uci set gluon.iface_lan4.name="lan4"
+uci add_list gluon.iface_lan4.role="client"
+
+# generate new network config and apply it by rebooting
+gluon-reconfigure
+reboot
+```
