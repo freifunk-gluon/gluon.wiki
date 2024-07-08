@@ -24,7 +24,7 @@ What you want is either a device with DSA or only physical PHYs.
 ### Configure LAN1 as WAN on the AVM 7530
 
 ```bash
-# unconfigure all roles for the LAN Ports
+# unconfigure all roles for the LAN Ports, those would interfere with the new sections 
 uci delete gluon.iface_single.role
 
 # add section for lan1 as with the uplink role
