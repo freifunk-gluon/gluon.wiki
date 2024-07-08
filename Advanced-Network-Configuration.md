@@ -15,7 +15,7 @@ You can see the type your device uses by calling `gluon-info` and looking for th
 **swconfig**: Old way of doing switch configuration. No option to permanently alter the default port config. Port roles can be switched.  
 **none**: No managable switch chip. Can mean that there is an unmanaged switch or all network ports have their own phy (seperate network cards).
 
-Caveat: Gluon v2023.2.3 and below report `none` instead of `swconfig` (see [#3309](https://github.com/freifunk-gluon/gluon/pull/3309).
+Caveat: Gluon v2023.2.3 and below report `none` instead of `swconfig` (see [#3309](https://github.com/freifunk-gluon/gluon/pull/3309)).
 
 What you want is either a device with DSA or only physical PHYs.
 
