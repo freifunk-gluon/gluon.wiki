@@ -23,8 +23,10 @@ What you want is either a device with DSA or only physical PHYs.
 
 ### Configure LAN1 as WAN on the AVM FRITZ!Box 7530/7520
 
-The 7530/7520 is part of the ipq40xx-generic target. This target has been migrated from swconfig to DSA with Gluon v2023.2 (OpenWrt 23.05). This means all four lan ports can now be configured with independent roles. Hoewer the default is and will stay that all ports are bridged LAN Ports by default.  
-It is hoewer possible to override this behaviour manually:
+The 7530/7520 is part of the ipq40xx-generic target. This target has been migrated from swconfig to DSA with Gluon v2023.2 (OpenWrt 23.05). This means all four lan ports can now be configured with independent roles.  
+Hoewer the default is and will stay that all ports are bridged LAN Ports by default.
+
+It is hoewer possible to override the default port configuration:
 
 ```bash
 # unconfigure all roles for the LAN Ports, those would interfere with the new sections 
