@@ -44,6 +44,13 @@ uci delete gluon.iface_wan.role    # or
 uci delete gluon.iface_lan.role
 ```
 
+You can figure out the interface names by looking at the output of the `ip l` command. 
+
+Network cards usually appear as `eth0`, `eth1`, ...
+
+DSA Ports are in the form `lan1@eth0` `lan2@eth0` or on some other device it might be `wan@switch`, ... the latter part is common and the front differs. The labels are based on the print on the device.
+
+For the config you have to use the part before the `@`.
 
 ### Configure LAN1 as WAN on the AVM FRITZ!Box 7530/7520
 
