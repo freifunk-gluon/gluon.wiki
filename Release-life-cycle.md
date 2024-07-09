@@ -47,7 +47,7 @@ stateDiagram-v2
     
     v2021.1.x --> v2022.1.x
     v2022.1.x --> v2023.1.x
-    note right of v2023.1.x: v2023.1.1 bricks FB7520/7530
+    note right of v2023.1.x: v2023.1.1 bricks FB7520/7530.\nv2023.1.2 fixes FB7520/7530.
     v2022.1.x --> v2023.2.x: oldest
     v2023.1.x --> v2023.2.x
     note right of v2023.2.x: Upgrading from before v2022.1.x bricks x86-64\nLast release to support Tunneldigger and Babel
