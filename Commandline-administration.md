@@ -75,6 +75,20 @@ reboot
 
 </details>
 
+## Leaving config mode from CLI
+
+Similar to entering the config mode, one can leave the setup mode.
+This is useful after setting some settings on the CLI or by just using the default configuration.
+The required commands for this are:
+
+```shell
+uci set gluon-setup-mode.@setup_mode[0].enabled='1'
+uci set gluon-setup-mode.@setup_mode[0].configured='1'
+uci commit gluon-setup-mode
+gluon-reconfigure
+reboot
+```
+
 ## Install new firmware via commandline
 
 Nowadays, sysupgrade supports upgrading from a given URL and takes care of everything else
