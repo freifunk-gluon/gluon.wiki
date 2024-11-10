@@ -82,7 +82,7 @@ This is useful after setting some settings on the CLI or by just using the defau
 The required commands for this are:
 
 ```shell
-uci set gluon-setup-mode.@setup_mode[0].enabled='1'
+uci set gluon-setup-mode.@setup_mode[0].enabled='0'
 uci set gluon-setup-mode.@setup_mode[0].configured='1'
 uci commit gluon-setup-mode
 gluon-reconfigure
