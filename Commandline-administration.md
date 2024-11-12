@@ -740,6 +740,36 @@ uci commit network
 ````
 use "legacy='0'" to enable VXLAN based meshing
 
+### configure private WiFi from CLI
+
+Configuring a private wifi is best possible using `web-private-wifi`.
+Still doing this through CLI is sometimes needed.
+
+Given a radio name `radio0`, this is given as:
+
+````shell
+RID=0
+SSID="privateWLANname"
+KEY="yoursecret1337password"
+uci set wireless.wan_radio$RID=wifi-iface
+uci set wireless.wan_radio$RID.device=radio$RID
+uci set wireless.wan_radio$RID.network=wan
+uci set wireless.wan_radio$RID.mode=ap
+uci set wireless.wan_radio$RID.encryption=psk2
+uci set wireless.wan_radio$RID.ssid="$SSID"
+uci set wireless.wan_radio$RID.key="$KEY"
+uci set wireless.wan_radio$RID.disabled=0
+uci set wireless.wan_radio$RID.macaddr="$($(echo "lua -e print(require('gluon.util').generate_mac(3+4*$RID))"))"
+uci commit wireless
+```
+
+now you can add the next wifi `RID=1` for 5GHz and run the above commands again.
+Finally restart the wifi network:
+
+```
+wifi
+```
+
 ### Mesh on WAN and private WiFi simultaneously
 
 Nowadays, the `web-private-wifi` package allows an easy configuration through the UI of such configurations.
