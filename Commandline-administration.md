@@ -747,7 +747,7 @@ Still doing this through CLI is sometimes needed.
 
 Given a radio name `radio0`, this is given as:
 
-````shell
+```shell
 RID=0
 SSID="privateWLANname"
 KEY="yoursecret1337password"
