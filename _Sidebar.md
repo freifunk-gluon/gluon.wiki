@@ -23,6 +23,7 @@
     * [[Multicast (batman-adv)|Roadmap-Multicast-(batman‐adv)]]
   * [[Release-life-cycle]]
   * Protocols
+    * [[Meeting 2024/06]]
     * [[Meeting 2024/05]]
     * [[Meeting 2024/03]]
     * [[Meeting 2024/02]]
