@@ -22,9 +22,9 @@ Use `qemu-system-x86_64 -machine q35` for `x86-64` and `qemu-system-i386 -machin
 For UEFI boot, a UEFI firmware must be passed to qemu using the `-bios` argument. Matching firmwares can be found in the `ovmf` and `ovmf-ia32` packages on Debian and in the `edk2-ovmf` package on Arch Linux. They will be installed under the following paths:
 
 - `/usr/share/OVMF/OVMF_CODE.fd` (`x86-64`, Debian)
-- `/usr/share/edk2/x64/OVMF_CODE.fd` (`x86-64`, Arch Linux)
+- `/usr/share/edk2/x64/OVMF.4m.fd` (`x86-64`, Arch Linux)
 - `/usr/share/OVMF/OVMF32_VARS_4M.fd` (`x86-generic`, Debian)
-- `/usr/share/edk2/ia32/OVMF_CODE.fd` (`x86-generic`, Arch Linux)
+- `/usr/share/edk2/ia32/OVMF.4m.fd` (`x86-generic`, Arch Linux)
 
 *Note: Only `x86-64` boot on Arch Linux has been tested with UEFI at the time of writing.*
 
