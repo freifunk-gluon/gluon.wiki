@@ -43,8 +43,9 @@ stateDiagram-v2
     note left of v2021.1.x: last 4/32 release
     v2020.1.x --> v2022.1.x: oldest
     note right of v2020.1.x: Upgrading ERX from before v2020.1.x might brick (#1937)
-    v2021.1.x --> v2023.1.x: shortest
-    
+    v2021.1.x --> v2023.1.x: shortest/oldest
+
+    v2020.1.x --> v2021.1.x
     v2021.1.x --> v2022.1.x
     v2022.1.x --> v2023.1.x
     note right of v2023.1.x: v2023.1.1 bricks FB7520/7530.\nv2023.1.2 fixes FB7520/7530.
