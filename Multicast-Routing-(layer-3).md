@@ -53,7 +53,7 @@ Name=ff_hl_v_mc_link
 
 ## Babel
 
-Babel will take care of learning unicast addresses from neighbors and neighbors' neighbors on ff_hl_v_mc_link.
+Babel will take care of learning unicast addresses from neighbors and neighbors' neighbors on ff_hl_v_mc_link. PIM relies on previously established unicast routing table. Without Babel in this case PIM would (try to) route multicast packets via its IPv6 default route over eth0 and the Gluon mesh node. Instead of using the direct link through the ff_hl_v_mc_link interface.
 
 /etc/default/babeld:
 
