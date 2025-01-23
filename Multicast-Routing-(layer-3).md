@@ -7,7 +7,9 @@ One way to address this issue could be to make sure multicast packets in one Fre
 
 # Configuration
 
-## systemd-networkd
+## pim6sd container
+
+### systemd-networkd
 
 /etc/systemd/network/20-eth0-pim-router-id.network:
 
@@ -51,7 +53,7 @@ Multicast=true
 Name=ff_hl_v_mc_link
 ```
 
-## Babel
+### Babel
 
 Babel will take care of learning unicast addresses from neighbors and neighbors' neighbors on ff_hl_v_mc_link. PIM relies on previously established unicast routing table. Without Babel in this case PIM would (try to) route multicast packets via its IPv6 default route over eth0 and the Gluon mesh node. Instead of using the direct link through the ff_hl_v_mc_link interface.
 
@@ -93,7 +95,7 @@ cand_rp pim-router-id;
 group_prefix ff7e:240:2001:67c:2d50::/96;
 ```
 
-## mrdisc
+### mrdisc
 
 Announce our own multicast router to upstream / our Gluon node via MRD (Multicast Router Discovery, [RFC4286](https://datatracker.ietf.org/doc/html/rfc4286)). batman-adv will detect this and will then route all routeable IPv6 multicast packets to this node. With the [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) package a Gluon node will also enable its MLD querier (candidate), so that this host and its pim6sd daemon will be able to learn about multicast listeners/receivers from their (proxied) MLD reports in response to an MLD query.
 
