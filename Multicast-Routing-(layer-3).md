@@ -11,11 +11,11 @@ One way to address this issue could be to make sure multicast packets in one Fre
 
 ## Gluon
 
-A standard Gluon. All nodes in the network need at least Gluon v2021.1, to have the batman-adv multicast optimizations enabled. Nodes with multicast listeners wanting to receive routed multicast packets need at least Gluon v... Nodes with a multicast router (like what this page focuses on) need at least Gluon v2023.2.
+A standard Gluon. All nodes in the network need at least Gluon v2021.1, to have the batman-adv multicast optimizations enabled. Nodes with multicast listeners wanting to receive routed multicast packets need at least Gluon v2021.1(check). Nodes with a multicast sender wanting to have their packets routed need at least Gluon v2022.1 (for batman-adv v2019.3). Nodes with a multicast router (like what this page focuses on) need at least Gluon v2023.2.
 
 It is also recommended to have all nodes at least on batman-adv v2024.0, to be able to make use of the new batman-adv multicast packet type (either through the upcoming Gluon / OpenWrt 24.10 release, or through the [gluon-batman-adv-next](https://github.com/T-X/gluon-batman-adv-next/) package feed, which also works for the deprecated 4/32MB devices.
 
-It is also recommended to have [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) installed on all nodes that with multicast listeners wanting to receive routed multicast packets and nodes with a multicast router.
+It is also highly recommended to have [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) installed on all nodes that have multicast listeners wanting to receive routed multicast packets and nodes that have a multicast router. Alternatively, but not very recommended, especially with larger broadcast domains, nodes with such multicast listeners and multicast routers would need to have [filter_membership_reports=true in their site.conf](https://gluon.readthedocs.io/en/latest/user/site.html#configuration).
 
 ### Gluon Multicast Version History
 
