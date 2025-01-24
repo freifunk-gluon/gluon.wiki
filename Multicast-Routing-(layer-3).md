@@ -24,19 +24,21 @@ Milestones:
 * [0]: Gluon v2021.1: batman-adv multicast snooping reenabled
   * https://gluon.readthedocs.io/en/latest/releases/v2021.1.html#multicast-optimizations-batman-adv
 * [1]: batman-adv v2019.2: Multicast-to-multi-unicast
-* [2]: batman-adv v2021.2: Full MRD support
-* [3]: Linux 5.14: Full MRD support
-* [4]: batman-adv v2024.0: batman-adv mcast packet type
+* [2]: batman-adv v2019.3: Preliminary routable IPv6 multicast address support
+* [3]: batman-adv v2021.2: Full MRD support
+* [4]: Linux 5.14: Full MRD support
+* [5]: batman-adv v2024.0: batman-adv mcast packet type
 
 | Gluon         | OpenWrt       | Linux   | batman-adv  |
 | ------------- | ------------- | ------- | ----------- |
 | 2021.1[0]     | 19.07         | 4.14    | v2019.2[1]  |
+|               |               |         | v2019.3[2]  |
 | -             | 21.02         | 5.4     | v2021.1     |
-|               |               |         | v2021.2[2]  |
+|               |               |         | v2021.2[3]  |
 | 2022.1        | 22.03         | 5.10    | v2022.0     |
-|               |               | 5.14[3] | v2019.2     |
+|               |               | 5.14[4] |             |
 | 2023.2        | 23.05         | 5.15    | v2023.1     |
-|               |               |         | v2024.0[4]  |
+|               |               |         | v2024.0[5]  |
 | main          | 24.10         | 6.6     | v2024.3     |
 
 ## pim6sd container
