@@ -19,6 +19,8 @@ It is also highly recommended to have [gluon-mesh-batman-adv-brmldproxy](https:/
 
 ### Gluon Multicast Version History
 
+_Mainly for my own reference, to justify the version requirements outlined in the previous paragraph._
+
 Milestones:
 
 * [0]: Gluon v2021.1: batman-adv multicast snooping reenabled
