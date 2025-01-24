@@ -7,6 +7,8 @@ One way to address this issue could be to make sure multicast packets in one Fre
 ![pim-gluon-setup](https://github.com/freifunk-gluon/gluon/assets/350145/b4e93ed0-cd3a-42c1-b44a-2cbece649b01)
 [pim-gluon-setup.svg](https://github.com/freifunk-gluon/gluon/assets/350145/6b263f6a-c4bf-4360-ac52-07ceeb9d4c7e)
 
+In this test case "Server @FFHL" and "Server @FFV" are actually both on the same physical server at FFHL. And the link between the pim6sd containers is then a veth pair installled via Proxmox. But the link between these containers can be a VPN tunnel interface instead, too.
+
 # Configuration
 
 ## Gluon
