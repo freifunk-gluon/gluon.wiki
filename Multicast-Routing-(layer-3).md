@@ -1,3 +1,5 @@
+# Overview
+
 Multicast applications are often not that interesting with only a few listeners. The strength of multicast over unicast unfolds the more multicast listeners participate. On the other hand multicast applications are still niche, leading to a chicken and egg problem.
 
 One way to address this issue could be to make sure multicast packets in one Freifunk Gluon domain can reach any other domain or even other Freifunk community. A protocol which can achieve this is PIM, Protocol Independent Multicast. The following describes the setup of how this was achieved in a test between Freifunk Lübeck (currently uses a 200 nodes single domain setup) and a domain at Freifunk Vogtland via [pim6sd](https://github.com/troglobit/pim6sd/).
@@ -6,6 +8,34 @@ One way to address this issue could be to make sure multicast packets in one Fre
 [pim-gluon-setup.svg](https://github.com/freifunk-gluon/gluon/assets/350145/6b263f6a-c4bf-4360-ac52-07ceeb9d4c7e)
 
 # Configuration
+
+## Gluon
+
+A standard Gluon, with [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995). All nodes in the network need at least Gluon v2021.1, to have the batman-adv multicast optimizations enabled. Nodes with multicast listeners wanting to receive routed multicast packets need at least Gluon v... Nodes with a multicast router (like what this page focuses on) need at least Gluon v2023.2.
+
+It is also recommended to have all nodes at least on batman-adv v2024.0, to be able to make use of the new batman-adv multicast packet type (either through the upcoming Gluon / OpenWrt 24.10 release, or through the [gluon-batman-adv-next](https://github.com/T-X/gluon-batman-adv-next/) package feed, which also works for the deprecated 4/32MB devices.
+
+### Gluon Multicast Version History
+
+Milestones:
+
+* [0]: Gluon v2021.1: batman-adv multicast snooping reenabled
+  * https://gluon.readthedocs.io/en/latest/releases/v2021.1.html#multicast-optimizations-batman-adv
+* [1]: batman-adv v2019.2: Multicast-to-multi-unicast
+* [2]: batman-adv v2021.2: Full MRD support
+* [3]: Linux 5.14: Full MRD support
+* [4]: batman-adv v2024.0: batman-adv mcast packet type
+
+| Gluon         | OpenWrt       | Linux   | batman-adv  |
+| ------------- | ------------- | ------- | ----------- |
+| 2021.1[0]     | 19.07         | 4.14    | v2019.2[1]  |
+| -             | 21.02         | 5.4     | v2021.1     |
+|               |               |         | v2021.2[2]  |
+| 2022.1        | 22.03         | 5.10    | v2022.0     |
+|               |               | 5.14[3] | v2019.2     |
+| 2023.2        | 23.05         | 5.15    | v2023.1     |
+|               |               |         | v2024.0[4]  |
+| main          | 24.10         | 6.6     | v2024.3     |
 
 ## pim6sd container
 
