@@ -11,7 +11,7 @@ One way to address this issue could be to make sure multicast packets in one Fre
 
 ## Gluon
 
-A standard Gluon, with . All nodes in the network need at least Gluon v2021.1, to have the batman-adv multicast optimizations enabled. Nodes with multicast listeners wanting to receive routed multicast packets need at least Gluon v... Nodes with a multicast router (like what this page focuses on) need at least Gluon v2023.2.
+A standard Gluon. All nodes in the network need at least Gluon v2021.1, to have the batman-adv multicast optimizations enabled. Nodes with multicast listeners wanting to receive routed multicast packets need at least Gluon v... Nodes with a multicast router (like what this page focuses on) need at least Gluon v2023.2.
 
 It is also recommended to have all nodes at least on batman-adv v2024.0, to be able to make use of the new batman-adv multicast packet type (either through the upcoming Gluon / OpenWrt 24.10 release, or through the [gluon-batman-adv-next](https://github.com/T-X/gluon-batman-adv-next/) package feed, which also works for the deprecated 4/32MB devices.
 
