@@ -115,6 +115,10 @@ ToDo:
 
 ### pim6sd
 
+* learn PIM router ID from pim-router-id interface
+* MLD: learn local multicast listeners on eth0
+* PIM: learn remote/routed multicast listeners + multicast senders on ff_hl_v_mc_link
+
 /etc/pim6sd.conf:
 
 ```
