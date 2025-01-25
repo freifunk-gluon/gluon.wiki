@@ -52,6 +52,8 @@ Milestones:
 
 ## pim6sd container
 
+The following examples are for a pim6sd container at FFHL. Addresses and prefixes need to be changed appropriately for another community.
+
 ### systemd-networkd
 
 /etc/systemd/network/20-eth0-pim-router-id.network:
