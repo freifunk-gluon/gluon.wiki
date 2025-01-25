@@ -120,7 +120,7 @@ ToDo:
 
 ### pim6sd
 
-Source: https://github.com/troglobit/pim6sd
+_Source:_ https://github.com/troglobit/pim6sd
 
 * learn PIM router ID from pim-router-id interface
 * MLD: learn local multicast listeners on eth0
@@ -164,9 +164,8 @@ Embedded RP, [RFC3956](https://www.rfc-editor.org/rfc/rfc3956#section-4), allows
 
 ### mrdisc
 
-Source: https://github.com/troglobit/mrdisc
+_Source:_ https://github.com/troglobit/mrdisc
 
-Prefix: fd00:2001:db8::/48
 Announce our own multicast router to upstream / our Gluon node via MRD (Multicast Router Discovery, [RFC4286](https://datatracker.ietf.org/doc/html/rfc4286)). batman-adv will detect this and will then route all routeable IPv6 multicast packets to this node. With the [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) package a Gluon node will also enable its MLD querier (candidate), so that this host and its pim6sd daemon will be able to learn about multicast listeners/receivers from their (proxied) MLD reports in response to an MLD query.
 
 /etc/systemd/system/mrdisc@.service:
