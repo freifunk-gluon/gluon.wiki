@@ -146,7 +146,7 @@ group_prefix ff7e:240:2001:67c:2d50::/96;
 
 #### Embedded RP Calculation
 
-Embedded RP, [RFC3956](https://www.rfc-editor.org/rfc/rfc3956#section-4). "group_prefix" ff7e:240:2001:67c:2d50::/96 above was calculated as follows:
+Embedded RP: [RFC3956](https://www.rfc-editor.org/rfc/rfc3956#section-4). `group_prefix ff7e:240:2001:67c:2d50::/96` above was calculated as follows:
 * Pattern: `ff7e:<RIID><plen>:<prefix>::/96`
   * Prefix: 2001:67c:2d50::/48
   * Prefix length: `64 == 0x40`
