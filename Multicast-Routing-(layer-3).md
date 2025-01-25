@@ -9,6 +9,9 @@ One way to address this issue could be to make sure multicast packets in one Fre
 
 In this test case "Server @FFHL" and "Server @FFV" are actually both on the same physical server at FFHL. And the link between the pim6sd containers is then a veth pair installed via Proxmox (interface "ff_hl_v_mc_link" below). But the link between these containers can be a VPN tunnel interface instead, too.
 
+![pim-gluon-setup-interfaces](https://github.com/user-attachments/assets/3c0cc5d7-7c56-4167-9b06-085cee075452)
+[pim-gluon-setup-interfaces](https://github.com/user-attachments/assets/64c78ec0-a463-46f1-8e37-07511c62d722)
+
 # Configuration
 
 ## Gluon
