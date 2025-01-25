@@ -113,6 +113,8 @@ DAEMON_ARGS="-S /var/lib/babeld/state"
 ToDo:
 * check if maybe only redistributing the PIM router ID IP addresses would be enough? E.g. by adding something like: `redistribute local deny; redistribute local if pim-router-id allow`
 
+### pim6sd
+
 /etc/pim6sd.conf:
 
 ```
