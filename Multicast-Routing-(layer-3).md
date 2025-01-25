@@ -52,7 +52,7 @@ Milestones:
 
 ## pim6sd container
 
-The following examples are for a pim6sd container at FFHL. Addresses and prefixes need to be changed appropriately for another community.
+The following examples are for a pim6sd container at FFHL. Addresses and prefixes need to be changed appropriately for another community/domain.
 
 ### systemd-networkd
 
