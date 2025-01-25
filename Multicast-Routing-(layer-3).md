@@ -144,8 +144,19 @@ cand_rp pim-router-id;
 group_prefix ff7e:240:2001:67c:2d50::/96;
 ```
 
-### mrdisc
+## Embedded RP Calculation
 
+Embedded RP, [RFC3956](https://www.rfc-editor.org/rfc/rfc3956#section-4). "group_prefix" ff7e:240:2001:67c:2d50::/96 above was calculated as follows:
+* Pattern: `ff7e:<RIID><plen>:<prefix>::/96`
+  * Prefix: 2001:67c:2d50::/48
+  * Prefix length: `64 == 0x40`
+  * RIID: An arbitrary number between `0x1` and `0xf`, for instance `0x2`
+* Result:
+  * Multicast prefix: `ff7e:240:2001:67c:2d50::/96`
+  * RP address: `2001:67c:2d50::<RIID>` -> `2001:67c:2d50::2`
+
+### mrdisc
+Prefix: fd00:2001:db8::/48
 Announce our own multicast router to upstream / our Gluon node via MRD (Multicast Router Discovery, [RFC4286](https://datatracker.ietf.org/doc/html/rfc4286)). batman-adv will detect this and will then route all routeable IPv6 multicast packets to this node. With the [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) package a Gluon node will also enable its MLD querier (candidate), so that this host and its pim6sd daemon will be able to learn about multicast listeners/receivers from their (proxied) MLD reports in response to an MLD query.
 
 /etc/systemd/system/mrdisc@.service:
