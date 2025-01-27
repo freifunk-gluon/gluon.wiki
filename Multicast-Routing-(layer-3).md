@@ -22,7 +22,7 @@ It is also recommended to have all nodes at least on batman-adv v2024.0, to be a
 
 It is also highly recommended to have [gluon-mesh-batman-adv-brmldproxy](https://github.com/freifunk-gluon/gluon/pull/2995) installed on all nodes that have multicast listeners wanting to receive routed multicast packets and nodes that have a multicast router. Alternatively, but not very recommended, especially with larger broadcast domains, nodes with such multicast listeners and multicast routers would need to have [filter_membership_reports=true in their site.conf](https://gluon.readthedocs.io/en/latest/user/site.html#configuration).
 
-**Check the output of `batctl mcast_flags`**. It should basically just show `[U... . .]` for/on all nodes. Any extra flag in there will likely mean that this or some other node will receive many more packets than necessary. See the [batctl README](https://git.open-mesh.org/batctl.git/blob/refs/heads/main:/README.rst) for details.
+**Check the output of `batctl mcast_flags`**. It should basically just show `[U... . .]` for/on all nodes. Except for the pim6sd, multicast router Gluon node the flags should show `[U... R6.]`. Any extra flag in there will likely mean that this or some other node will receive many more packets than necessary. See the [batctl README](https://git.open-mesh.org/batctl.git/blob/refs/heads/main:/README.rst) for details.
 
 ### Gluon Multicast Version History
 
