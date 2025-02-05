@@ -108,16 +108,17 @@ Tools:
  - [fastd-exporter](https://github.com/freifunk-darmstadt/fastd-exporter)
  - node-exporter
 
-Rule to alert if a fastd connection was established but their isn't a coresponding interface:
+Rule to alert if a fastd connection was established but there isn't a coresponding interface:
 
 ```
-alert: fastd_peer_info{fastd_instance=~"dom0.*",method!="null@l2tp"} unless on(interface) label_join(node_network_carrier{device=~"dom0p.*"}, "interface", "", "device")
-for: 5m
-labels:
-  severity: warning
-annotations:
-  description: A fastd peer link is not up
-  summary: Link {{ $labels.interface }} on {{ $labels.instance }} is down
+  - alert: FastdPeerInterfaceNotUp
+    expr: fastd_peer_info{fastd_instance=~"dom[0-9]+"} unless on (interface) label_join(node_network_carrier{device=~"dom[0-9]+p.*"}, "interface", "", "device")
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      description: 'A fastd peer link is not up'
+      summary: 'Link {{ $labels.interface }} on {{ $labels.instance }} is down'
 ```
 
-Saddly with fastd v22 this doesn't work for connections with the null@l2tp method. But a [fix](https://github.com/NeoRaider/fastd/issues/25) was already pushed to [master](https://github.com/NeoRaider/fastd/commit/69dabf6db9f6c64abd299dd4a3f4dace5b5b6939).
+The Alert only works in conjunction will null@l2tp interfaces with fastd v23+ (so not v22).
