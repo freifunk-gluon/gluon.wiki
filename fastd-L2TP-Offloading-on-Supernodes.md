@@ -121,4 +121,4 @@ Rule to alert if a fastd connection was established but there isn't a corespondi
       summary: 'Link {{ $labels.interface }} on {{ $labels.instance }} is down'
 ```
 
-The Alert only works in conjunction will null@l2tp interfaces with fastd v23+ (so not v22).
+The Alert only works in conjunction will null@l2tp interfaces with fastd v23 and up (so not v22).
