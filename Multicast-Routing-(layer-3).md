@@ -117,6 +117,10 @@ DAEMON_ARGS="-S /var/lib/babeld/state"
 
 ToDo:
 * check if maybe only redistributing the PIM router ID IP addresses would be enough? E.g. by adding something like: `redistribute local deny; redistribute local if pim-router-id allow`
+* for [Source-Specific-Multicast](https://en.wikipedia.org/wiki/Source-specific_multicast) we would probably not only need to advertise /128 host routes from multicast routers, but also the full unicast subnet?
+* a better way and to integrate with [ICVPN](https://github.com/freifunk/icvpn/) later would probably be to use [Multiprotocol BGP](https://en.wikipedia.org/wiki/Multiprotocol_BGP):
+** BGP routers which support PIM / multicast routing should announce their unicast routes (for the multicast use-case) in the MP-BGP channel "ipv4 multicast" / "ipv6 multicast"?
+
 
 ### pim6sd
 
