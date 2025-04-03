@@ -119,6 +119,19 @@ cat ~/.ssh/your_public_rsa_key.pub | ssh root@$ROUTER_IP 'cat >> /etc/dropbear/a
 
 ed25519 keys are supported since v2022.1
 
+## Enable login via SSH password
+
+````shell
+passwd
+````
+Then enter your chosen password twice.
+
+## Disable login via SSH password
+
+````shell
+passwd -l root
+````
+
 ## Show number of connected clients
 
 ````shell
