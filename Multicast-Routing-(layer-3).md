@@ -34,9 +34,9 @@ Milestones:
   * https://gluon.readthedocs.io/en/latest/releases/v2021.1.html#multicast-optimizations-batman-adv
 * [1]: batman-adv v2019.2: Multicast-to-multi-unicast
 * [2]: batman-adv v2019.3: Preliminary routable IPv6 multicast address support
-* [3]: batman-adv v2021.2: Full MRD support
+* [3]: batman-adv v2021.2: Full MRD (Multicast Router Discovery, RFC4286) support
 * [4]: Linux 5.14: Full MRD support
-* [5]: batman-adv v2024.0: batman-adv mcast packet type
+* [5]: batman-adv v2024.0: batman-adv multicast packet type
 
 | Gluon         | OpenWrt       | Linux   | batman-adv  |
 | ------------- | ------------- | ------- | ----------- |
