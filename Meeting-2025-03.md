@@ -18,7 +18,7 @@ Please always note your name next to your topic
   - [Milestone v2025.1](https://github.com/freifunk-gluon/gluon/milestone/24)
   - milestone issues haven't changed much since last meetup
     - therefore no release yet. But it will happen at some point.
-- [ :bust_in_silhouette: djfe] plan a last release of v2023.2
+- [ :bust_in_silhouette: djfe] plan a release of v2023.2
   - v2023.2.5 has been done
 - [ :bust_in_silhouette: djfe] github discussions vs. issues - what goes where?
   - Should old feature requests be moved to the discussions tab to improve the overview of what actual issues we have?
