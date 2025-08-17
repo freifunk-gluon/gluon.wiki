@@ -3,10 +3,10 @@
 This document describes the steps that were done when v2018.1.2 was released.
 
 ### Target Branch
-The target branch can be `master` for a major release, or a stable branch for minor releases. Major versions are always tagged on the master branch before forking, so `git describe` returns useful version identifiers.
+The target branch can be `main` for a major release, or a stable branch for minor releases. Major versions are always tagged on the main branch before forking, so `git describe` returns useful version identifiers.
 
 1. Create a branch off the to be released branch:
-    - Major release: `git checkout -b release/v2021.1 master`
+    - Major release: `git checkout -b release/v2021.1 main`
     - Minor release: `git checkout -b release-notes/v2018.1.2 v2018.1.x`
 2. Create release notes at  `docs/releases/<tag>.rst`
     - `$EDITOR docs/releases/v2018.1.2.rst`
@@ -38,26 +38,26 @@ The target branch can be `master` for a major release, or a stable branch for mi
     - `git tag -s v2018.1.2 -m "Gluon v2018.1.2"`
     - `git push origin v2018.1.2`
 12. Create a stable branch (major releases only)
-    - `git checkout -b v2021.1.x master`
+    - `git checkout -b v2021.1.x main`
     - `git push -u origin v2021.1.x`
     - Enable the documentation build for the new stable branch on https://readthedocs.org/projects/gluon/versions/
 11. Create a release over on Github
     - "Draft a new release" on https://github.com/freifunk-gluon/gluon/releases
     - Add the URL to the release notes on https://gluon.readthedocs.org to the description
 
-### Master Branch
-If the release was a minor one, then the latest documentation and version references need to be forward-ported to the master branch, so that they appear on GitHub and in the documentation on https://gluon.readthedocs.org.
+### main Branch
+If the release was a minor one, then the latest documentation and version references need to be forward-ported to the main branch, so that they appear on GitHub and in the documentation on https://gluon.readthedocs.org.
 
-13. Switch to master branch
-    - `git checkout master`
+13. Switch to main branch
+    - `git checkout main`
     - `git pull`
-14. Cherry pick the first commit to your local master branch
+14. Cherry pick the first commit to your local main branch
 15. Update version references in
     - README.md
     - docs/user/getting_started.rst
 16. Squash changes into the cherry-picked commit
     - `git commit --amend -S`
-17. Push to master branch
+17. Push to main branch
 
 ### Publish announcements
 18. Write a signed announce mail (you need to be subscribed to these lists in order not to have the mail bounced)
