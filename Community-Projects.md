@@ -1,5 +1,8 @@
 # Freifunk Tech-Stack
 
+The following tools are often useful for a setup of a freifunk domain.
+While other approaches exists, the following tools are well known and established in various communities:
+
 - Yanic - https://github.com/FreifunkBremen/yanic/
   - node info collector which queries all nodes with respondd
   - writes information into a database
