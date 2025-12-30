@@ -22,8 +22,6 @@ The target branch can be `main` for a major release, or a stable branch for mino
     - `git push --force`
 7. Update references to the latest version in
     - README.md
-    - contrib/ci/minimal-site/site.conf
-    - contrib/ci/olsr-site/site.conf
     - docs/conf.py
     - docs/site-example/site.conf
     - docs/user/getting_started.rst
