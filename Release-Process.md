@@ -20,21 +20,21 @@ The target branch can be `main` for a major release, or a stable branch for mino
     - `$EDITOR docs/releases/index.rst`
     - `git commit --amend`
     - `git push --force`
-7. Update references to the latest version in
+6. Update references to the latest version in
     - README.md
     - docs/conf.py
     - docs/site-example/site.conf
     - docs/user/getting_started.rst
-8. Verify & Commit
+7. Verify & Commit
     - `git commit -S -m "docs, README: Gluon v2018.1.2"`
     - `git push`
-9. Merge Pull Request into target branch
-10. Create and push a signed tag
+8. Merge Pull Request into target branch
+9. Create and push a signed tag
     - `git checkout v2018.1.x`
     - `git pull`
     - `git tag -s v2018.1.2 -m "Gluon v2018.1.2"`
     - `git push origin v2018.1.2`
-12. Create a stable branch (major releases only)
+10. Create a stable branch (major releases only)
     - `git checkout -b v2021.1.x main`
     - `git push -u origin v2021.1.x`
     - Enable the documentation build for the new stable branch on https://readthedocs.org/projects/gluon/versions/
@@ -45,20 +45,20 @@ The target branch can be `main` for a major release, or a stable branch for mino
 ### main Branch
 If the release was a minor one, then the latest documentation and version references need to be forward-ported to the main branch, so that they appear on GitHub and in the documentation on https://gluon.readthedocs.org.
 
-13. Switch to main branch
+12. Switch to main branch
     - `git checkout main`
     - `git pull`
-14. Cherry pick the first commit to your local main branch
-15. Update version references in
+13. Cherry pick the first commit to your local main branch
+14. Update version references in
     - README.md
     - docs/user/getting_started.rst
-16. Squash changes into the cherry-picked commit
+15. Squash changes into the cherry-picked commit
     - `git commit --amend -S`
-17. Push to main branch
+16. Push to main branch
 
 ### Publish announcements
-18. Write a signed announce mail (you need to be subscribed to these lists in order not to have the mail bounced)
+17. Write a signed announce mail (you need to be subscribed to these lists in order not to have the mail bounced)
     - To: gluon@luebeck.freifunk.net
     - CC: firmware-devel@freifunk.net
     - CC: wlanware@freifunk.net
-19. Change Topic of #gluon on hackint.org
+18. Change Topic of #gluon on hackint.org
