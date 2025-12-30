@@ -26,7 +26,6 @@ The target branch can be `main` for a major release, or a stable branch for mino
     - docs/site-example/site.conf
     - docs/user/getting_started.rst
 8. Verify & Commit
-    - `make lint` (until the last supported release without lint-editorconfig (2022.1.x) is not anymore.)
     - `git commit -S -m "docs, README: Gluon v2018.1.2"`
     - `git push`
 9. Merge Pull Request into target branch
