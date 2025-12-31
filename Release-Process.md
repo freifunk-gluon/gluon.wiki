@@ -62,3 +62,7 @@ If the release was a minor one, then the latest documentation and version refere
     - CC: firmware-devel@freifunk.net
     - CC: wlanware@freifunk.net
 18. Change Topic of #gluon on hackint.org
+
+### migration / future
+19. update Life Cycle https://github.com/freifunk-gluon/gluon/wiki/Release-life-cycle
+20. update/add possible migration issues https://github.com/freifunk-gluon/gluon/wiki/Release-life-cycle#migration-issues-and-affected-devices
