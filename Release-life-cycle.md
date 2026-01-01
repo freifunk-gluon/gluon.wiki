@@ -63,6 +63,7 @@ stateDiagram-v2
 
 When migrating, one should be aware of the following issues and avoid/skip the exact versions for affected devices:
 
+* before v2022.x: CPE210 did have a partition layout change, GL-INet B1300 did need a minor-compat-version increase - this must be done manually, as the `--ignore-minor-compat-version` flag gets introduced into v2022 first
 * before v2020.1: [UBNT Edgerouter X/X-SFP might soft-brick](https://github.com/oszilloskop/UBNT_ERX_Gluon_Factory-Image/blob/master/ERX-Sysupgrade-Problem.md) - see [also the gluon issue](https://github.com/freifunk-gluon/gluon/issues/1937)
 * releases before v2021.1.2: affected of CVE-2022-24884 and can be upgraded with signatures of all zero
 * v2021.1.1/v2021.1.2: [Joy-IT OR 750i can not upgrade](https://github.com/freifunk-gluon/gluon/issues/2839)
@@ -75,3 +76,5 @@ If you try to build old versions you might encounter `git://github.com/` URLs. T
 ```
 git config --global 'url.https://github.com/.insteadOf' 'git://github.com/'
 ```
+
+More information on building old (<=2016) releases can be found [in the forum](https://forum.freifunk.net/t/upgrade-von-einer-aelteren-gluon-version-auf-v2023-2/24441/4)
