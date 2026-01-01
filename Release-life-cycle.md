@@ -53,19 +53,22 @@ stateDiagram-v2
     v2022.1.x --> v2023.2.x: oldest
     v2023.1.x --> v2023.2.x
     note right of v2023.2.x: Upgrading from before v2022.1.x bricks x86-64. Last release to support Tunneldigger and Babel
-    v2023.2.x --> [*]
     v2022.1.x --> v2025.1.x: shortest/oldest
+    v2023.1.x --> v2025.1.x
+    v2023.2.x --> v2025.1.x
+    v2025.1.x --> [*]
 ```
 
 ### Migration issues and affected devices
 
 When migrating, one should be aware of the following issues and avoid/skip the exact versions for affected devices:
 
-* before v2020.1 [UBNT Edgerouter X/X-SFP might soft-brick](https://github.com/oszilloskop/UBNT_ERX_Gluon_Factory-Image/blob/master/ERX-Sysupgrade-Problem.md) - see [also the gluon issue](https://github.com/freifunk-gluon/gluon/issues/1937)
-* releases before v2021.1.2 are affected of CVE-2022-24884 and can be upgraded with signatures of all zero
-* v2021.1.1/v2021.1.2 [Joy-IT OR 750i can not upgrade](https://github.com/freifunk-gluon/gluon/issues/2839)
-* v2023.1.1 [soft-bricks FB7520/FB7530](https://github.com/freifunk-gluon/gluon/issues/3023)
-* v2022.1 up to v2023.1.2/v2023.2.1 [WDR4300 and WDR3600 hang occasionally at boot](https://github.com/freifunk-gluon/gluon/issues/2904)
+* before v2020.1: [UBNT Edgerouter X/X-SFP might soft-brick](https://github.com/oszilloskop/UBNT_ERX_Gluon_Factory-Image/blob/master/ERX-Sysupgrade-Problem.md) - see [also the gluon issue](https://github.com/freifunk-gluon/gluon/issues/1937)
+* releases before v2021.1.2: affected of CVE-2022-24884 and can be upgraded with signatures of all zero
+* v2021.1.1/v2021.1.2: [Joy-IT OR 750i can not upgrade](https://github.com/freifunk-gluon/gluon/issues/2839)
+* v2023.1.1: [soft-bricks FB7520/FB7530](https://github.com/freifunk-gluon/gluon/issues/3023)
+* v2022.1 up to v2023.1.2/v2023.2.1: [WDR4300 and WDR3600 hang occasionally at boot](https://github.com/freifunk-gluon/gluon/issues/2904)
+* v2025.1: [UBNT Edgerouter X/X-SFP requires manual partition upgrade for openwrt-24.10](https://github.com/darkxst/erx-migration)
 
 If you try to build old versions you might encounter `git://github.com/` URLs. Those won't work as GitHub discontinued support for the git protocol in 2022. You can use the following command to replace them automatically:
 
