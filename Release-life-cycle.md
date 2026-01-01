@@ -44,7 +44,7 @@ stateDiagram-v2
     note left of v2021.1.x: last 4/32 release
     v2020.1.x --> v2022.1.x: oldest
     note right of v2020.1.x: Upgrading ERX from before v2020.1.x might brick (#1937)
-    v2021.1.x --> v2023.1.x: shortest/oldest
+    v2021.1.x --> v2023.1.x: oldest
 
     v2020.1.x --> v2021.1.x
     v2021.1.x --> v2022.1.x
@@ -54,6 +54,7 @@ stateDiagram-v2
     v2023.1.x --> v2023.2.x
     note right of v2023.2.x: Upgrading from before v2022.1.x bricks x86-64. Last release to support Tunneldigger and Babel
     v2023.2.x --> [*]
+    v2022.1.x --> v2025.1.x: shortest/oldest
 ```
 
 ### Migration issues and affected devices
