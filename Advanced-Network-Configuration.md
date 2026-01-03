@@ -62,6 +62,7 @@ It is hoewer possible to override the default port configuration:
 ```bash
 # unconfigure all roles for the LAN Ports, those would interfere with the new sections 
 uci delete gluon.iface_single.role
+uci add_list gluon.iface_single.role=''
 
 # add section for lan1 as with the uplink role
 uci set gluon.iface_lan1=interface
