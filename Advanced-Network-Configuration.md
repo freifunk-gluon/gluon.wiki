@@ -82,6 +82,9 @@ uci set gluon.iface_lan4=interface
 uci set gluon.iface_lan4.name="lan4"
 uci add_list gluon.iface_lan4.role="client"
 
+# save all changes
+uci commit gluon
+
 # generate new network config and apply it by rebooting
 gluon-reconfigure
 reboot
