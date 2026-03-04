@@ -924,7 +924,7 @@ wifi
 ```
 
 ### activate
-````shell
+```shell
 uci add_list gluon.band_2g.role=client
 uci commit gluon
 gluon-reconfigure
