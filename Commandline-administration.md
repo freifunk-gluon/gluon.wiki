@@ -916,7 +916,7 @@ This will disable the client network while the mesh network stays active.
 The commands below persist this change in the gluon config. For temporary changes, use the previous instructions for the wireless section.
 
 ### deactivate
-````shell
+```shell
 uci del_list gluon.band_2g.role=client
 uci commit gluon
 gluon-reconfigure
