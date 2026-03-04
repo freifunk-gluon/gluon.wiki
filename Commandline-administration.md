@@ -532,6 +532,19 @@ ssh root@your:ipv6::addr:ess '(/etc/init.d/tunneldigger stop && sleep '$SECONDS'
 
 ### VPN bandwidth limitation
 
+#### Limit Bandwidth (Gluon >=v2019.1)
+Since Gluon v2019.1, bandwidth limitations are configured independently of the used VPN software.
+```shell
+uci set gluon.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
+uci set gluon.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
+uci set gluon.mesh_vpn.limit_enabled=1
+/lib/gluon/mesh-vpn/update-config
+uci commit gluon
+```
+
+<details>
+  <summary>Steps for Versions before v2019.1</summary>
+
 #### Limit Bandwidth with fastd (Gluon <2019.1)
 
 ````shell
@@ -557,15 +570,7 @@ uci commit simple-tc
 
 *Also Note*: It is not a good idea to set the upload Bandwidth below 200 (or below 500 in large meshes)
 
-#### Limit Bandwidth (Gluon >=v2019.1)
-Since Gluon v2019.1, bandwidth limitations are configured independently of the used VPN software.
-```shell
-uci set gluon.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
-uci set gluon.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
-uci set gluon.mesh_vpn.limit_enabled=1
-/lib/gluon/mesh-vpn/update-config
-uci commit gluon
-```
+</details>
 
 ### Set a static IPv4 for the WAN-Port
 ````shell
