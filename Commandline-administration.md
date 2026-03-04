@@ -912,7 +912,27 @@ iwinfo --help
 ```
 
 ## Disable Client Network
-This will disable the client network while the mesh network stays active:
+This will disable the client network while the mesh network stays active.
+The commands below persist this change in the gluon config. For temporary changes, use the previous instructions for the wireless section.
+
+### deactivate
+````shell
+uci del_list gluon.band_2g.role=client
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+### activate
+````shell
+uci add_list gluon.band_2g.role=client
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+<details>
+  <summary>Steps for Versions before v2025.1 or temporary changes</summary>
 
 ### deactivate
 ````shell
@@ -928,7 +948,11 @@ uci commit wireless
 wifi
 ````
 
+</details>
+
 ## Disable IBSS/Ad-Hoc Mesh Network
+<details>
+  <summary>Steps for Versions from before v2021.1</summary>
 
 ### deactivate (Gluon >=2016.1.x)
 ````shell
@@ -949,6 +973,8 @@ uci set wireless.ibss_radio1.disabled=1
 uci commit wireless
 wifi
 ````
+
+</details>
 
 ## Disable 802.11s Mesh Network
 
