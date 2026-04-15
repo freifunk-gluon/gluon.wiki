@@ -18,7 +18,7 @@ Notes from Last Meetup: [Meeting-2026-01](https://github.com/freifunk-gluon/gluo
 ## Topics
 Please always note your name next to your topic
 
-- [ :bust_in_silhouette: Tom] gluon-census.freifunk.net is now live (IPv6 only)
+- [ :bust_in_silhouette: Tom] [gluon-census.freifunk.net](https://gluon-census.freifunk.net) is now live (IPv6 only)
 - [ :bust_in_silhouette: Tom] I would appreciate spam deletion in #gluon:hackint.org
   - I can't ignore those users because then I can't delete their spam in other channels (I simply wouldn't see it)
   - missing moderator in IRC
