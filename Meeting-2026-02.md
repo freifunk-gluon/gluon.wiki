@@ -46,7 +46,8 @@ Please always note your name next to your topic
         - https://forum.freifunk.net/t/erfahrungen-mit-batman-v/23396
     - open discussion about upper bounds for speed in BATMAN_V
         - see https://github.com/freifunk-gluon/gluon/pull/3736#discussion_r3077887974 and following
-        - speed unknown is a bug and should be fixed upstream
+    - Neocturne asked if fake-TQ is necessary. If this was only introduced for downstream packages, those should be fixed first and fake-TQ should be dropped from the PR.
+        - Grische will investigate
 - [ :bust_in_silhouette: maurerle] WiFi7: https://github.com/freifunk-gluon/gluon/pull/3733
 - [ :bust_in_silhouette: maurerle] v2026.1.x: discuss roadmap
     - General Plan: test with a couple more targets and then the bump to openwrt-25.12 should happen fairly soon if no blocker arrises
