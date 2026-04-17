@@ -39,12 +39,13 @@ Please always note your name next to your topic
 - [ :bust_in_silhouette: T_X] Rules/guidelines for backports?
     - misunderstandings were cleared up, the existing rules still stand: we backport bug fixes and support for new devices but not new features
 - [ :bust_in_silhouette: T_X] BATMAN V upstreaming, PR from Grische: https://github.com/freifunk-gluon/gluon/pull/3736
-    - looks good, maybe reduce mesh-vpn from Gbit to 100MBit?
+    - looks good, maybe reduce mesh-vpn throughput override from Gbit to 100MBit?
+        - change has been dropped from PR, see https://github.com/freifunk-gluon/gluon/pull/3736#discussion_r3081877061
     - BATMAN_V uses link rate for routing decisions, not for shaping
     - documentation about current state, when is it useful, where are problems?
         - https://forum.freifunk.net/t/batman-v-warum/23641/14
         - https://forum.freifunk.net/t/erfahrungen-mit-batman-v/23396
-    - open discussion about upper bounds for speed in BATMAN_V
+    - open discussion about using underlying hardware for throughput override for vxLan and mesh-vpn in BATMAN_V
         - see https://github.com/freifunk-gluon/gluon/pull/3736#discussion_r3077887974 and following
     - Neocturne asked if fake-TQ is necessary. If this was only introduced for downstream packages, those should be fixed first and fake-TQ should be dropped from the PR.
         - Grische will investigate
