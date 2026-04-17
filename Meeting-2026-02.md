@@ -14,7 +14,7 @@ Notes from Last Meetup: [Meeting-2026-01](https://github.com/freifunk-gluon/gluo
 - [ :bust_in_silhouette: T_X]
 - [ :bust_in_silhouette: rotanid]
 - [ :bust_in_silhouette: djfe]
-
+- [ :bust_in_silhouette: grische]
 ## Topics
 Please always note your name next to your topic
 
