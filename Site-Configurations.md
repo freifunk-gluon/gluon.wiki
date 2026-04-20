@@ -50,3 +50,5 @@
 - [site-ffv](https://github.com/FreifunkVogtland/site-ffv) (Vogtland)
 - [site-neuss](https://github.com/ffne/site-neuss) (Neuss)
 - [site-nord](https://github.com/Freifunk-Nord/nord-site) (Freifunk Nord)
+
+There is an attempt to combine them all into a single git repo as submodules to make them greppable: https://github.com/herbetom/ff-sites
