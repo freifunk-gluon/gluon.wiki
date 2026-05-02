@@ -763,6 +763,36 @@ use "legacy='0'" to enable VXLAN based meshing
 Configuring a private wifi is best possible using `web-private-wifi`.
 Still doing this through CLI is sometimes needed.
 
+```shell
+SSID="privateWLANname"
+KEY="yoursecret1337password"
+
+uci add_list gluon.band_2g.role=private
+uci add_list gluon.band_5g.role=private
+uci set gluon.wireless.private_encryption=psk2
+uci set gluon.wireless.private_ssid="$SSID"
+uci set gluon.wireless.private_key="$KEY"
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+Please replace $SSID by the name of the WLAN and $KEY by your passphrase (8-63 characters). If you have two radios (e.g. 2.4 and 5 GHz) you need to add the role to both bands.
+
+It may also be disabled by running:
+
+```shell
+uci del_list set gluon.band_2g.role=private
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+
+
+<details>
+  <summary>Steps for Versions before v2025.1.x</summary>
+
 Given a radio name `radio0`, this is given as:
 
 ```shell
@@ -789,63 +819,9 @@ Finally restart the wifi network:
 wifi
 ```
 
-### Mesh on WAN and private WiFi simultaneously
-
-Nowadays, the `web-private-wifi` package allows an easy configuration through the UI of such configurations.
-
-<details>
-<summary>Instructions for Gluon < v2022.1 (click to show)</summary>
-
-_(tested & valid for Gluon 2014.4)_
-
-Simultaneous configuration of Mesh-on-WAN and a private WiFi network (bridged to your local network on the WAN port) is not usually possible - in Mesh-on-WAN mode B.A.T.M.A.N. consumes the WAN interface completely, no other traffic should use that interface anymore. A private WiFi would not have access to your LAN in this case.
-
-While making only minimal changes to the network configuration of the node, you can achieve both by using a VLAN on your local network (or a second port & cable if you're so inclined and have more than one port available, which isn't covered in this example). Let the node do Mesh-on-WAN directly on the WAN interface, while seperating your private network with a VLAN tag from that interface (mixed untagged/tagged mode). Tagging the mesh traffic is possible too, but needs additional configuration (`REORDER_HDR`) and isn't covered in this example.
-
-This example is designed to keep as much of the upper level network layout consistent with the default state, in particular the interface `br-wan` still is the interface which handles local network traffic (Ethernet & WiFi), which is used e.g. by the firewall.  
-This example uses VLAN id 42. The necessary VLAN configuration of your local network will not be explained.
-
-This example was used on a TP-Link TL-WR841Nv9 which features an additional integrated VLAN aware ethernet switch. This switch and its ports were not used, keeping it available for other tasks and configurations. This also means that this example does work on devices with only one ethernet port.
-
-````shell
-uci set network.mesh_wan.auto=1
-uci set network.mesh_wan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
-uci set network.wan_vlan=device
-uci set network.wan_vlan.type=8021q
-uci set network.wan_vlan.vid=42
-uci set network.wan_vlan.ifname=$(cat /lib/gluon/core/sysconfig/wan_ifname)
-uci set network.wan_vlan.name=vlan-wan
-uci set network.wan.ifname=vlan-wan
-````
-
-Then configure your private WiFi like you usually would:
-
-````shell
-RID=0
-SSID="privateWLANname"
-KEY="yoursecret1337password"
-uci set wireless.wan_radio$RID=wifi-iface
-uci set wireless.wan_radio$RID.device=radio$RID
-uci set wireless.wan_radio$RID.network=wan
-uci set wireless.wan_radio$RID.mode=ap
-uci set wireless.wan_radio$RID.encryption=psk2
-uci set wireless.wan_radio$RID.ssid="$SSID"
-uci set wireless.wan_radio$RID.key="$KEY"
-uci set wireless.wan_radio$RID.disabled=0
-uci set wireless.wan_radio$RID.macaddr="$($(echo "lua -e print(require('gluon.util').generate_mac(3+4*$RID))"))"
-````
-
-And finish it all up:
-
-````shell
-uci commit wireless
-reboot
-````
-If you can't reach your node on the WAN port after it has rebooted, you're in the wrong VLAN.
-
 </details>
 
-### switching WAN network to LAN ports 
+### Switching WAN network to LAN ports 
 #### WAN at all LAN ports (switch mode)
 
 If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
@@ -982,7 +958,26 @@ wifi
 
 </details>
 
-## Disable 802.11s Mesh Network
+## (de)activate 802.11s Mesh Network
+
+### deactivate
+```shell
+uci del_list gluon.band_2g.role=mesh
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+### activate
+```shell
+uci add_list gluon.band_2g.role=mesh
+uci commit gluon
+gluon-reconfigure
+wifi
+```
+
+<details>
+  <summary>Steps for Versions before v2025.1.x</summary>
 
 ### deactivate
 ````shell
@@ -997,6 +992,8 @@ uci set wireless.mesh_radio0.disabled=0
 uci commit wireless
 wifi
 ````
+
+</details>
 
 ## Change wireless channel
 ````shell
