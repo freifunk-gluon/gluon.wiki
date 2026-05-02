@@ -888,14 +888,15 @@ gluon-reconfigure
 
 <details>
 <summary>Instructions for Gluon < v2022.1 (click to show)</summary>
-````shell
+
+```shell
 uci set network.client.ifname=eth0
 uci add_list network.client.ifname=local-port
 uci add_list network.client.ifname=bat0
 uci set network.wan.ifname=eth1
 uci commit network
 /etc/init.d/network restart
-````
+```
 </details>
 
 # Wireless configuration
