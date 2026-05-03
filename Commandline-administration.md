@@ -556,7 +556,7 @@ uci commit network
 The VXLAN ID can be discovered from the `domain_seed`.
 
 ````shell
-lua -lgluon.util -e 'print(tonumber(gluon.util.domain_seed_bytes("gluon-mesh-vxlan", 3), 16))'
+lua -e 'print(tonumber(require("gluon.util").domain_seed_bytes("gluon-mesh-vxlan", 3), 16))'
 ````
 
 ### Mesh on LAN
@@ -735,8 +735,6 @@ gluon-reconfigure
 wifi
 ```
 
-
-
 <details>
   <summary>Steps for Versions before v2025.1.x (click to show)</summary>
 
@@ -794,7 +792,8 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-For the TP-LINK TL-WDR3600 / TL-WDR4300 / Archer C7 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
+> [!NOTE]  
+> For the TP-LINK TL-WDR3600 / TL-WDR4300 / Archer C7 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
 </details>
 
 #### Client network on WAN ports (reverse switch mode)
@@ -949,9 +948,12 @@ uci commit wireless
 wifi 
 ````
 
-Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
+> [!NOTE]  
+> Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
-### Preserve changed channels during update:
+### Preserve changed channels during update
+
+This ensures that the configured channel, htmode and band in `/etc/config/wireless` is not overwritten.
 
 ````shell
 uci set gluon.wireless.preserve_channels='1'
@@ -969,6 +971,9 @@ uci commit gluon-core
 </details>
 
 ## activate Outdoor Mode
+
+Ensures that 5GHz channels >100 are used and disables wireless mesh on 5GHz.
+
 ````shell
 uci set gluon.wireless.outdoor='1'
 uci commit gluon
@@ -979,7 +984,7 @@ reboot
 ### set htmode
 
 to increase the bandwith in Outdoor Mode, one can set the htmode to something else than HT20.
-Tod do so first, find out possible htmodes using:
+To do so first, find out possible htmodes using:
 
 `iwinfo client0 htmodelist` or `iwinfo client1 htmodelist`
 
@@ -1000,6 +1005,9 @@ uci commit gluon
 gluon-reconfigure
 reboot
 ````
+
+> [!NOTE]  
+> The channel width of each band can also be configured as `channel_width` in the site.conf of the firmware.
 
 # PoE passthrough
 
