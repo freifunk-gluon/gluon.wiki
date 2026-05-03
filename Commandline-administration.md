@@ -7,19 +7,19 @@ Most settings can be changed using the UCI configuration tool.
 On the console you have a Linux `busybox` shell with a limited command set.
 
 ## UCI
-You read the current value with 
+You read the current value with
 
 ````shell
 uci get <config>.<section>.<option>
 ````
 
-If you don't know where to find a certain value search for it with 
+If you don't know where to find a certain value search for it with
 
 ````shell
 uci show | grep searchpattern
 ````
 
-for setting a value you use 
+for setting a value you use
 
 ````shell
 uci set <config>.<section>.<option>="new value"
@@ -279,7 +279,7 @@ gluon-node-info.@owner[0].contact=example@example.com
 ````shell
 $ pretty-hostname newhostname-with-utf8-support
 ...
-root@newhostname-with-utf8-support:~# 
+root@newhostname-with-utf8-support:~#
 ````
 
 ### Check settings
@@ -429,14 +429,14 @@ uci commit fastd.mesh_vpn.method
 
 ````shell
 /etc/init.d/fastd show_key mesh_vpn
-~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648   
+~>18fa75d1808692f04770bedf30c42dac24585d331560c545d70dd27f22a05648
 ````
 
 #### Show fastd private key
 
 ````shell
 uci get fastd.mesh_vpn.secret
-1234567890123456789012345678901234567890123456789012345678901234    
+1234567890123456789012345678901234567890123456789012345678901234
 ````
 
 #### Set existing fastd private key
@@ -766,7 +766,7 @@ wifi
 
 </details>
 
-### Switching WAN network to LAN ports 
+### Switching WAN network to LAN ports
 #### WAN at all LAN ports (switch mode)
 
 If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
@@ -792,7 +792,7 @@ uci commit network
 /etc/init.d/network restart
 ````
 
-> [!NOTE]  
+> [!NOTE]
 > For the TP-LINK TL-WDR3600 / TL-WDR4300 / Archer C7 use `eth0.1` and `eth0.2` instead of `eth0` and `eth1`.
 </details>
 
@@ -945,10 +945,10 @@ wifi
 ````shell
 uci set wireless.radio0.channel=X
 uci commit wireless
-wifi 
+wifi
 ````
 
-> [!NOTE]  
+> [!NOTE]
 > Please keep in mind changing the channel can prevent nearby devices from meshing with your router.
 
 ### Preserve changed channels during update
@@ -1006,7 +1006,7 @@ gluon-reconfigure
 reboot
 ````
 
-> [!NOTE]  
+> [!NOTE]
 > The channel width of each band can also be configured as `channel_width` in the site.conf of the firmware.
 
 # PoE passthrough
@@ -1084,7 +1084,7 @@ This turns the led off in the background correctly and persists during sysupgrad
 
 ## Install SNMP
 
-To add SNMP in a update-proof way, you can add adjust the 
+To add SNMP in a update-proof way, you can add adjust the
 `/etc/config/snmpd` according to your expectations. This file is generally not touched during updates.
 Now add the following to `/etc/rc.local` to make sure that the snmp service exists and is installed:
 
@@ -1102,7 +1102,7 @@ This does not only look like a dirty hack, but can be quite useful to reduce man
 ### WAN-LAN Bridge
 ````shell
 uci set network.client.ifname='bat0'              # remove eth0.2 from client net
-uci delete network.@switch_vlan[1]                # delete VLAN 2 
+uci delete network.@switch_vlan[1]                # delete VLAN 2
 uci set network.@switch_vlan[0].ports='0t 4 5'    # set VLAN 1 to Port 4 (LAN)
 uci commit network
 /etc/init.d/network restart
@@ -1112,7 +1112,7 @@ uci commit network
 
 ### Transmit power on Ubiquiti devices
 
-There is a bug in the current (2015/01) OpenWRT Barrier Breaker which prevents to factor in the antenna gain for transmission power setting. This is still existant in Chaos Calmer (Gluon 2016.1). Therefore your device will actually transmit with higher power than advertised in the web-UI. This is a) usually illegal and b) while clients may receive a great signal they will most likely be unable to answer. To prevent this we lower the power manually. 
+There is a bug in the current (2015/01) OpenWRT Barrier Breaker which prevents to factor in the antenna gain for transmission power setting. This is still existant in Chaos Calmer (Gluon 2016.1). Therefore your device will actually transmit with higher power than advertised in the web-UI. This is a) usually illegal and b) while clients may receive a great signal they will most likely be unable to answer. To prevent this we lower the power manually.
 
 #### Nanostation
 
@@ -1122,8 +1122,8 @@ uci commit wireless
 wifi
 ````
 
-#### Nanostation M2 **loco** 
-   
+#### Nanostation M2 **loco**
+
 ````shell
 uci set wireless.radio0.txpower=12
 uci commit wireless
@@ -1140,7 +1140,8 @@ iwinfo client0 txpower
 
 The NanoStation and other Point-to-Point accesspoints usually have only one network interface. If you use these PtP links for batman-adv traffic, you lose the ability to access the web interface .
 
-WARNING: If you connect two Gluon Routers with VLAN10 on br-client using WAN you'll get a loop. You have been warned...
+> [!WARNING]
+> If you connect two Gluon Routers with VLAN10 on br-client using WAN you'll get a loop. You have been warned...
 
 Tha WAN Interface must not be behind a vswitch
 
@@ -1162,7 +1163,7 @@ uci commit network
 
 ### Change the OpenWrt keyboard layout
 
-Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a German keyboard a tedious task. 
+Only helpful on targets (eg. x86, kvm) that have a direct keyboard interface (usb/ps2 etc.). Gluon being OpenWrt based by default only sports the US keyboard layout which makes using eg. a German keyboard a tedious task.
 
 For this to work you have to explicitely enable the busybox applet `loadkmap` during gluon build time. You can do that eg. in _GLUON_DIR/include/config_ or more target specific in _GLUON_DIR/targets/&lt;profile&gt;/config_ (if you don't want the applet in all profiles). add
 
