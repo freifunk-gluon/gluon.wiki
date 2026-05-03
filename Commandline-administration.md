@@ -1011,19 +1011,17 @@ reboot
 
 # PoE passthrough
 
-PoE passtrough can be set since Gluon >=2016.2.x
-
 ### activate
 
 ````shell
-uci set system.gpio_switch_poe_passthrough.value=1
+uci set system.poe_passthrough.value=1
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
 
 ### deactivate
 ````shell
-uci set system.gpio_switch_poe_passthrough.value=0
+uci set system.poe_passthrough.value=0
 uci commit system
 /etc/init.d/gpio_switch restart
 ````
