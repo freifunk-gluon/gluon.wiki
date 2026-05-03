@@ -821,6 +821,24 @@ uci commit network
 ```
 </details>
 
+## Mesh topology
+
+To fine-tune the mesh topology it can be helpful to set a batctl hop penalty.
+This can be used for example to reduce the priority of the mesh-vpn in favor of a faster mesh-on-lan.
+
+```shell
+uci set gluon.mesh_vpn.batadv_hop_penalty='60'
+uci commig gluon
+gluon-reconfigure
+service network restart
+```
+
+One can also investigate the default `batctl hop_penalty` and device specific hop penalty:
+
+`batctl mesh-vpn hop_penalty`
+
+This has impact on the routing decision of the B.A.T.M.A.N. layer.
+
 # Wireless configuration
 
 All tasks are per radio. If you've got only a single radio (2.4GHz only or 5GHz only) it is usually named radio0. On dualband devices you have to apply the setting to each radio. On dual-band devices the radios are usually named radio0 for 2.4GHz and radio1 for 5GHz. If in doubt check using uci show wireless - each radio should display a value "hwmode" - 11g or 11ng are 2.4GHz, 11a or 11na are 5GHz. The following examples are radio0 only.
