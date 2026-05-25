@@ -6,6 +6,12 @@ Site config:
 
 ## GL.iNet GL-MT3000 (mt76), v2023.2.4
 
+UCI:
+
+* radio0(2.4ghz).legacy_rates = 0
+* mesh_radio0(2.4ghz).mcast_rate = 12000
+* mesh_radio1(5ghz).mcast_rate = 12000
+
 Wireshark:
 
 | SA		    | mode     | supported rates (basic rate)          |channel|beacon rate | mcast rate |
@@ -28,6 +34,12 @@ IF             Neighbor              last-seen
 * mesh with FR365/mt76/next: NOK
 
 ## TP-Link TL-WDR3600 v1 (ath9k), v2023.2.4
+
+UCI:
+
+* radio0(2.4ghz).legacy_rates = 0
+* mesh_radio0(2.4ghz).mcast_rate = 12000
+* mesh_radio1(5ghz).mcast_rate = 12000
 
 Wireshark:
 
@@ -53,13 +65,13 @@ IF             Neighbor              last-seen
 
 ## TP-Link FR365 v1 (mt76), v2025.1-160-ga1b0520+ (next)
 
-site.wifi{24,5}.mesh.mcast_rate = 12000 =>
+UCI:
 
 * radio0(2.4ghz).legacy_rates = 0
 * mesh_radio0(2.4ghz).mcast_rate = 12000
 * mesh_radio0(2.4ghz).basic_rate = 12000
-* mesh_radio1(2.4ghz).mcast_rate = 12000
-* mesh_radio1(2.4ghz).basic_rate = 12000
+* mesh_radio1(5ghz).mcast_rate = 12000
+* mesh_radio1(5ghz).basic_rate = 12000
 
 Wireshark:
 
@@ -79,12 +91,12 @@ IF             Neighbor              last-seen
 * mesh with GL-MT3000/mt76/v2023.2.4: NOK
 * mesh with WDR3600/ath9k/v2023.2.4: NOK
 
-## Mod: TP-Link FR365 v1 (mt76), v2025.1-160-ga1b0520+ (next)
+## Modified: TP-Link FR365 v1 (mt76), v2025.1-160-ga1b0520+ (next)
 
 The following, manually changed UCI settings:
 
 * mesh_radio0(2.4ghz).basic_rate = 1000
-* mesh_radio1(2.4ghz).basic_rate = 6000
+* mesh_radio1(2.4ghz).basic_rate = 6000,12000,24000
 
 Wireshark:
 
