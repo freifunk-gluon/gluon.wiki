@@ -31,7 +31,6 @@ Please always note your name next to your topic
     - Always enable BUILD_LOG
     - Make error messages for device build failures more visible (usually image too big)
     - Automatically reference and `tail` actual error from BUILD_LOG directory after a failed build
-    - Other ideas?- If and 
 - [ :bust_in_silhouette: T_X]: [gluon-core: fix htmode on devices with channel widths < site ch-width](https://github.com/freifunk-gluon/gluon/pull/3771)
     - regression in Gluon v2025.1.1 when setting an 80 or 160MHz channel bandwidth in the site.conf
         - 5GHz wireless interfaces won't be created on devices not supporting that exact channel bandwidth
