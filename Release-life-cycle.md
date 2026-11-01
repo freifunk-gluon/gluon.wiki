@@ -22,8 +22,8 @@ The support for a release usually ends some time after the next major release. E
 | v2021.1.x     | 19.07           | 2021-06-10   | 2022-10-31 | Last release to support devices with only 4MB flash (openwrt-19.07) |
 | v2022.1.x     | 22.03           | 2022-09-05   | 2023-08-10 |  |
 | v2023.1.x     | 22.03           | 2023-08-10   | 2024-03-31 | Last release to support updates from before v2022.1.x |
-| v2023.2.x     | 23.05           | 2024-01-05   | tbd | Last release to support Tunneldigger and Babel |
-| v2025.1.x     | 24.10           | 2025-12-31   | tbd | TODO |
+| v2023.2.x     | 23.05           | 2024-01-05   | 2026-06-15 | Last release to support Tunneldigger and Babel |
+| v2025.1.x     | 24.10           | 2025-12-31   | 2026-10-31 | [Updated Release Lifecycle](http://lists.openwrt.org/pipermail/openwrt-adm/2026-October/003061.html) |
 
 ## Migration paths diagram
 
