@@ -561,6 +561,9 @@ lua -e 'print(tonumber(require("gluon.util").domain_seed_bytes("gluon-mesh-vxlan
 
 ### Mesh on LAN
 
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2022.1. On older versions use the instructions in the collapsible section below.
+
 #### activate
 
 ````shell
@@ -628,6 +631,9 @@ uci commit network
 ### Mesh on WAN
 This will change the behaviour of the WAN port (on most devices the blue port) so you can directly connect other nodes on the WAN port that also have enabled any of Mesh-on-WAN or Mesh-on-LAN.
 
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2022.1. On older versions use the instructions in the collapsible section below.
+
 #### activate
 
 ````shell
@@ -688,6 +694,9 @@ uci commit network
 You can add mesh-on-lan in a given VLAN on one port (for example while the `lan` ports have the client role).
 Here, we are creating a new interface with tagged VLAN 8
 
+> [!NOTE]
+> This requires Gluon >= v2022.1 (roles API).
+
 ````shell
 uci set gluon.iface_lan_vlan8=interface
 uci set gluon.iface_lan_vlan8.name='eth0.8'
@@ -709,6 +718,9 @@ use "legacy='0'" to enable VXLAN based meshing
 
 Configuring a private wifi is best possible using `web-private-wifi`.
 Still doing this through CLI is sometimes needed.
+
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2025.1. On older versions use the instructions in the collapsible section below.
 
 ```shell
 SSID="privateWLANname"
@@ -770,6 +782,9 @@ wifi
 #### WAN at all LAN ports (switch mode)
 
 If you don't need Freifunk on LAN but do need more network ports of your local private network, you can use your router as switch.
+
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2022.1. On older versions use the instructions in the collapsible section below.
 
 Using the roles API this can be achieved with:
 ````shell
@@ -861,6 +876,9 @@ iwinfo --help
 This will disable the client network while the mesh network stays active.
 The commands below persist this change in the gluon config. For temporary changes, use the previous instructions for the wireless section.
 
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2025.1. On older versions use the instructions in the collapsible section below.
+
 ### deactivate
 ```shell
 uci del_list gluon.band_2g.role=client
@@ -923,6 +941,9 @@ wifi
 </details>
 
 ## (de)activate 802.11s Mesh Network
+
+> [!NOTE]
+> The following commands use the roles API and require Gluon >= v2025.1. On older versions use the instructions in the collapsible section below.
 
 ### deactivate
 ```shell
