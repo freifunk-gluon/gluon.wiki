@@ -485,8 +485,8 @@ Since Gluon v2019.1, bandwidth limitations are configured independently of the u
 uci set gluon.mesh_vpn.limit_egress=800    # upload 0.8 Mbit/s
 uci set gluon.mesh_vpn.limit_ingress=5000  # download 5.0 Mbit/s
 uci set gluon.mesh_vpn.limit_enabled=1
-/lib/gluon/mesh-vpn/update-config
 uci commit gluon
+gluon-reconfigure && service network restart  
 ```
 
 <details>
