@@ -57,7 +57,10 @@ stateDiagram-v2
     v2022.1.x --> v2025.1.x: shortest/oldest
     v2023.1.x --> v2025.1.x
     v2023.2.x --> v2025.1.x
-    v2025.1.x --> [*]
+    v2025.1.x --> v2026.1.x
+    v2023.1.x --> v2026.1.x: oldest
+    v2023.2.x --> v2026.1.x
+    v2026.1.x --> [*]
 ```
 
 ### Migration issues and affected devices
