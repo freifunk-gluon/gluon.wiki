@@ -73,7 +73,7 @@ When migrating, one should be aware of the following issues and avoid/skip the e
 * v2021.1.1/v2021.1.2: [Joy-IT OR 750i can not upgrade](https://github.com/freifunk-gluon/gluon/issues/2839)
 * v2023.1.1: [soft-bricks FB7520/FB7530](https://github.com/freifunk-gluon/gluon/issues/3023)
 * v2022.1 up to v2023.1.2/v2023.2.1: [WDR4300 and WDR3600 hang occasionally at boot](https://github.com/freifunk-gluon/gluon/issues/2904)
-* v2025.1: [UBNT Edgerouter X/X-SFP requires manual partition upgrade for openwrt-24.10](https://github.com/darkxst/erx-migration)
+* v2025.1: [UBNT Edgerouter X/X-SFP requires manual partition upgrade for openwrt-24.10](https://github.com/darkxst/erx-migration), similar situation for Xiaomi AX6s / AX3200
 
 If you try to build old versions you might encounter `git://github.com/` URLs. Those won't work as GitHub discontinued support for the git protocol in 2022. You can use the following command to replace them automatically:
 
